@@ -1,2 +1,6 @@
 # Copier en terraform.tfvars (ignoré par git) et remplir.
 budget_email = "vous@example.com"
+supabase_url        = "https://xxxx.supabase.co" # projet de test, jamais la production
+supabase_anon_key   = "..."
+anthropic_api_key   = "..."
+coach_allowed_users = "uuid-compte-test-1,uuid-compte-test-2"
