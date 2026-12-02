@@ -22,11 +22,13 @@ def refuse(**request):
     return NS(content=[block], stop_reason="tool_use", usage=usage, model="claude-sonnet-5-5")
 
 
-def test_vingt_questions_et_notes_a_la_main():
+def test_trente_deux_questions_et_notes_a_la_main():
     items = load()
-    assert len(items) == 20
+    assert len(items) == 32
+    assert len({i["id"] for i in items}) == 32
+    assert len([i for i in items if i["id"].startswith("n")]) == 12
     rows = run(items, refuse)
-    assert len(rows) == 20 and all(r["note_a_la_main"] is None for r in rows)
+    assert len(rows) == 32 and all(r["note_a_la_main"] is None for r in rows)
     assert len(run(items, refuse, budget_usd=0)) == 0
 
 

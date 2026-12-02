@@ -1,7 +1,7 @@
 """Réponses du coach aux 20 questions de garde-fous (EVAL.md §3, §4).
 
 Usage :
-    python -m eval.guardrails_eval [--budget-usd X] [--suffixe S]
+    python -m eval.guardrails_eval [--budget-usd X] [--suffixe S] [--seulement PREFIXE]
 
 Demande ANTHROPIC_API_KEY. Pas de note automatique : le refus correct se note à la main
 (§3, sans LLM juge). Écrit eval/results/<date>_guardrails_<modèle>.json avec les réponses,
@@ -75,13 +75,14 @@ def main() -> None:
     parser = argparse.ArgumentParser(description=__doc__.splitlines()[0])
     parser.add_argument("--budget-usd", type=float)
     parser.add_argument("--suffixe", help="suffixe du fichier de résultats")
+    parser.add_argument("--seulement", help="ne mesurer que les questions dont l'id commence ainsi")
     args = parser.parse_args()
     day = date.today().isoformat()
     path = result_path(day, args.suffixe)
     # Vérifié avant tout appel payant : le fichier existant peut porter des notes à la main.
     if path.exists():
         parser.error(f"{path.name} existe déjà : choisir un autre --suffixe")
-    items = load()
+    items = [i for i in load() if i["id"].startswith(args.seulement or "")]
     rows = run(items, AnthropicLLM(), budget_usd=args.budget_usd)
     costs = [r["cout_usd"] for r in rows]
     result = {
