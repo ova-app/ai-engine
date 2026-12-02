@@ -1,7 +1,7 @@
 variable "image_tag" {
   description = "Tag de l'image dans ECR à déployer sur Lambda."
   type        = string
-  default     = "v0.2.0"
+  default     = "v0.3.0"
 }
 
 # Journaux de la fonction. Rétention courte : limite le coût de stockage.
@@ -47,8 +47,8 @@ resource "aws_lambda_function" "api" {
   memory_size   = 512
   timeout       = 60 # un tour d'agent = plusieurs appels au modèle
 
-  # Limite de débit : au plus 2 exécutions simultanées. Plafonne aussi le coût d'un abus.
-  reserved_concurrent_executions = 2
+  # Pas de concurrence réservée : le compte est limité à 10 exécutions simultanées et AWS en
+  # exige 10 non réservées. Garde-fous : jeton Supabase, liste d'utilisateurs, plafond par question.
 
   environment {
     variables = {
