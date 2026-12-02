@@ -45,7 +45,20 @@ resource "aws_lambda_function" "api" {
   image_uri     = "${aws_ecr_repository.api.repository_url}:${var.image_tag}"
   architectures = ["x86_64"]
   memory_size   = 512
-  timeout       = 10
+  timeout       = 60 # un tour d'agent = plusieurs appels au modèle
+
+  # Limite de débit : au plus 2 exécutions simultanées. Plafonne aussi le coût d'un abus.
+  reserved_concurrent_executions = 2
+
+  environment {
+    variables = {
+      SUPABASE_URL        = var.supabase_url
+      SUPABASE_ANON_KEY   = var.supabase_anon_key
+      ANTHROPIC_API_KEY   = var.anthropic_api_key
+      COACH_ALLOWED_USERS = var.coach_allowed_users
+      COACH_MAX_COST_USD  = tostring(var.coach_max_cost_usd)
+    }
+  }
 
   depends_on = [
     aws_cloudwatch_log_group.api,
@@ -53,8 +66,8 @@ resource "aws_lambda_function" "api" {
   ]
 }
 
-# URL HTTPS publique de la fonction. Sans authentification pour l'instant : seul /health existe.
-# À remplacer par une authentification avant d'ajouter des routes qui coûtent (LLM).
+# URL HTTPS publique de la fonction, sans authentification AWS. La route du coach vérifie le jeton
+# Supabase et la liste blanche avant tout appel payant (app/coach/api.py).
 resource "aws_lambda_function_url" "api" {
   function_name      = aws_lambda_function.api.function_name
   authorization_type = "NONE"
