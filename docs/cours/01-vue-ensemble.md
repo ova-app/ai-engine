@@ -26,7 +26,7 @@ flowchart LR
 | Données | Séances d'un utilisateur (séries, charges, dates) | Avis de marchés publics français |
 | Exemple | « De combien a évolué ma charge au soulevé de terre roumain cet été ? » | « Quels marchés de voirie en Gironde ferment avant fin janvier ? » |
 | Technique | **Agent** qui appelle des outils de calcul | **RAG** : chercher des passages, puis répondre en les citant |
-| Phase | 1 (faite) | 2 (en conception) |
+| Phase | 1 (faite) | 2 (faite, mesurée le 03/12/2026) |
 
 Pourquoi un seul moteur ? Les deux usages ont les mêmes briques : une API, un appel à un LLM, des garde-fous, des mesures, un contrôle du coût. On les construit une fois.
 
@@ -43,11 +43,15 @@ flowchart TB
         G["Garde-fous : 32 questions<br/>notées à la main"]
         E["Évaluation : jeux dev / verrouillé,<br/>bootstrap, journal"]
     end
-    subgraph AFaire["Reste"]
-        V["Mesure unique des jeux verrouillés"]
-        P2["Phase 2 : RAG sur les appels d'offres"]
+    subgraph Fait2["Phase 2 : construit et mesuré"]
+        P2["RAG sur 300 avis BOAMP :<br/>agent cité, refus, verrouillé mesuré"]
     end
-    Fait --> AFaire
+    subgraph AFaire["Reste"]
+        V["Verrouillé de la recherche d'exercices"]
+        W["Coût d'hébergement AWS"]
+    end
+    Fait --> Fait2
+    Fait2 --> AFaire
 ```
 
 Le code, dossier par dossier :
@@ -59,8 +63,8 @@ Le code, dossier par dossier :
 | `app/exercises/` | La recherche d'exercices : schéma SQL, ingestion, embeddings, recherche |
 | `eval/` | Les jeux de référence, les scripts de mesure, les statistiques, les résultats datés |
 | `infra/` | Terraform : ECR, Lambda, budget, OIDC |
-| `tests/` | 177 tests automatiques (166 passent en local, 11 demandent une base Postgres) |
-| `rag/` | Vide pour l'instant : la phase 2 y vivra |
+| `tests/` | 250 tests automatiques (ceux qui demandent une base Postgres sont ignorés sans `TEST_DATABASE_URL`) |
+| `rag/` | La phase 2 : récupération du corpus (`fetch_boamp.py`), découpage (`chunking.py`), ingestion (`ingest.py`), recherche (`search.py`), agent cité (`agent.py`) |
 
 ## 4. Le trajet d'une question
 
