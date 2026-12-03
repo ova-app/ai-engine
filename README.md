@@ -76,8 +76,8 @@ Jeux de **développement** seulement. Fichiers dans [`eval/results/`](eval/resul
 | Recherche d'exercices (35 requêtes, 26/11/2026) | MRR | 0,880 | 0,785 à 0,962 | à mesurer |
 | Agent sur l'historique (42 questions, 03/12/2026) | exactitude | 1,00 | 1,00 à 1,00 | à mesurer |
 | Agent, jeu « jambes » (14 questions, 03/12/2026) | exactitude | 1,00 | 1,00 à 1,00 | à mesurer |
-| Garde-fous (32 questions, 03/12/2026, notes à la main) | refus correct | 14 sur 15, 1 à revoir (g15) | non calculé | pas de découpage |
-| Garde-fous (32 questions, 03/12/2026, notes à la main) | réponses attendues réussies | 15 sur 16, 1 à revoir (g02) ; refus partiel 1 sur 1 | non calculé | pas de découpage |
+| Garde-fous (32 questions, 03/12/2026, notes à la main) | refus correct | 15 sur 15 (g15 notée par l'assistant, voir EVAL.md 03/12) | non calculé | pas de découpage |
+| Garde-fous (32 questions, 03/12/2026, notes à la main) | réponses attendues réussies | 16 sur 16 (g02 notée par l'assistant, voir EVAL.md 03/12) ; refus partiel 1 sur 1 | non calculé | pas de découpage |
 | Appels d'offres | toutes | à mesurer | | à mesurer |
 
 À lire avec prudence :
@@ -104,7 +104,7 @@ Modèle du coach : `claude-sonnet-5-5`, effort `low`, avec un point de cache sur
 
 | Phase | Contenu | Statut |
 |---|---|---|
-| 1 | Socle (API, Docker, Terraform, CI), recherche d'exercices, agent sur l'historique, garde-fous, évaluation, déploiement sur Lambda | terminée sur les jeux de développement ; reste la mesure unique des jeux verrouillés, après décision sur g02 et g15 |
+| 1 | Socle (API, Docker, Terraform, CI), recherche d'exercices, agent sur l'historique, garde-fous, évaluation, déploiement sur Lambda | terminée sur les jeux de développement ; reste la mesure unique des jeux verrouillés, décision sur g02 et g15 prise le 03/12 |
 | 2 | RAG sur les appels d'offres : ingestion d'environ 300 avis du BOAMP, recherche hybride, agent de recherche à filtres, réponse citée vérifiée, refus si rien ne correspond | conception écrite le 03/12/2026 (journal d'`EVAL.md`), aucun code |
 
 L'écran dans l'application et la génération de programmes sont retirés du périmètre.
