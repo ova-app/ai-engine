@@ -80,7 +80,7 @@ Ce qu'on lit dans ce tableau :
 - Alerte AWS Budgets par e-mail à 80 % du budget.
 - Dépenses mesurées de la série du 03/12/2026 : 0,4336 $ pour 88 questions (coach, jambes, garde-fous).
 - Phase 2 (RAG) : 0,99 $ chez Anthropic pour toutes les mesures (essai, développement, ablations, verrouillé), 0,0374 $ chez Mistral (373 686 jetons, ingestion comprise). Une question coûte 0,00805 $ (verrouillé, 14 questions).
-- Coût de l'hébergement AWS : à mesurer.
+- Coût de l'hébergement AWS : 0,00 $ facturé du 01/11 au 03/12/2026 (Cost Explorer, trafic de test). Ce n'est pas un coût de production : une vraie charge coûterait des appels Lambda en plus.
 - Prix de `mistral-embed` : 0,10 $ par million de jetons (relevé le 03/12/2026). Embedder une question coûte environ 0,000004 $.
 
 **La méthode suivie avant chaque mesure payante :** estimer le coût d'après une mesure précédente, poser un plafond (`--budget-usd`), lancer, puis noter la dépense réelle au journal.

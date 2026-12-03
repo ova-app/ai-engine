@@ -44,10 +44,10 @@ Compte des livrables prévus par le README et `EVAL.md`. C'est un décompte, pas
 | Agent RAG cité, refus, ablations B2 et B3 | fait |
 | Mesure unique du verrouillé RAG et relecture à la main | fait |
 | Documentation et cours | fait |
-| Coût mensuel de l'hébergement AWS | à mesurer (lecture de la facture) |
-| Mesure unique du verrouillé de la recherche d'exercices (15 requêtes) | à faire |
+| Coût mensuel de l'hébergement AWS | fait : 0,00 $ facturé |
+| Mesure unique du verrouillé de la recherche d'exercices (15 requêtes) | fait |
 
-**12 livrables sur 14, soit environ 85 %.** Les deux restes sont courts. Hors plan, pour un vrai client B, il manquerait aussi une route d'API pour le RAG et une base distante. Aujourd'hui, le RAG tourne en local.
+**14 livrables sur 14.** Il ne reste plus de mesure prévue. Hors plan, pour un vrai client B, il manquerait aussi une route d'API pour le RAG et une base distante. Aujourd'hui, le RAG tourne en local.
 
 ## 3. Méthode d'évaluation
 
@@ -109,7 +109,15 @@ Catalogue de 276 exercices, 35 requêtes de développement.
 | Plein texte et filtres, sans embeddings | 0,857 [0,743 ; 0,971] | 0,749 [0,629 ; 0,864] | 13,6 ms |
 | Embeddings `mistral-embed` et filtres | **0,943** [0,857 ; 1,0] | **0,880** [0,785 ; 0,962] | 191,7 ms |
 
-Écart apparié (embeddings − plein texte) : MRR +0,131 [+0,050 ; +0,226], **gain établi**. recall@5 +0,086 [0,0 ; +0,200] : la borne basse touche 0, **gain non établi**. Seuil de fin de phase (recall@5 ≥ 0,80) atteint sur le développement. Verrouillé : à mesurer.
+Écart apparié (embeddings − plein texte) : MRR +0,131 [+0,050 ; +0,226], **gain établi**. recall@5 +0,086 [0,0 ; +0,200] : la borne basse touche 0, **gain non établi**. Seuil de fin de phase (recall@5 ≥ 0,80) atteint sur le développement.
+**Verrouillé (03/12/2026, 15 requêtes, une seule mesure) :**
+
+| Variante | recall@5 | MRR | Latence médiane |
+|---|---|---|---|
+| Plein texte et filtres | 1,00 | 0,806 [0,656 ; 0,933] | 19,5 ms |
+| Embeddings `mistral-embed` et filtres | 1,00 | **0,922** [0,811 ; 1,0] | 309 ms |
+
+Écart apparié (embeddings − plein texte) : MRR +0,117 [+0,017 ; +0,244], gain confirmé ; recall@5 : écart nul. Seuil recall@5 ≥ 0,80 atteint. Limites : 15 requêtes, intervalles larges, une seule exécution. Coût : 113 jetons, 0,0000113 $. Fichier : `eval/results/2026-12-03_exercise-search_final.json`.
 
 ### 5.2 Agent sur l'historique
 
@@ -240,7 +248,7 @@ Lecture :
 | Ingestion du corpus (1 061 passages) | 0,0369 $ | 368 952 jetons facturés |
 | Mesures de la phase 2, Anthropic | 0,99 $ | essai, dev, B3, B2, verrouillé |
 | Mesures de la phase 2, Mistral | 0,0374 $ (373 686 jetons) | ingestion, B1, requêtes |
-| Hébergement AWS par mois | à mesurer | facture AWS |
+| Hébergement AWS | 0,00 $ facturé (01/11 au 03/12/2026, trafic de test ; 01 au 03/12 estimé) | Cost Explorer |
 
 Tarifs utilisés : `claude-sonnet-5-5` à 2 $ par million de jetons en entrée et 10 $ en sortie (cache : 0,10 $ en lecture, 2,50 $ en écriture) ; `mistral-embed` à 0,10 $ par million de jetons.
 
@@ -268,10 +276,8 @@ Le coût mesuré est optimiste pour un vrai utilisateur : les questions des jeux
 
 ## 10. Suite possible
 
-1. Mesure unique du verrouillé de la recherche d'exercices (15 requêtes). Coût d'embedding quasi nul, la base locale existe.
-2. Relever le coût mensuel AWS sur la facture.
-3. Choisir entre agent et recherche directe pour le RAG. Sur le développement, la recherche directe fait aussi bien, plus vite.
-4. Pour un vrai client B : une route `POST /rag/question`, une base distante et un jeu de questions écrit par quelqu'un qui n'a pas vu le corpus.
+1. Choisir entre agent et recherche directe pour le RAG. Sur le développement, la recherche directe fait aussi bien, plus vite.
+2. Pour un vrai client B : une route `POST /rag/question`, une base distante et un jeu de questions écrit par quelqu'un qui n'a pas vu le corpus.
 
 ## 11. Chronologie
 
@@ -303,6 +309,6 @@ Le coût mesuré est optimiste pour un vrai utilisateur : les questions des jeux
 ## Sources
 
 - Protocole et journal : [`EVAL.md`](../EVAL.md)
-- Résultats : [`eval/results/`](../eval/results/), en particulier `2026-12-03_coach_claude-sonnet-5-5_final.json`, `2026-12-03_boamp-b1.json`, `2026-12-03_boamp-rag_dev*.json`, `2026-12-03_boamp-rag_final.json` et `2026-12-03_boamp-relecture-notee.md`
+- Résultats : [`eval/results/`](../eval/results/), en particulier `2026-12-03_coach_claude-sonnet-5-5_final.json`, `2026-12-03_boamp-b1.json`, `2026-12-03_boamp-rag_dev*.json`, `2026-12-03_boamp-rag_final.json`, `2026-12-03_exercise-search_final.json` et `2026-12-03_boamp-relecture-notee.md`
 - Code : `app/coach/` (agent, outils, route), `app/exercises/` (recherche d'exercices), `rag/` (ingestion, recherche, agent), `eval/` (scripts de mesure)
 - Cours : [`docs/cours/`](cours/)
