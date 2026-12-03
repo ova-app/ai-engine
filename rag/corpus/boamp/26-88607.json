@@ -1,0 +1,34 @@
+{
+ "code_departement": [
+  "93"
+ ],
+ "datelimitereponse": "2026-10-14T10:00:00+00:00",
+ "dateparution": "2026-09-15",
+ "descripteur_libelle": [
+  "Assurance",
+  "Bâtiment"
+ ],
+ "idweb": "26-88607",
+ "nomacheteur": "Département de la Seine-Saint-Denis",
+ "objet": "Assurance Dommages aux biens",
+ "procedure_libelle": "Procédure Ouverte",
+ "secteur": "Assurance",
+ "sections": [
+  {
+   "section": "Objet du marché",
+   "texte": "Assurance Dommages aux biens"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Le contrat porte sur les prestations suivantes : Marché d'assurance dommages aux biens. Le marché d'assurance a pour objet de délivrer au Département en tant qu'assuré, selon les règles définies par le code des assurances et par le cahier des clauses particulières, les garanties en « Assurance Dommages aux biens ». Les garanties portent sur l'ensemble et la généralité des bâtiments, constructions, avec toutes leurs annexes, aisances, attenances ou dépendances appartenant à l'assuré ou dont il serait locataire ou occupant à quelque titre que ce soit, ainsi que tous les aménagements intérieurs et extérieurs, embellissements, décorations et tous travaux réputés immeubles par nature, destination et incorporation, y compris les clôtures, les murs d'enceinte et de soutènement et les canalisations enterrées, le tout édifié ou en cours de construction sur des terrains qui sont ou peuvent être la propriété de l'assuré ou celle d'autrui. Les garanties s'appliquent aux dommages et responsabilités résultant de l'un des événements suivants : - Incendie, explosions, chute de la foudre ; - Dommages électriques ; - Risques spéciaux : tempêtes, grêle, poids de la neige, de la glace, de l'eau sur les toitures, fumées, chute d'appareils de navigation aérienne et d'engins spatiaux, choc d'un véhicule terrestre, dégâts des eaux et gel, actes de vandalisme et attentats ; - Garantie vol ; - Garantie bris de glace ; - Garantie catastrophes naturelles ; - Garantie mobiliers urbains ; - Garantie autres dommages"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "1 an renouvelable tacitement 3 fois dans la limite de 4 ans"
+  }
+ ],
+ "type_marche": [
+  "SERVICES"
+ ],
+ "url_avis": "https://www.boamp.fr/pages/avis/?q=idweb:26-88607"
+}

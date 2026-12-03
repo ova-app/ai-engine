@@ -1,0 +1,49 @@
+{
+ "code_departement": [
+  "38"
+ ],
+ "datelimitereponse": "2026-10-12T10:00:00+00:00",
+ "dateparution": "2026-09-06",
+ "descripteur_libelle": [
+  "Assurance"
+ ],
+ "idweb": "26-86029",
+ "nomacheteur": "C.C.A.S. DE GRENOBLE",
+ "objet": "PRESTATION DE SERVICE D'ASSURANCE",
+ "procedure_libelle": "Procédure Ouverte",
+ "secteur": "Assurance",
+ "sections": [
+  {
+   "section": "Objet du marché",
+   "texte": "PRESTATION DE SERVICE D'ASSURANCE"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "La présente consultation concerne la souscription et la gestion de contrats d'assurances couvrant les risques suivants: Lot 1 : dommages aux biens Lot 2 : Responsabilité civile générale Lot 3 : Protection juridique. Défense pénale des agents et des élus Lot 4 : Flotte automobile Lot Droits statutaires (lot 5) Chacun des lots fera l'objet d'un marché séparé. Les candidats pourront présenter une offre pour un, plusieurs ou l'ensemble des lots. Il est précisé que le lot &amp;quot;Droits statutaires&amp;quot; portera sur une durée de 2ans à compter du 1er janvier 2027 et dispose de son propre DCE. La prestation est réservée à une profession déterminée: Le marché est réservé aux entreprises d'assurances et personnes habilitées à présenter des opérations d'assurance en vertu des articles L310-1 et suivants, L500, L500-1 et L511-1 et suivants du Code des assurances ou équivalent pour les candidats européens"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Conformément à l'article R.2142-21 du Code de la Commande Publique, l'acheteur public interdit aux candidats de présenter leurs offres en agissant à la fois : 1° En qualité de candidats individuels et de membres d'un ou plusieurs groupements 2° En qualité de membres de plusieurs groupements. Chaque lot sera attribué après analyse et classement à un prestataire unique ou un groupement conjoint. Ce groupement pourra être constitué d'un intermédiaire (agent général ou courtier) et d'une compagnie d'assurance. Les documents devront faire apparaître les engagements respectifs pris par le mandataire désigné du groupement et les autres assureurs membres du groupement, notamment le pourcentage de couverture des risques attribué par le groupement à chacun des membres"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Contactez le TA de Grenoble"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Pse demandée uniquement pour le lot 4 \"flotte automobile\""
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Responsabilité civile générale"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Protection juridique. Défense pénale des agents et des élus"
+  }
+ ],
+ "type_marche": [
+  "SERVICES"
+ ],
+ "url_avis": "https://www.boamp.fr/pages/avis/?q=idweb:26-86029"
+}

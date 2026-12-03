@@ -1,0 +1,50 @@
+{
+ "code_departement": [
+  "39"
+ ],
+ "datelimitereponse": "2026-11-03T10:00:00+00:00",
+ "dateparution": "2026-10-03",
+ "descripteur_libelle": [
+  "Glissières de sécurité",
+  "Voirie"
+ ],
+ "idweb": "26-94865",
+ "nomacheteur": "Conseil départemental du Jura",
+ "objet": "FOURNITURE ET LIVRAISON DE BARRIERES METALLIQUES DE SECURITE ROUTIERE",
+ "procedure_libelle": "Procédure Ouverte",
+ "secteur": "Voirie",
+ "sections": [
+  {
+   "section": "Objet du marché",
+   "texte": "FOURNITURE ET LIVRAISON DE BARRIERES METALLIQUES DE SECURITE ROUTIERE"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "2 lots ; accords-cadres à bons de commande avec minimum et maximum fixés en valeur. Durée initiale 1 an, tacitement reconductible 3 fois, par période d'un an. Les dates indiquées dans le présent avis, le sont à titre indicatif"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "FOURNITURE PIECES DE REPARATION POUR DISPOSITIFS NF ET CE"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Fourniture et livraison de pièces diverses pour les réparations de dispositifs de retenue routiers métalliques NF ou CE existants. Prise en charge, enlèvement et traitement des éléments usagers en métal galvanisé et/ou thermolaqués. Assistance technique auprès des services techniques du Département telle que décrite au CCTP"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Reconductions tacites par période d'un an"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "FOURNITURE DISPOSITIF CE PRESTATIONS POSE DISPOSITIF NF CE"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Fourniture et livraison de dispositifs de retenue routiers métalliques CE et des accessoires de pose correspondants pour la réalisation de sections nouvelles et le remplacement de dispositifs existants. Pose éventuelle non systématique de dispositifs neufs NF ou CE fournis par le Département dans le cadre de chantiers neufs ou de réparations. Prise en charge, enlèvement et traitement des éléments usagers de glissières métalliques remplacées. Assistance technique auprès des services techniques du Département telle que décrite au CCTP"
+  }
+ ],
+ "type_marche": [
+  "FOURNITURES"
+ ],
+ "url_avis": "https://www.boamp.fr/pages/avis/?q=idweb:26-94865"
+}

@@ -1,0 +1,35 @@
+{
+ "code_departement": [
+  "71"
+ ],
+ "datelimitereponse": "2026-11-03T10:00:00+00:00",
+ "dateparution": "2026-10-04",
+ "descripteur_libelle": [
+  "Etude",
+  "Ouvrage d'infrastructure",
+  "Voirie"
+ ],
+ "idweb": "26-95188",
+ "nomacheteur": "DEPARTEMENT DE SAONE-ET-LOIRE",
+ "objet": "Prestations d'études pour les opérations routières sur les infrastructures du Département de Saône-et-Loire - Années 2027/2030",
+ "procedure_libelle": "Procédure Ouverte",
+ "secteur": "Voirie",
+ "sections": [
+  {
+   "section": "Objet du marché",
+   "texte": "Prestations d'études pour les opérations routières sur les infrastructures du Département de Saône-et-Loire - Années 2027/2030"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "voir documents de la consultation"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Le marché passé par accord-cadre à bons de commande est conclu pour une période allant du 1er janvier 2027 ou de sa date de notification si elle est postérieure, au 31 décembre 2027. Il est reconductible tacitement 3 fois, pour une période de 1 an, soit une durée maximale de 4 ans. Le titulaire du contrat ne pourra pas refuser la reconduction selon les dispositions de l'article R.2112-4 du Code de la Commande publique. En cas de non-reconduction, l’acheteur informera le titulaire par courrier recommandé avec accusé de réception dans un délai de 2 mois minimum précédant la date de reconduction."
+  }
+ ],
+ "type_marche": [
+  "SERVICES"
+ ],
+ "url_avis": "https://www.boamp.fr/pages/avis/?q=idweb:26-95188"
+}

@@ -1,0 +1,86 @@
+{
+ "code_departement": [
+  "94"
+ ],
+ "datelimitereponse": "2026-11-20T11:00:00+00:00",
+ "dateparution": "2026-10-20",
+ "descripteur_libelle": [
+  "Voirie",
+  "Assainissement"
+ ],
+ "idweb": "26-101333",
+ "nomacheteur": "Etablissement public territorial Grand Orly Seine Bièvre",
+ "objet": "Travaux d'entretien et opérations programmées sur les infrastructures de voirie et l'assainissement de l'Établissement Public Territorial Grand-Orly Seine Bièvre",
+ "procedure_libelle": "Procédure Ouverte",
+ "secteur": "Voirie",
+ "sections": [
+  {
+   "section": "Objet du marché",
+   "texte": "Travaux d'entretien et opérations programmées sur les infrastructures de voirie et l'assainissement de l'Établissement Public Territorial Grand-Orly Seine Bièvre"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "L'accord-cadre sera exécuté par l'émission de bons de commande. Chaque lot fera l'objet d'une attribution séparée. Les prestations sont réglées par des prix unitaires ou des prix unitaires plafonds. Les montants estimatifs sont indicatifs et comprennent la totalité des périodes de reconduction. Les montants estimatifs sont indicatifs et comprennent les options (prestations similaires et reconductions). Le présent marché concerne des prestations courantes et récurrentes - entretien, réparation, réhabilitation ponctuelle -portant aussi bien sur les infrastructures de voirie (chaussées, trottoirs, bordures et caniveaux, structures et revêtements, aménagements de surface, mobilier urbain, signalisation, réseaux divers) que sur les réseaux d'assainissement collectif. Elles sont commandées au fur et à mesure des besoins par l'émission de bons de commande, sans remise en concurrence, et rémunérées par application du bordereau de prix unitaire (BPU). Un bon de commande peut porter sur un seul domaine (voirie ou assainissement) ou être mixte (réfection de voirie associée à une intervention sur réseau)"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Accords-cadres mono-attributaires à bons de commande : Lot 1, Lot 4, Lot 7, Lot 9 Accords-cadres multi-attributaires à marchés subséquents : Lot 2, Lot 3, Lot 5, Lot 6, Lot 8, Lot 10 Pour les lots 1, 2, 3, 5, 6, 7, 8, 9 et 10, l'accord-cadre est conclu pour une période initiale de 1 an à compter de la date de notification du contrat. Pour le lot 4, l'accord-cadre est conclu à compter du 23 mars 2027 pour une durée allant jusqu'à la date de reconduction des autres lots"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "L'exécution des prestations débute à compter de la date fixée par le contrat. Une retenue de garantie est prévue au contrat. Elle peut être remplacée par une garantie à première demande. Le contrat prévoit le versement d'une avance, avec obligation de constituer une garantie à première demande en contrepartie. Les prix sont révisables. Le paiement des prestations se fera dans le respect du délai global de paiement applicable à l'acheteur. La consultation comporte des conditions d'exécution à caractère social et environnemental détaillées au cahier des charges. Lot 4 pour lequel la notification est prévue pour le mercredi 3 février mais dont le démarrage n'est prévu qu'à partir du mardi 23 mars 2027 pour la première année du marché et qui sera reconduit en même temps que les autres lots"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Petits travaux et travaux d'entretien de voirie et assainissement secteur Nord"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "L'ensemble du territoire de l'établissement Public Territorial Grand-orly-Seine-Bièvre"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Pour tous les lots, l'accord-cadre est reconduit tacitement. Le nombre de périodes de reconduction est fixé à 3, chacune d'une durée de 1 an. La durée maximale du contrat, toutes périodes confondues, est de 4 ans. La reconduction est considérée comme acceptée si aucune décision écrite contraire n'est prise par le pouvoir adjudicateur au moins 3 mois avant la fin de la durée de validité. Le titulaire ne peut refuser la reconduction"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Travaux programmés de voirie secteur Nord"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Travaux programmés d'assainissement secteur Nord"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Petits travaux et travaux d'entretien de voirie et assainissement secteur Sud"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Travaux programmés de voirie secteur Sud"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Travaux programmés d'assainissement secteur Sud"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Petits travaux et travaux d'assainissement secteur Ivry-Vitry"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Travaux programmés d'assainissement secteur Ivry-Vitry"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Petits travaux et travaux d'assainissement secteur Ouest"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Travaux programmés d'assainissement secteur Ouest"
+  }
+ ],
+ "type_marche": [
+  "TRAVAUX"
+ ],
+ "url_avis": "https://www.boamp.fr/pages/avis/?q=idweb:26-101333"
+}

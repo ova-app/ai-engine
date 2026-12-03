@@ -1,0 +1,42 @@
+{
+ "code_departement": [
+  "6"
+ ],
+ "datelimitereponse": "2026-11-18T07:00:00+00:00",
+ "dateparution": "2026-10-25",
+ "descripteur_libelle": [
+  "Voirie",
+  "Nettoyage urbain"
+ ],
+ "idweb": "26-103390",
+ "nomacheteur": "Commune de La Roquette-sur-Siagne (06)",
+ "objet": "Balayage et soufflage de voiries communales",
+ "procedure_libelle": "Procédure Ouverte",
+ "secteur": "Voirie",
+ "sections": [
+  {
+   "section": "Objet du marché",
+   "texte": "Balayage et soufflage de voiries communales"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Marché de prestations de nettoiement par balayage mécanisé et soufflage des voiries communales (voies de circulation, trottoirs, accotements, caniveaux, avaloirs et grilles pluviales) de la ville de La Roquette-sur-Siagne."
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "voir article 11 du Règlement de Consultation"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "BALAYAGE ET SOUFFLAGE DE VOIRIES"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Prestations de nettoiement par balayage mécanisé et soufflage des voiries communales de la ville de La Roquette-sur-Siagne."
+  }
+ ],
+ "type_marche": [
+  "SERVICES"
+ ],
+ "url_avis": "https://www.boamp.fr/pages/avis/?q=idweb:26-103390"
+}

@@ -1,0 +1,93 @@
+{
+ "code_departement": [
+  "30",
+  "34",
+  "84",
+  "13"
+ ],
+ "datelimitereponse": "2026-10-12T10:00:00+00:00",
+ "dateparution": "2026-09-06",
+ "descripteur_libelle": [
+  "Assurance",
+  "Véhicules"
+ ],
+ "idweb": "26-86249",
+ "nomacheteur": "SICTOMU",
+ "objet": "Services d'assurances pour le SICTOMU",
+ "procedure_libelle": "Procédure Ouverte",
+ "secteur": "Assurance",
+ "sections": [
+  {
+   "section": "Objet du marché",
+   "texte": "Services d'assurances pour le SICTOMU"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "marché d'assurances pour la collectivité. L'opération est composée de 4 lots distincts, à savoir : Lot 1 : assurance des dommages aux biens et des risques annexes Classification CPV : Objet principal : 66515000-3 Lot 2 : assurance des responsabilités et des risques annexes Classification CPV : Objet principal : 66516000-0 Lot 3 : assurance des véhicules à moteur et des risques annexes Classification CPV : Objet principal : 66514110-0 Lot 4 : assurance de la protection juridique de l'entité et des agents et des élus Classification CPV : Objet principal : 66513100-0"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Valeur technique de l'offre"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "noté sur 25 points avec pondération de 50 %"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Responsabilité Sociétale des Entreprises (RSE)"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "RSE noté sur 25 points en fonction de l'annexe jointe à l'acte d'engagement exclusivement avec une pondération de 5%"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "noté sur 25 points avec pondération de 45 %"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "ouverture lors d'une CAO"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "assurance des dommages aux biens et des risques annexes"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "dommages aux biens sur tous les sites du SICTOMU ( siège social et 4 déchetteries)"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "à noter que le siege social se situe à ARGILLIERS, et que les dechetteries sont présentes sur les communes de : UZES, FOURNES, LUSSAN, VALLABRIX"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "assurance des responsabilités et des risques annexes"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "responsabilité civile pour les actions du SICTOMU"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Lot n°2 : Assurances des responsabilités et risques annexes Prestation supplémentaire éventuelle n°1 : Risques environnementaux"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "assurance des véhicules à moteur et des risques annexes"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "assurance du parc automobile du SICTOMU"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Assurance de la protection juridique de l'entité et des agents et des élus"
+  }
+ ],
+ "type_marche": [
+  "SERVICES"
+ ],
+ "url_avis": "https://www.boamp.fr/pages/avis/?q=idweb:26-86249"
+}

@@ -1,0 +1,43 @@
+{
+ "code_departement": [
+  "13"
+ ],
+ "datelimitereponse": "2026-10-08T10:30:00+00:00",
+ "dateparution": "2026-09-09",
+ "descripteur_libelle": [
+  "Voirie",
+  "Génie civil",
+  "Tous corps d'état"
+ ],
+ "idweb": "26-87043",
+ "nomacheteur": "Métropole Aix Marseille Provence",
+ "objet": "Marché d’accompagnement travaux préparatoires et de finitions pour l’extension du réseau de tramway vers la place Quatre Septembre",
+ "procedure_libelle": "Procédure Ouverte",
+ "secteur": "Voirie",
+ "sections": [
+  {
+   "section": "Objet du marché",
+   "texte": "Marché d’accompagnement travaux préparatoires et de finitions pour l’extension du réseau de tramway vers la place Quatre Septembre"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Pas de montage financier"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "voir documents de la consultation"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "L’accord­-cadre sera traité à prix unitaires. Les prix unitaires sont listés au bordereau des prix unitaires. L'estimation de 3 996 963 € HT s'entend sur la période initiale de 48 mois. L'accord-­cadre est passé pour un montant minimum de 460 000 euros HT et un montant maximum de 4 000 000 euros HT sur la durée initiale du marché de 48 mois, hors période de reconduction Par période de reconduction, l’accord­-cadre est passé pour un montant minimum 20 000 euros HT et maximum 500 000 euros HT. Montant estimé HT toutes reconductions comprises : 4 401 028,0 € HT Les prix du bordereau des prix unitaires de l’accord­-cadre sont révisables."
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "L’accord-cadre est passé pour une durée de quarante-huit (48) mois à compter de sa notification. Le présent accord-cadre est reconductible. Il sera renouvelable deux (2) fois un an par tacite reconduction sans que sa durée totale ne puisse excéder six ans (soixante-douze (72) mois). En cas de non reconduction, le titulaire sera prévenu par lettre recommandée, trois (3) mois avant la fin de l’accord-cadre. Le titulaire ne peut refuser la reconduction."
+  }
+ ],
+ "type_marche": [
+  "TRAVAUX"
+ ],
+ "url_avis": "https://www.boamp.fr/pages/avis/?q=idweb:26-87043"
+}

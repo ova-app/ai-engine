@@ -1,0 +1,58 @@
+{
+ "code_departement": [
+  "69"
+ ],
+ "datelimitereponse": "2026-11-09T15:00:00+00:00",
+ "dateparution": "2026-11-01",
+ "descripteur_libelle": [
+  "Matériaux routiers",
+  "Voirie"
+ ],
+ "idweb": "26-106006",
+ "nomacheteur": "Département du Rhône",
+ "objet": "Réalisation d'enduits superficiels (E.S.U.) et de matériaux bitumineux coulés à froid (M.B.C.F.)",
+ "procedure_libelle": "Procédure Ouverte",
+ "secteur": "Voirie",
+ "sections": [
+  {
+   "section": "Objet du marché",
+   "texte": "Réalisation d'enduits superficiels (E.S.U.) et de matériaux bitumineux coulés à froid (M.B.C.F.)"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "L'accord-cadre sera exécuté par l'émission de bons de commande. Chaque lot fera l'objet d'une attribution séparée. Les prestations sont réglées par des prix unitaires. Les montants estimatifs sont indicatifs et comprennent la totalité des périodes de reconduction. Les montants estimatifs sont indicatifs et comprennent les options (prestations similaires et reconductions). Les prestations, objet du présent accord-cadre, concernent la réalisation d'enduits superficiels et de matériaux bitumineux coulés à froid sur le domaine public routier départemental. Ponctuellement, cet accord-cadre pourra être utilisé sur le domaine public départemental non routier (parkings départementaux, dépendances,…). Les travaux seront exécutés exclusivement de jour"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "L'exécution des prestations débute à compter de la date fixée par le contrat. Aucune clause de garantie financière prévue. Le contrat prévoit le versement d'une avance, sans obligation de constituer une garantie financière pour en bénéficier. Les prix sont révisables. Le paiement des prestations se fera dans le respect du délai global de paiement applicable à l'acheteur. La consultation comporte des conditions d'exécution à caractère social et environnemental détaillées au cahier des charges"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Enduits superficiels"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Enduits superficiels (E.S.)"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Le contrat prévoit la possibilité de confier ultérieurement au titulaire du marché un ou plusieurs marchés ayant pour objet la réalisation de prestations similaires"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Le contrat est susceptible d'être reconduit dans les conditions du cahier des charges"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Matériaux bitumineux coulés à froid"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Matériaux bitumineux coulés à froid (M.B.C.F.)"
+  }
+ ],
+ "type_marche": [
+  "TRAVAUX"
+ ],
+ "url_avis": "https://www.boamp.fr/pages/avis/?q=idweb:26-106006"
+}

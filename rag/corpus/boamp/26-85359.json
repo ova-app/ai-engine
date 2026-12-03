@@ -1,0 +1,53 @@
+{
+ "code_departement": [
+  "83"
+ ],
+ "datelimitereponse": "2026-10-19T10:00:00+00:00",
+ "dateparution": "2026-09-04",
+ "descripteur_libelle": [
+  "Assurance"
+ ],
+ "idweb": "26-85359",
+ "nomacheteur": "COMMUNE DE LA CROIX-VALMER",
+ "objet": "Prestations de services d'assurance pour les besoins du groupement de commandes entre la Commune de La Croix-Valmer et le CCAS de La Croix Valmer",
+ "procedure_libelle": "Procédure Ouverte",
+ "secteur": "Assurance",
+ "sections": [
+  {
+   "section": "Objet du marché",
+   "texte": "Prestations de services d'assurance pour les besoins du groupement de commandes entre la Commune de La Croix-Valmer et le CCAS de La Croix Valmer"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Lot n° 1 - DOMMAGES AUX BIENS (pour la commune seulement, donc 1 acte d'engagement pour la commune à renseigner) Lot n° 2 - RESPONSABILITE CIVILE GENERALE (pour la commune et le CCAS donc 2 actes d'engagement à renseigner) Lot n° 3 - PARC AUTOMOBILE (pour la commune et le CCAS donc 2 actes d'engagement à renseigner) Lot n° 4 - RISQUES STATUTAIRES (pour la commune et le CCAS donc 2 actes d'engagement à renseigner) Lot n° 5 - CYBER RISQUES(pour la commune et le CCAS donc 2 actes d'engagement à renseigner)"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Toutes demandes relatives à la consultation devra être faite par écrit sur le profil d'acheteur. La réponse apportée sera publique"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Service de la commande publique de la commune de La Croix-Valmer et Amo Afc Consultants 249 Rue Jean Dausset, 84000 Avignon"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Hotel de ville de la Croix-Valmer"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "POUR LA COMMUNE SEULE ( donc un seul acte d'engagement à renseigner)"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "RESPONSABILITE CIVILE GENERALE"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "POUR LA COMMUNE ET LE CCAS (donc 2 actes d'engagement à renseigner)"
+  }
+ ],
+ "type_marche": [
+  "SERVICES"
+ ],
+ "url_avis": "https://www.boamp.fr/pages/avis/?q=idweb:26-85359"
+}

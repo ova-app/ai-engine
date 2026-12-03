@@ -1,0 +1,44 @@
+{
+ "code_departement": [
+  "19",
+  "15",
+  "23",
+  "87"
+ ],
+ "datelimitereponse": "2026-10-30T10:00:00+00:00",
+ "dateparution": "2026-09-19",
+ "descripteur_libelle": [
+  "Assurance"
+ ],
+ "idweb": "26-90286",
+ "nomacheteur": "HAUTE CORREZE COMMUNAUTE",
+ "objet": "Marché public de services d' assurances",
+ "procedure_libelle": "Procédure Ouverte",
+ "secteur": "Assurance",
+ "sections": [
+  {
+   "section": "Objet du marché",
+   "texte": "Marché public de services d' assurances"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Le présent marché a pour objet la souscription des contrats d'assurances destinés à garantir les risques encourus par HAUTE CORRÉZE COMMUNAUTÉ dans le cadre de ses activités, de son patrimoine, de son parc de véhicules et de son personnel, dans les conditions définies au cahier des clauses techniques particulières (CCTP)."
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Dommages aux biens (DAB) / Tous Risques Expositions (TRE)"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Flotte automobile / Marchandises transportées / Auto-mission"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Responsabilité civile (RC)"
+  }
+ ],
+ "type_marche": [
+  "SERVICES"
+ ],
+ "url_avis": "https://www.boamp.fr/pages/avis/?q=idweb:26-90286"
+}

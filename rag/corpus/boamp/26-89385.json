@@ -1,0 +1,45 @@
+{
+ "code_departement": [
+  "49"
+ ],
+ "datelimitereponse": "2026-11-05T11:00:00+00:00",
+ "dateparution": "2026-09-17",
+ "descripteur_libelle": [
+  "Assurance"
+ ],
+ "idweb": "26-89385",
+ "nomacheteur": "COMMUNE DE VERRIERES EN ANJOU",
+ "objet": "Souscription et gestion de contrats d’assurance",
+ "procedure_libelle": "Procédure Ouverte",
+ "secteur": "Assurance",
+ "sections": [
+  {
+   "section": "Objet du marché",
+   "texte": "Prestations de services d'assurances"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Souscription et gestion de contrats d’assurance"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Introduction des recours en application du décret Nº09-1456 du 27/11/2009 : - avant la conclusion du contrat, par référé précontractuel, conformément aux dispositions de l’article L 551-1 du Code de Justice Administrative. - par référé contractuel, conformément aux dispositions des articles L 551-13 et suivants du Code de Justice Administrative."
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Responsabilité générale"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Protection juridique et fonctionnelle"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Flotte automobile et auto missions"
+  }
+ ],
+ "type_marche": [
+  "SERVICES"
+ ],
+ "url_avis": "https://www.boamp.fr/pages/avis/?q=idweb:26-89385"
+}

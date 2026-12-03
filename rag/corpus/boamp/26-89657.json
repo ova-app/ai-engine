@@ -1,0 +1,41 @@
+{
+ "code_departement": [
+  "76"
+ ],
+ "datelimitereponse": "2026-10-23T10:00:00+00:00",
+ "dateparution": "2026-09-17",
+ "descripteur_libelle": [
+  "Assurance"
+ ],
+ "idweb": "26-89657",
+ "nomacheteur": "Mairie GOURNAY-EN-BRAY",
+ "objet": "ASSURANCES DE LA VILLE ET DES RÉSIDENCES AUTONOMIES DE GOURNAY-EN-BRAY",
+ "procedure_libelle": "Procédure Ouverte",
+ "secteur": "Assurance",
+ "sections": [
+  {
+   "section": "Objet du marché",
+   "texte": "ASSURANCES DE LA VILLE ET DES RÉSIDENCES AUTONOMIES DE GOURNAY-EN-BRAY"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Les stipulations du présent Cahier des clauses administratives particulières (CCAP) concernent : LES ASSURANCES DE LA VILLE ET DU CCAS DE GOURNAY-EN-BRAY Ce marché est réparti en 2 lots : - 1er lot : Dommages aux biens et Risques annexes - 2ème lot : Flotte automobile et Risques annexes"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "DOMMAGES AUX BIENS ET RISQUES ANNEXES"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Le marché est reconduit tacitement jusqu'à son terme. Le nombre de périodes de reconduction est fixé à 3. La durée de chaque période de reconduction est de 1 an. La durée maximale du contrat, toutes périodes confondues, est de 4 ans"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "ASSURANCE FLOTTE AUTOMOBILE ET RISQUES ANNEXES"
+  }
+ ],
+ "type_marche": [
+  "SERVICES"
+ ],
+ "url_avis": "https://www.boamp.fr/pages/avis/?q=idweb:26-89657"
+}

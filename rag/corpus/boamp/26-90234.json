@@ -1,0 +1,42 @@
+{
+ "code_departement": [
+  "77"
+ ],
+ "datelimitereponse": "2026-10-21T11:00:00+00:00",
+ "dateparution": "2026-09-19",
+ "descripteur_libelle": [
+  "Assurance",
+  "Véhicules"
+ ],
+ "idweb": "26-90234",
+ "nomacheteur": "COMMUNE DE MOISSY CRAMAYEL",
+ "objet": "Assurance flotte automobile et risques annexes",
+ "procedure_libelle": "Procédure Ouverte",
+ "secteur": "Assurance",
+ "sections": [
+  {
+   "section": "Objet du marché",
+   "texte": "Assurance flotte automobile"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Assurance flotte automobile (102 véhicules) et risques annexes (auto-misson) pour la ville et le CCAS"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Le DCE est téléchargeable gratuitement à l'adresse https://www.klekoon.com/detail-consultation/93563/1 (moteur de recherche edge recommandé)"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Avant la conclusion du marché, référé précontractuel dans les conditions fixées aux articles L.551-1 et suivants du code de justice administrative / Après la conclusion du marché, référé contractuel dans les conditions fixées aux articles L.551-13 et suivants du code de justice administrative ; recours en contestation de la validité du contrat dans un délai de 2 mois à compter de l'avis d'attribution (CE n°358994 du 04/04/2014)."
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Assurance flotte automobile (102 véhicules) et risques annexes (auto-mission) passé par le groupement de commande constitué de la ville de Moissy-Cramayel et du CCAS"
+  }
+ ],
+ "type_marche": [
+  "SERVICES"
+ ],
+ "url_avis": "https://www.boamp.fr/pages/avis/?q=idweb:26-90234"
+}

@@ -1,0 +1,133 @@
+{
+ "code_departement": [
+  "69",
+  "26",
+  "38",
+  "1",
+  "3",
+  "7",
+  "15",
+  "42",
+  "43"
+ ],
+ "datelimitereponse": "2026-10-09T16:00:00+00:00",
+ "dateparution": "2026-09-10",
+ "descripteur_libelle": [
+  "Assurance"
+ ],
+ "idweb": "26-87458",
+ "nomacheteur": "CMAR Auvergne Rhône Alpes",
+ "objet": "Assurances pour les besoins de la Chambre de Métiers et de l'Artisanat de Région Auvergne Rhône Alpes",
+ "procedure_libelle": "Procédure Ouverte",
+ "secteur": "Assurance",
+ "sections": [
+  {
+   "section": "Objet du marché",
+   "texte": "Assurances pour les besoins de la Chambre de Métiers et de l'Artisanat de Région Auvergne Rhône Alpes"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "La présente consultation concerne la passation des marchés publics d'assurances pour le compte de la Chambre de Métiers et de l'Artisanat Auvergne Rhône Alpes."
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Tous les établissements composants la Chambre des Métiers et de l'Artisanat Auvergne Rhône-Alpes sont décrits dans le Règlement de Consultation, en son article 1.01."
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Prix des prestations - Note sur 50"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Le critère prix est subdivisé tel quel : - Cotisation : Note sur /45 - Indexation : Note sur /5"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Valeur technique - Note sur 45"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Le critère valeur technique est subdivisé tel que : - Priorité des textes : /5 - Etendue des garanties : /10 - Montant des franchises : /10 - Montant des garanties : /10 - Gestion : /10"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Le critère RSE est noté sur 5. Les détails sont précisés dans le Règlement de Consultation."
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Lot n°1 - Dommages aux biens mobiliers et immobiliers"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Le souscripteur souhaite l'établissement d'un contrat d'assurances ayant pour objet de garantir les dommages matériels soudains et fortuits, causés directement aux seuls biens assurés et résultant d'un évènement garanti, et ce sous réserve de l'application des exclusions générales et limites ci-après, ainsi que, lorsqu'ils leur sont directement consécutifs : - les frais et pertes, - les pertes d'exploitation et / ou frais supplémentaires d'exploitation, - les conséquences pécuniaires des responsabilités encourues par l'assuré. La liste des garanties demandées et les dispositions contractuelles sont précisées dans le Cahier des Clauses Particulières du lot n°1."
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "L'intégralité des sites composant la Chambre de Métiers et de l'Artisanat Auvergne Rhône-Alpes est exposée en l'article 1.01 du Règlement de Consultation."
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Certaines variantes et prestations supplémentaires sont requises (lot 1 et lot 3). Veuillez consulter le Règlement de Consultation pour davantage de précisions."
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Lot n°2 - Responsabilité civile et risques annexes"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Le souscripteur souhaite l'établissement d'un contrat d'assurances garantissant notamment les conséquences pécuniaires de l'engagement de sa Responsabilité Civile ainsi que certains risques annexes. La liste des garanties demandées et les dispositions contractuelles sont précisées dans le Cahier des Clauses Particulières du lot n°2."
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Lot n°3 - Flotte véhicules et risques annexes"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Le souscripteur souhaite l'établissement d'un contrat d'assurances de type \" Flotte véhicules \" pour garantir l'ensemble de son parc de véhicules lui appartenant, lui étant confié ou qu'il a loué, ainsi que certains risques associés. La liste des garanties demandées et les dispositions contractuelles sont précisées dans le Cahier des Clauses Particulières du lot n°3."
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Lot n°4 - Accidents corporels"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Le souscripteur souhaite l'établissement d'un contrat d'assurances de type \" Flotte véhicules \" pour garantir l'ensemble de son parc de véhicules lui appartenant, lui étant confié ou qu'il a loué, ainsi que certains risques associés. La liste des garanties demandées et les dispositions contractuelles sont précisées dans le Cahier des Clauses Particulières du lot n°4."
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Lot n°5 - Assurance assistance rapatriement"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Le souscripteur souhaite l'établissement d'un contrat d'assurances de type \" Flotte véhicules \" pour garantir l'ensemble de son parc de véhicules lui appartenant, lui étant confié ou qu'il a loué, ainsi que certains risques associés. La liste des garanties demandées et les dispositions contractuelles sont précisées dans le Cahier des Clauses Particulières du lot n°5."
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Lot n°6 - Responsabilité civile dirigeants"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Le souscripteur souhaite l'établissement d'un contrat d'assurances garantissant notamment les conséquences pécuniaires de la Responsabilité Civile de ses Dirigeants (élus et administrateurs titulaires et suppléants, Directeur Général, Directeur Général Adjoint, directeurs de départements, cadres de direction, responsables de service et d'agence...). La liste des garanties demandées et les dispositions contractuelles sont précisées dans le Cahier des Clauses Particulières du lot n°6."
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Lot n°7 - Responsabilité Civile Garage"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Le souscripteur souhaite l'établissement d'un contrat d'assurance garantissant, selon la formule \" TOUS RISQUES SAUF \", les événements mettant en cause sa responsabilité du fait de l'ensemble de ses activités de réparation, entretien, assistance automobile effectuées pour compte de tiers. La liste des garanties demandées et les dispositions contractuelles sont précisées dans le Cahier des Clauses Particulières du lot n°7."
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Lot n°8 - Atteintes au système d'informations (\"Cyber risques\")"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Le souscripteur souhaite souscrire un contrat d'assurance garantissant les atteintes à son système d'information et leurs conséquences. La liste des garanties demandées et les dispositions contractuelles sont précisées dans le Cahier des Clauses Particulières du lot n°8."
+  }
+ ],
+ "type_marche": [
+  "SERVICES"
+ ],
+ "url_avis": "https://www.boamp.fr/pages/avis/?q=idweb:26-87458"
+}

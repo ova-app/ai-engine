@@ -1,0 +1,80 @@
+{
+ "code_departement": [
+  "42"
+ ],
+ "datelimitereponse": "2026-11-13T16:00:00+00:00",
+ "dateparution": "2026-10-14",
+ "descripteur_libelle": [
+  "Espaces verts",
+  "Menuiserie",
+  "Voirie",
+  "Quincaillerie (articles)"
+ ],
+ "idweb": "26-99061",
+ "nomacheteur": "Ville de Riorges",
+ "objet": "ACHAT DE FOURNITURES POUR L'ENTRETIEN DES BATIMENTS, DE LA VOIRIE ET DES ESPACES VERTS",
+ "procedure_libelle": "Procédure Ouverte",
+ "secteur": "Voirie",
+ "sections": [
+  {
+   "section": "Objet du marché",
+   "texte": "ACHAT DE FOURNITURES POUR L'ENTRETIEN DES BATIMENTS, DE LA VOIRIE ET DES ESPACES VERTS"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Achat de matériels et matériaux pour les services techniques et le service des polyvalents de la commune de Riorges"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Référé précontractuel : du début de la procédure jusqu'à la signature de marché. Référé contractuel : ouvert pendant un délai de un mois à compter de la parution de l'avis d'attribution annonçant la conclusion du marché, et de six mois dans le cas contraire. Recours pour excès de pouvoir : dans les 2 mois à compter de la publication de l'acte détachable du contrat. Recours de pleine juridiction : par tout candidat évincé dans un délai de 2 mois à compter de la parution de l'avis d'attribution"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "PRODUITS POUR MAÇONNER, CIMENTS, MORTIERS, MASTICS, PRODUITS DE SCELLEMENT VOIRIE ET BETON DE VOIRIE"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Montant HT maximum, toutes périodes de reconduction comprises 120 000 euro(s) HT"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Montant HT maximum, toutes périodes de reconduction comprises 140 000 euro(s) HT"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "PEINTURE ROUTIERE ET ENDUITS ROUTIERS"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "BETON PRET A L'EMPLOI"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "FIXATIONS ET CONSOMMABLES"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "PRODUITS METALLURGIQUES"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Montant HT maximum, toutes périodes de reconduction comprises 80 000 euro(s) HT"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "ENGRAIS SUBSTRATS SEMENCES"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Montant HT maximum, toutes périodes de reconduction comprises 100 000 euro(s) HT"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "FOURNITURES PLANTATIONS"
+  }
+ ],
+ "type_marche": [
+  "FOURNITURES"
+ ],
+ "url_avis": "https://www.boamp.fr/pages/avis/?q=idweb:26-99061"
+}

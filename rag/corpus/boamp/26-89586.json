@@ -1,0 +1,49 @@
+{
+ "code_departement": [
+  "44"
+ ],
+ "datelimitereponse": "2026-10-22T10:00:00+00:00",
+ "dateparution": "2026-09-17",
+ "descripteur_libelle": [
+  "Assurance"
+ ],
+ "idweb": "26-89586",
+ "nomacheteur": "LA BERNERIE EN RETZ",
+ "objet": "Prestation de services d'assurances",
+ "procedure_libelle": "Procédure Ouverte",
+ "secteur": "Assurance",
+ "sections": [
+  {
+   "section": "Objet du marché",
+   "texte": "MP2026-4-ASSURANCE 2027-2029"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "MP2026-4-ASSURANCE 2027-2029 Prestation de services d'assurances Lot unique: risque statutaires- code CPV 66512000-2 Pour la commune de la BERNERIE EN RETZ 44760"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "COMMUNE DE LA BERNERIE EN RETZ"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "La qualité technique"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "- La qualité de gestion"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "La responsabilité sociétale des entreprises"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Tribunal administratif de NANTES Référé précontractuel (avant signature) - art. L. 551-1 CJA Référé contractuel (après signature) - art. L. 551-13 CJA Recours de pleine juridiction - dans un délai de 2 mois á compter des mesures de publicité"
+  }
+ ],
+ "type_marche": [
+  "SERVICES"
+ ],
+ "url_avis": "https://www.boamp.fr/pages/avis/?q=idweb:26-89586"
+}

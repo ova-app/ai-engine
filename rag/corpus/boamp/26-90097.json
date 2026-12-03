@@ -1,0 +1,53 @@
+{
+ "code_departement": [
+  "11"
+ ],
+ "datelimitereponse": "2026-11-03T10:00:00+00:00",
+ "dateparution": "2026-09-18",
+ "descripteur_libelle": [
+  "Assurance"
+ ],
+ "idweb": "26-90097",
+ "nomacheteur": "COVALDEM 11",
+ "objet": "SERVICES D'ASSURANCES POUR LE COVALDEM11",
+ "procedure_libelle": "Procédure Ouverte",
+ "secteur": "Assurance",
+ "sections": [
+  {
+   "section": "Objet du marché",
+   "texte": "SERVICES D'ASSURANCES POUR LE COVALDEM11"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Lot 1 : assurance des dommages aux biens et des risques annexes Lot 2 : assurance des responsabilités et des risques annexes Lot 3 : assurance des véhicules à moteur et des risques annexes Lot 4 : assurance de la protection juridique de l'entité Lot 5 : assurance de la protection fonctionnelle des agents et des élus"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Les candidats disposent des voies de recours suivantes :  Le Référé pré-contractuel (articles L. 551-1 à L. 551-12 du Code de justice administrative) avant la signature du contrat.  Le Référé contractuel (articles L. 551-13 à L. 551-23 du Code de justice administrative) après la signature du contrat, dans les conditions prévues à l’article R. 551-7 du CJA.  Le Recours de pleine juridiction en contestation de la validité du contrat, ouvert aux tiers justifiant d’un intérêt lésé, et pouvant être exercé dans les 2 mois suivant la date à laquelle l’acheteur a effectué les mesures de publicité du contrat.  Le Recours pour excès de pouvoir, contre des clauses réglementaires du contrat ou contre une décision de l’acheteur, dans les 2 mois à compter de la notification ou de la publication de la décision attaquée."
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Lot 1 : assurance des dommages aux biens et des risques annexes"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Lot 2 : assurance des responsabilités et des risques annexes"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Lot 3 : assurance des véhicules à moteur et des risques annexes"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Lot 4 : assurance de la protection juridique de l'entité"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Lot 5 : assurance de la protection fonctionnelle des agents et des élus"
+  }
+ ],
+ "type_marche": [
+  "SERVICES"
+ ],
+ "url_avis": "https://www.boamp.fr/pages/avis/?q=idweb:26-90097"
+}

@@ -1,0 +1,54 @@
+{
+ "code_departement": [
+  "92"
+ ],
+ "datelimitereponse": "2026-11-12T16:00:00+00:00",
+ "dateparution": "2026-10-11",
+ "descripteur_libelle": [
+  "Mobilier urbain",
+  "Voirie"
+ ],
+ "idweb": "26-98233",
+ "nomacheteur": "Commune de La Garenne-Colombes",
+ "objet": "Fourniture et pose de lisses basses dans les jardins et espaces publics de la ville de La Garenne-Colombes",
+ "procedure_libelle": "Procédure Ouverte",
+ "secteur": "Voirie",
+ "sections": [
+  {
+   "section": "Objet du marché",
+   "texte": "Fourniture et pose de lisses basses dans les jardins et espaces publics de la ville de La Garenne-Colombes"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "La présente consultation concerne la fourniture et pose de lisses basses dans les jardins et espaces publics de la ville de La Garenne Colombes"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Les prestations font l’objet d’un accord-cadre mono-attributaire à bons de commande sans minimum et avec un maximum passé en application des articles R. 21621 à R.21626 et R. 216213 à R.216214 du Code de la commande publique Sans montant minimum annuel Montant maximum annuel : 300 000 € HT L’accord-cadre est conclu pour une période initiale de 1 an à compter de sa date de notification si elle lui est postérieure. Il peut être reconduit tacitement 3 fois une année."
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Prix des prestations"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Valeur environnementale de l'offre"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Valeur technique de l'offre"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "voir documents de la consultation"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Ce marché pourra être reconduit tacitement 3 fois une année"
+  }
+ ],
+ "type_marche": [
+  "FOURNITURES"
+ ],
+ "url_avis": "https://www.boamp.fr/pages/avis/?q=idweb:26-98233"
+}

@@ -1,0 +1,54 @@
+{
+ "code_departement": [
+  "77",
+  "75"
+ ],
+ "datelimitereponse": "2026-11-13T10:00:00+00:00",
+ "dateparution": "2026-09-20",
+ "descripteur_libelle": [
+  "Assurance"
+ ],
+ "idweb": "26-90599",
+ "nomacheteur": "Communauté de Communes du Pays de Montereau",
+ "objet": "Marchés de prestations d'assurances de la Communauté de Communes du Pays de Montereau (4 lots).",
+ "procedure_libelle": "Procédure Ouverte",
+ "secteur": "Assurance",
+ "sections": [
+  {
+   "section": "Objet du marché",
+   "texte": "Marchés de prestations d'assurances de la Communauté de Communes du Pays de Montereau (4 lots)."
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Le marché concerne la souscription et la gestion de contrats d'assurances (CPV n° 66510000-8) couvrant les risques spécifiés au règlement de la consultation, par la voie d’une procédure d’appel d’offres en application des articles R2161-1 à R2161-5 du code de la commande publique."
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Variantes autorisées dans les conditions définies dans le règlement de la consultation."
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Le prix n'est pas le seul critère d'attribution et tous les critères sont énoncés uniquement dans les documents du marché."
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Service auprès duquel des renseignements peuvent être obtenus concernant l’introduction des recours. Cf le Tribunal à l’adresse ci-dessous."
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Service auprès duquel des renseignements peuvent être obtenus concernant l’introduction des recours Cf le Tribunal à l’adresse ci-dessus."
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Responsabilité civile"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Service auprès duquel des renseignements peuvent être obtenus concernant l'introduction des recours Cf le Tribunal à l'adresse ci-dessus."
+  }
+ ],
+ "type_marche": [
+  "SERVICES"
+ ],
+ "url_avis": "https://www.boamp.fr/pages/avis/?q=idweb:26-90599"
+}

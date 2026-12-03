@@ -1,0 +1,52 @@
+{
+ "code_departement": [
+  "59"
+ ],
+ "datelimitereponse": "2026-11-30T11:00:00+00:00",
+ "dateparution": "2026-10-30",
+ "descripteur_libelle": [
+  "Espaces verts",
+  "Voirie",
+  "Assainissement",
+  "Eclairage public"
+ ],
+ "idweb": "26-105108",
+ "nomacheteur": "COMMUNAUTE D&#039;AGGLOMERATION VALENCIENNES METROPOLE",
+ "objet": "TRAVAUX D’AMENAGEMENT DES ESPACES PUBLICS DU QUARTIER DE CHASSE ROYALE PHASE 3 SUR LES COMMUNES DE VALENCIENNES ET DE LA SENTINELLE",
+ "procedure_libelle": "Procédure Ouverte",
+ "secteur": "Voirie",
+ "sections": [
+  {
+   "section": "Objet du marché",
+   "texte": "TRAVAUX D’AMENAGEMENT DES ESPACES PUBLICS DU QUARTIER DE CHASSE ROYALE PHASE 3 SUR LES COMMUNES DE VALENCIENNES ET DE LA SENTINELLE"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Le présent marché a pour objet la réalisation des travaux d’aménagement des espaces publics du quartier de Chasse Royale, dans le cadre de la phase 3 de l’opération. Ces travaux s’étendent sur le territoire des communes de Valenciennes et de la Sentinelle. Ces aménagements sont réalisés pour le compte de deux maîtres d’ouvrage, la communauté d’agglomération de Valenciennes Métropole et la communauté d’agglomération de la Porte du Hainaut. Périmètre d’intervention : - La rue Dubled - La Rue carrossable - Le passage de la Roseraie - La rue de la Roseraie - La rue Conrart - La rue Emile Zola - Les abords des résidences SIGH situées dans les rues Conrart et Zola - La rue nouvelle"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "voir documents de la consultation"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "LOT 1 – VOIRIE ET ASSAINISSEMENT"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "LOT 2 – ECLAIRAGE PUBLIC ET RESEAUX DIVERS"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "LOT 3 – ESPACES VERTS ET AMENAGEMENTS PAYSAGERS"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Lot 3 – ESPACES VERTS ET AMENAGEMENTS PAYSAGERS"
+  }
+ ],
+ "type_marche": [
+  "TRAVAUX"
+ ],
+ "url_avis": "https://www.boamp.fr/pages/avis/?q=idweb:26-105108"
+}

@@ -1,0 +1,73 @@
+{
+ "code_departement": [
+  "27"
+ ],
+ "datelimitereponse": "2026-11-04T15:00:00+00:00",
+ "dateparution": "2026-09-17",
+ "descripteur_libelle": [
+  "Assurance"
+ ],
+ "idweb": "26-89352",
+ "nomacheteur": "Commune Le Manoir",
+ "objet": "Prestations de services d'assurances",
+ "procedure_libelle": "Procédure Ouverte",
+ "secteur": "Assurance",
+ "sections": [
+  {
+   "section": "Objet du marché",
+   "texte": "Prestations de services d'assurances"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Prestations de services d'assurances Lot 1 : Dommages aux biens et Risques annexes Lot 2 : Responsabilité civile et Risques annexes Lot 3 : Flotte automobile et Risques annexes Lot 4 : Protection juridique Lot 5 : Risques statutaires"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "voir documents de la consultation"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Lot 1 : Dommages aux biens et Risques annexes"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Dommages aux biens et Risques annexes"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Le marché prend effet au 1er janvier 2027 jusqu'au 31 décembre 2027. Il est reconduit tacitement 3 fois pour la même durée. La durée maximum du marché est de 4 ans."
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Lot 2 : Responsabilité civile et Risques annexes"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Responsabilité civile et Risques annexes"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Lot 3 : Flotte automobile et Risques annexes"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Flotte automobile et Risques annexes"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Lot 4 : Protection juridique"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Protection juridique"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Lot 5 : Risques statutaires"
+  }
+ ],
+ "type_marche": [
+  "SERVICES"
+ ],
+ "url_avis": "https://www.boamp.fr/pages/avis/?q=idweb:26-89352"
+}

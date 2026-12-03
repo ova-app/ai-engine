@@ -1,0 +1,56 @@
+{
+ "code_departement": [
+  "68",
+  "67",
+  "90",
+  "88"
+ ],
+ "datelimitereponse": "2026-10-20T10:00:00+00:00",
+ "dateparution": "2026-09-16",
+ "descripteur_libelle": [
+  "Assurance"
+ ],
+ "idweb": "26-89080",
+ "nomacheteur": "Commune de Lutterbach",
+ "objet": "Souscription des contrats d'assurances pour la ville de LUTTERBACH",
+ "procedure_libelle": "Procédure Ouverte",
+ "secteur": "Assurance",
+ "sections": [
+  {
+   "section": "Objet du marché",
+   "texte": "Souscription des contrats d'assurances pour la ville de LUTTERBACH"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "assurance des dommages aux biens et des risques annexes"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Superficie à assurer : 21 850 M² Le candidat devra impérativement répondre à la solution de base"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "assurance des responsabilités et des risques annexes"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "- Masse salariale totale environ : 1 453 586 euros - Nombre total D'agents : 52 - Nombre d'élus : 29 Le candidat devra impérativement répondre à la solution de base"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "assurance des véhicules à moteur et des risques annexes"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "- Parc véhicules environ 33 véhicules et engins - Auto collaborateurs 5 000 km Le candidat devra impérativement répondre à la solution de base et à la prestation supplémentaire éventuelle ; PSE n°1 : Bris de machine"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "assurance de la protection juridique collectivité, agents et élus"
+  }
+ ],
+ "type_marche": [
+  "SERVICES"
+ ],
+ "url_avis": "https://www.boamp.fr/pages/avis/?q=idweb:26-89080"
+}

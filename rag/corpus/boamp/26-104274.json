@@ -1,0 +1,64 @@
+{
+ "code_departement": [
+  "42"
+ ],
+ "datelimitereponse": "2026-11-30T11:00:00+00:00",
+ "dateparution": "2026-10-28",
+ "descripteur_libelle": [
+  "Signalisation",
+  "Peinture (travaux)",
+  "Panneaux",
+  "Voirie"
+ ],
+ "idweb": "26-104274",
+ "nomacheteur": "Loire Forez agglomération",
+ "objet": "Signalisation verticale et horizontale",
+ "procedure_libelle": "Procédure Ouverte",
+ "secteur": "Voirie",
+ "sections": [
+  {
+   "section": "Objet du marché",
+   "texte": "Signalisation verticale et horizontale"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "La présente consultation concerne la création, l'entretien et la fourniture de la signalisation verticale et horizontale sur les voiries d'intérêt communautaire des communes de Loire Forez agglomération"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Le dossier de consultation des entreprises est téléchargeable sur le site internet de Loire Forez agglomération : www.loireforez.fr"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Valeur environnementale"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Prix des prestations"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Un référé précontractuel (article L 551-1 du Code de justice administrative) pourra être introduit avant la conclusion du contrat. Un recours pour excès de pouvoir (article R 421-1 et suivants du Code de justice administrative) pourra être introduit dans un délai de deux mois à compter de la publication ou de la notification de la décision attaquée, et avant la conclusion du contrat. Une requête en référé-suspension peut être introduite simultanément. Un recours de pleine juridiction (article L 521-1 du Code de justice administrative) pourra être formé par tout candidat évincé contestant la légalité de tout ou partie du contrat conclu, et le cas échéant pour obtenir le versement de dommages et intérêts, dans un délai de deux mois à compter de la publicité de la conclusion du marché. Une requête en référé-suspension peut être introduite simultanément. Un recours indemnitaire (article R 421-1 et suivants du Code de justice administrative) pourra être introduit dans les deux mois à compter d'une décision expresse ou tacite de rejet d'une demande préalable, et sous réserve des dispositions relatives à la prescription quadriennale"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Signalisation verticale et horizontale - Secteur nord"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Montant minimum annuel : 50 000 euro(s) Ht Montant maximum annuel : 200 000 euro(s) Ht"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "L'accord-cadre est conclu pour une période initiale de 1 an reconductible 3 fois 1 an"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Signalisation verticale et horizontale - Secteur sud"
+  }
+ ],
+ "type_marche": [
+  "FOURNITURES"
+ ],
+ "url_avis": "https://www.boamp.fr/pages/avis/?q=idweb:26-104274"
+}

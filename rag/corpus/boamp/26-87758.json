@@ -1,0 +1,85 @@
+{
+ "code_departement": [
+  "31"
+ ],
+ "datelimitereponse": "2026-10-27T11:00:00+00:00",
+ "dateparution": "2026-09-11",
+ "descripteur_libelle": [
+  "Assurance"
+ ],
+ "idweb": "26-87758",
+ "nomacheteur": "EHPAD ELVIRE GAY",
+ "objet": "Marché d'assurances pour les membres du groupement de commandes EHPAD FPH Haute -Garonne 31",
+ "procedure_libelle": "Procédure Ouverte",
+ "secteur": "Assurance",
+ "sections": [
+  {
+   "section": "Objet du marché",
+   "texte": "Marché d'assurances pour les membres du groupement de commandes EHPAD FPH Haute -Garonne 31"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Services d'assurances"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Assurances responsabilité civile et risques annexes"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Assurances dommages aux biens et risques annexes"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Assurance protection juridique"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "FLOTTE AUTO GDC EHPAD 31"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Assurance flotte auto et risques annexes"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Assurance prestations statutaires EHPAD BARBAZAN"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "PS EHPAD BOULOGNE SUR GESSE"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Assurance prestations statutaires EHPAD BOULOGNE SUR GESSE"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Assurance prestations statutaires EHPAD CARBONNE"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Assurance prestations statutaires EHPAD CAZERES"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "PS EHPAD L'ISLE EN DODON"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Assurance prestations statutaires EHPAD L'ISLE EN DODON"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Assurance prestations statutaires EHPAD RIEUMES"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Assurances accidents corporels"
+  }
+ ],
+ "type_marche": [
+  "SERVICES"
+ ],
+ "url_avis": "https://www.boamp.fr/pages/avis/?q=idweb:26-87758"
+}

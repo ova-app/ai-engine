@@ -1,0 +1,49 @@
+{
+ "code_departement": [
+  "75"
+ ],
+ "datelimitereponse": "2026-09-15T17:00:00+00:00",
+ "dateparution": "2026-09-11",
+ "descripteur_libelle": [
+  "Assurance"
+ ],
+ "idweb": "26-87593",
+ "nomacheteur": "GIE GROUPE CCIR PARIS ILE FRANCE",
+ "objet": "Souscription des contrats d’assurances pour ​les besoins du Groupe CCIR​ Paris - Île de France​",
+ "procedure_libelle": "Procédure Ouverte",
+ "secteur": "Assurance",
+ "sections": [
+  {
+   "section": "Objet du marché",
+   "texte": "Souscription des contrats d’assurances pour les besoins du groupe CCIR Paris Ile-de-France"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "La présente consultation a pour objet la souscription des contrats d’assurances pour les besoins du Groupe CCIR Paris Île de France. La présente consultation est composée de 5 lots. Le lot n°1 ASSURANCE TOUS RISQUES EXPOSITIONS ET OBJETS D'ART ne fait pas l’objet de la présente procédure et fera l’objet d’une consultation ultérieure."
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Assurance RC Mandataires Sociaux"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "La présente consultation a pour objet la souscription des contrats d’assurances pour les besoins du Groupe CCIR Paris Île de France"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Assurances Automobiles et des Risques annexes (auto-mission)"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Assurance protection juridique"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Assurance Individuelle accident ou Assistance Rapatriement"
+  }
+ ],
+ "type_marche": [
+  "SERVICES"
+ ],
+ "url_avis": "https://www.boamp.fr/pages/avis/?q=idweb:26-87593"
+}

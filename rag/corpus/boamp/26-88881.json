@@ -1,0 +1,49 @@
+{
+ "code_departement": [
+  "59"
+ ],
+ "datelimitereponse": "2026-10-21T12:00:00+00:00",
+ "dateparution": "2026-09-16",
+ "descripteur_libelle": [
+  "Assurance"
+ ],
+ "idweb": "26-88881",
+ "nomacheteur": "Université de Lille",
+ "objet": "Prestations de services d’assurances pour l’Université de Lille",
+ "procedure_libelle": "Procédure Ouverte",
+ "secteur": "Assurance",
+ "sections": [
+  {
+   "section": "Objet du marché",
+   "texte": "Prestations de services d’assurances pour l’Université de Lille"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Le présent marché a pour objet les prestations de services d’assurance pour l’Université de Lille."
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Référé précontractuel : avant la conclusion du contrat, dans un délai de 11 jours à compter de la date d'envoi de la notification du rejet ou de la candidature. Référé contractuel : à compter de la conclusion du contrat : Soit au plus tard le 31ème jour suivant la publicité d'un avis d'attribution. Soit jusqu'à l'expiration d'un délai de 6 mois à compter du lendemain du jour de la conclusion du contrat en l'absence de publication d'un avis d'attribution"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Assurance multirisques dommages aux biens dont tous risques expositions"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Assurance bris de machine et tous risque informatique"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Assurance responsabilité civile et protection juridique"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Assurance individuelle accident"
+  }
+ ],
+ "type_marche": [
+  "SERVICES"
+ ],
+ "url_avis": "https://www.boamp.fr/pages/avis/?q=idweb:26-88881"
+}

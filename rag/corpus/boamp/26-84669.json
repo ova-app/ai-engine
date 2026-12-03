@@ -1,0 +1,29 @@
+{
+ "code_departement": [
+  "5"
+ ],
+ "datelimitereponse": "2026-09-18T10:00:00+00:00",
+ "dateparution": "2026-09-02",
+ "descripteur_libelle": [
+  "Assurance"
+ ],
+ "idweb": "26-84669",
+ "nomacheteur": "Mairie d'Orcières",
+ "objet": "DO Commune d'Orcières. Souscription des contrats d'assurance « DOMMAGES OUVRAGE et GARANTIES DIVERSES » applicables à l'opération de construction suivante : TRAVAUX DE CONSTRUCTION D'UN PARKING, D'UNE",
+ "procedure_libelle": "Procédure Ouverte",
+ "secteur": "Assurance",
+ "sections": [
+  {
+   "section": "Objet du marché",
+   "texte": "DO Commune d'Orcières. Souscription des contrats d'assurance « DOMMAGES OUVRAGE et GARANTIES DIVERSES » applicables à l'opération de construction suivante : TRAVAUX DE CONSTRUCTION D'UN PARKING, D'UNE SALLE POLYVALENTE ET D'UNE PLACE"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "La consultation est composée d'un lot unique. Le marché sera attribué à un prestataire unique ou à un groupement d'opérateurs économiques. les opérateurs économiques groupés devront, au stade de l'attribution, adopter la forme juridique d'un groupement conjoint avec mandataire. En cas de coassurance, elle devra être formée dès la remise des offres"
+  }
+ ],
+ "type_marche": [
+  "SERVICES"
+ ],
+ "url_avis": "https://www.boamp.fr/pages/avis/?q=idweb:26-84669"
+}

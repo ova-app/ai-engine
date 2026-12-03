@@ -1,0 +1,49 @@
+{
+ "code_departement": [
+  "78"
+ ],
+ "datelimitereponse": "2026-11-26T11:00:00+00:00",
+ "dateparution": "2026-10-24",
+ "descripteur_libelle": [
+  "Voirie",
+  "Véhicules (location)",
+  "Assurance",
+  "Maintenance",
+  "Nettoyage urbain"
+ ],
+ "idweb": "26-102912",
+ "nomacheteur": "CU Grand Paris Seine & Oise",
+ "objet": "Accord-cadre mono-attributaire à marchés subséquents de location de longue durée, entretien et assurance de balayeuses compactes de 4 mètres cube - catégorie I et II",
+ "procedure_libelle": "Procédure Ouverte",
+ "secteur": "Voirie",
+ "sections": [
+  {
+   "section": "Objet du marché",
+   "texte": "Accord-cadre mono-attributaire à marchés subséquents de location de longue durée, entretien et assurance de balayeuses compactes de 4 mètres cube - catégorie I et II"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Le contrat porte sur les prestations suivantes : Accord-cadre mono-attributaire à marchés subséquents de location de longue durée, entretien et assurance de balayeuses compactes de 4 mètres cube - catégorie I et II"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Aubergenville, 78410"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Balayeuses compactes de 4 mètres cube catégorie I (non bridée)"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Territoire de la Communauté urbaine du Grand Paris Seine et Oise (Gpseo)"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Balayeuses compactes de 4 mètres cube catégorie II (bridée à moins de 25 km/h)"
+  }
+ ],
+ "type_marche": [
+  "FOURNITURES"
+ ],
+ "url_avis": "https://www.boamp.fr/pages/avis/?q=idweb:26-102912"
+}

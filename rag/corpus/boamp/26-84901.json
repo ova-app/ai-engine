@@ -1,0 +1,37 @@
+{
+ "code_departement": [
+  "976"
+ ],
+ "datelimitereponse": "2026-10-02T11:00:00+00:00",
+ "dateparution": "2026-09-02",
+ "descripteur_libelle": [
+  "Assurance"
+ ],
+ "idweb": "26-84901",
+ "nomacheteur": "CENTRE HOSPITALIER DE MAYOTTE",
+ "objet": "Prestation de service relative aux assurances Dommages aux Biens et Flotte Automobile du Centre Hospitalier de Mayotte",
+ "procedure_libelle": "Procédure Ouverte",
+ "secteur": "Assurance",
+ "sections": [
+  {
+   "section": "Objet du marché",
+   "texte": "Prestation de service relative aux assurances Dommages aux Biens et Flotte Automobile du Centre Hospitalier de Mayotte"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Les voies de recours ouvertes aux candidats sont les suivantes : Référé précontractuel prévu aux articles L.551-1 à L.551-12 du Code de justice administrative (CJA), et pouvant être exercé avant la signature du contrat. Référé contractuel prévu aux articles L.551-13 à L.551-23 du CJA, et pouvant être exercé dans les délais prévus à l'article R. 551-7 du CJA. Recours de pleine juridiction ouvert aux tiers justifiant d'un intérêt lésé, et pouvant être exercé dans les deux mois suivant la date à laquelle la conclusion du contrat est rendue publique."
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Dommages aux Biens ou pertes"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Dommages aux biens (Hébergement)"
+  }
+ ],
+ "type_marche": [
+  "SERVICES"
+ ],
+ "url_avis": "https://www.boamp.fr/pages/avis/?q=idweb:26-84901"
+}

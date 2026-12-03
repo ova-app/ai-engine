@@ -1,0 +1,77 @@
+{
+ "code_departement": [
+  "23"
+ ],
+ "datelimitereponse": "2026-10-23T10:00:00+00:00",
+ "dateparution": "2026-09-20",
+ "descripteur_libelle": [
+  "Assurance"
+ ],
+ "idweb": "26-90574",
+ "nomacheteur": "Commune de Felletin",
+ "objet": "Marché de services relatif à la prestation d'assurance pour les besoins de la commune de Felletin",
+ "procedure_libelle": "Procédure Ouverte",
+ "secteur": "Assurance",
+ "sections": [
+  {
+   "section": "Objet du marché",
+   "texte": "Marché de services relatif à la prestation d'assurance pour les besoins de la commune de Felletin"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "\" Dommages aux biens et risques annexes \" - Lot n° 1. \" Responsabilité et risques annexes \" - Lot n° 2. \" Flotte automobile et risques annexes \" - Lot n° 3. \" Risques statutaires du personnel \" - Lot n° 4. \" Protection juridique des personnes physiques \" - Lot n° 5."
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Lot 1 : Dommages aux biens et risques annexes"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Assurance \" Dommages aux biens et risques annexes \""
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Pour la valeur estimée, il est pris comme référence : Offre de base"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Lot 2 : Responsabilité et risques annexes"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Assurance \" Responsabilité et risques annexes \" - La prestation supplémentaire éventuelle est définie au cahier des clauses techniques particulières."
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Pour la valeur estimée, il est pris comme référence : Offre de base / offre de base + toutes les prestations supplémentaires éventuelles"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Lot 3 : Flotte automobile et risques annexes"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Assurance \" Flotte automobile et risques annexes \" - La prestation supplémentaire éventuelle est définie au cahier des clauses techniques particulières."
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Lot 4 : Risques statutaires du personnel"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Assurance \" Risques statutaires du personnel \""
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Lot 5 : Protection juridique des personnes physiques"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Assurance \" Protection juridique des personnes physiques \""
+  }
+ ],
+ "type_marche": [
+  "SERVICES"
+ ],
+ "url_avis": "https://www.boamp.fr/pages/avis/?q=idweb:26-90574"
+}

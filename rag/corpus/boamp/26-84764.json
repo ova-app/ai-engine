@@ -1,0 +1,61 @@
+{
+ "code_departement": [
+  "49"
+ ],
+ "datelimitereponse": "2026-10-27T11:00:00+00:00",
+ "dateparution": "2026-09-02",
+ "descripteur_libelle": [
+  "Assurance"
+ ],
+ "idweb": "26-84764",
+ "nomacheteur": "Commune de Beaufort en Anjou",
+ "objet": "Souscription et gestion de contrats d'assurance à effet du 1er janvier 2027",
+ "procedure_libelle": "Procédure Ouverte",
+ "secteur": "Assurance",
+ "sections": [
+  {
+   "section": "Objet du marché",
+   "texte": "Souscription et gestion de contrats d'assurance à effet du 1er janvier 2027"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "La présente consultation a pour objet la souscription et la gestion des contrats d'assurance du pouvoir adjudicateur, incluant les prestations d'assurance et de gestion pour les lots suivants : Dommages aux biens, Responsabilité générale, Protection juridique et fonctionnelle"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Agrément Acpr en cours de validité pour les assureurs ; inscription à l'Orias en cours de validité pour les intermédiaires"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Déclaration concernant le chiffre d'affaires global du candidat sur les trois derniers exercices disponibles"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Qualité des garanties du contrat"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Qualité des prestations de gestion"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Responsabilité Sociétale des Entreprises (Rse)"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Mairie de Beaufort-en-Anjou"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Responsabilité générale"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Protection juridique et fonctionnelle"
+  }
+ ],
+ "type_marche": [
+  "SERVICES"
+ ],
+ "url_avis": "https://www.boamp.fr/pages/avis/?q=idweb:26-84764"
+}

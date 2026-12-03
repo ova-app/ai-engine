@@ -1,0 +1,38 @@
+{
+ "code_departement": [
+  "93"
+ ],
+ "datelimitereponse": "2026-11-19T11:00:00+00:00",
+ "dateparution": "2026-10-16",
+ "descripteur_libelle": [
+  "Voirie",
+  "Voirie et réseaux divers"
+ ],
+ "idweb": "26-99866",
+ "nomacheteur": "Département de la Seine-Saint-Denis",
+ "objet": "Travaux d'entretien, d'aménagement, de réfection et d'amélioration des chaussées des rues départementales",
+ "procedure_libelle": "Procédure Ouverte",
+ "secteur": "Voirie",
+ "sections": [
+  {
+   "section": "Objet du marché",
+   "texte": "Travaux d'entretien, d'aménagement, de réfection et d'amélioration des chaussées des rues départementales"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Le contrat porte sur les travaux d'entretien, d'aménagement, de réfection et d'amélioration des chaussées des rues départementales de la Seine-Saint-Denis. Des interventions sous astreinte et des opérations de requalification structurantes sont également prévues dans le présent accord-cadre. La description des ouvrages et leurs spécifications techniques sont indiquées dans le Cahier des Clauses Techniques Particulières (C.C.T.P.). Conformément aux dispositions de l'article L. 2113-10 du Code de la commande publique, le présent accord-cadre est décomposé en deux lots géographiques : - Lot n°1 : Territoire Nord ; - Lot n°2 : Territoire Sud. Il s'agit d'un accord-cadre mixte à bons de commande et marchés subséquents avec minimum et maximum multi attributaire de travaux pour une durée de 4 ans. - Lot 1 : Territoire Nord : 4 attributaires maximum (sous réserve d'un nombre suffisant de candidatures et d'offres satisfaisantes aux conditions du marché). - Lot 2 : Territoire Sud : 3 attributaires maximum (sous réserve d'un nombre suffisant de candidatures et d'offres satisfaisantes aux conditions du marché)"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Lot n°1 : Territoire Nord"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Lot n°2 : Territoire Sud"
+  }
+ ],
+ "type_marche": [
+  "TRAVAUX"
+ ],
+ "url_avis": "https://www.boamp.fr/pages/avis/?q=idweb:26-99866"
+}

@@ -1,0 +1,42 @@
+{
+ "code_departement": [
+  "35"
+ ],
+ "datelimitereponse": "2026-10-09T10:00:00+00:00",
+ "dateparution": "2026-09-10",
+ "descripteur_libelle": [
+  "Assurance",
+  "Prestations de services"
+ ],
+ "idweb": "26-87129",
+ "nomacheteur": "Rennes School of Business",
+ "objet": "Protection sociale complémentaire des salariés",
+ "procedure_libelle": "Procédure Ouverte",
+ "secteur": "Assurance",
+ "sections": [
+  {
+   "section": "Objet du marché",
+   "texte": "Protection sociale complémentaire des salariés"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "La consultation a pour objet la souscription, la mise en place, l'assurance et la gestion de régimes collectifs de protection sociale complémentaire au bénéfice des salariés de l'École, dans les conditions définies par le CCTP, le CCAP et leurs annexes"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Prévoyance collective obligatoire couvrant l'ensemble du personnel ;"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Durée du marché une année, renouvelable 3 fois une année (1+1+1+1="
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Retraite supplémentaire sous la forme d'un plan d'épargne retraite d'entreprise obligatoire (PERO)"
+  }
+ ],
+ "type_marche": [
+  "SERVICES"
+ ],
+ "url_avis": "https://www.boamp.fr/pages/avis/?q=idweb:26-87129"
+}

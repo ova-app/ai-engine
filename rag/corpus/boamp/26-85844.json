@@ -1,0 +1,53 @@
+{
+ "code_departement": [
+  "971"
+ ],
+ "datelimitereponse": "2026-09-30T21:30:00+00:00",
+ "dateparution": "2026-09-05",
+ "descripteur_libelle": [
+  "Assurance"
+ ],
+ "idweb": "26-85844",
+ "nomacheteur": "Commune de Lamentin",
+ "objet": "Marché de prestation de services d’assurances pour le groupement de commandes Ville de Lamentin, Caisse des Écoles et Centre Communal d’Action Sociale.",
+ "procedure_libelle": "Procédure Ouverte",
+ "secteur": "Assurance",
+ "sections": [
+  {
+   "section": "Objet du marché",
+   "texte": "Marché de prestation de services d’assurances pour le groupement de commandes Ville de Lamentin, Caisse des Écoles et Centre Communal d’Action Sociale."
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Le présent marché a pour objet la mission de services d’assurances passé dans le cadre du groupement de commandes."
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "voir documents de la consultation"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Responsabilité Civile Générale (RC)"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Dommages aux Biens – Bris de Machines – Tous Risques Informatiques & Autres Matériels (DAB)"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Risques Statutaires (RS)"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Risques Cyber Sécurité"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Protection Fonctionnelle"
+  }
+ ],
+ "type_marche": [
+  "SERVICES"
+ ],
+ "url_avis": "https://www.boamp.fr/pages/avis/?q=idweb:26-85844"
+}

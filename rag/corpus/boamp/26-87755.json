@@ -1,0 +1,53 @@
+{
+ "code_departement": [
+  "40"
+ ],
+ "datelimitereponse": "2026-10-19T10:00:00+00:00",
+ "dateparution": "2026-09-11",
+ "descripteur_libelle": [
+  "Assurance"
+ ],
+ "idweb": "26-87755",
+ "nomacheteur": "VILLE DE SAINT-PAUL-LES-DAX",
+ "objet": "SERVICES D’ASSURANCES POUR  LA VILLE DE SAINT-PAUL-LES-DAX ET SON CCAS",
+ "procedure_libelle": "Procédure Ouverte",
+ "secteur": "Assurance",
+ "sections": [
+  {
+   "section": "Objet du marché",
+   "texte": "SERVICES D’ASSURANCES POUR LA VILLE DE SAINT-PAUL-LES-DAX ET SON CCAS"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "voir documents de la consultation"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Assurance des dommages aux biens et des risques annexes"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Assurance des dommages aux biens et des risques annexes - Prestation supplémentaire éventuelle n°1 : Pertes financières du Casino"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Assurance des responsabilités et des risques annexes"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Assurance des véhicules à moteur et des risques annexes"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Assurance de la protection juridique de la collectivité et des agents et des élus"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Assurance des prestations statutaires"
+  }
+ ],
+ "type_marche": [
+  "SERVICES"
+ ],
+ "url_avis": "https://www.boamp.fr/pages/avis/?q=idweb:26-87755"
+}

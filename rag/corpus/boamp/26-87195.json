@@ -1,0 +1,49 @@
+{
+ "code_departement": [
+  "90"
+ ],
+ "datelimitereponse": "2026-10-12T10:00:00+00:00",
+ "dateparution": "2026-09-10",
+ "descripteur_libelle": [
+  "Couverture",
+  "Equipement sportif",
+  "Gros oeuvre",
+  "Menuiserie",
+  "Voirie"
+ ],
+ "idweb": "26-87195",
+ "nomacheteur": "Ville Belfort",
+ "objet": "Aménagement d'une plaine des sports sur le site du stade Serzian - Lots 2/10/15/19",
+ "procedure_libelle": "Procédure Ouverte",
+ "secteur": "Voirie",
+ "sections": [
+  {
+   "section": "Objet du marché",
+   "texte": "Aménagement d'une plaine des sports sur le site du stade Serzian - Lots 2/10/15/19"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Le contrat comporte des tranches optionnelles définies au cahier des charges. Chaque lot fera l'objet d'une attribution séparée. Les prestations sont réglées par des prix forfaitaires. Relance des lots 2/10/15/19 qui sont considérés comme des petits lots selon l'article R2123-1-2° du code de la commande publique"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "L'exécution des prestations débute à compter de la date de notification du contrat. Une retenue de garantie est prévue au contrat. Elle peut être remplacée par une garantie à première demande. Le contrat prévoit le versement d'une avance, sans obligation de constituer une garantie financière pour en bénéficier. Les prix sont révisables. Le paiement des prestations se fera dans le respect du délai global de paiement applicable à l'acheteur"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Voiries et aménagements de surfaces"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Le contrat comporte des tranches optionnelles définies au cahier des charges"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Menuiseries extérieures aluminium"
+  }
+ ],
+ "type_marche": [
+  "TRAVAUX"
+ ],
+ "url_avis": "https://www.boamp.fr/pages/avis/?q=idweb:26-87195"
+}

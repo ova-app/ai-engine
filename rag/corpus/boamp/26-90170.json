@@ -1,0 +1,37 @@
+{
+ "code_departement": [
+  "75"
+ ],
+ "datelimitereponse": "2026-10-23T09:00:00+00:00",
+ "dateparution": "2026-09-19",
+ "descripteur_libelle": [
+  "Assurance"
+ ],
+ "idweb": "26-90170",
+ "nomacheteur": "Caisse d'Assurance Vieillesse des Pharmaciens",
+ "objet": "Marché de service relatif à la prestation d'assurance « Responsabilité et risques annexes » pour les besoins de la Caisse d'assurance vieillesse des pharmaciens (CAVP)",
+ "procedure_libelle": "Procédure Ouverte",
+ "secteur": "Assurance",
+ "sections": [
+  {
+   "section": "Objet du marché",
+   "texte": "Marché de service relatif à la prestation d'assurance « Responsabilité et risques annexes » pour les besoins de la Caisse d'assurance vieillesse des pharmaciens (CAVP)"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Souscription du contrat d'assurance « Responsabilité et risques annexes » au profit de la Caisse d'assurance vieillesse des pharmaciens (CAVP)"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "La Cavp est un organisme privé chargé d'une mission de service public. Pour tout renseignement complémentaire concernant cette consultation, les candidats transmettent impérativement leur demande par l'intermédiaire du profil d'acheteur du pouvoir adjudicateur dans les conditions du règlement de la consultation. Les recours pouvant être exercés sont les référés précontractuels et contractuels tels que prévus aux articles 1441-1 et suivants du Code de procédure civile et selon les articles 2 et 11 de l'ordonnance n°2009515 du 7 mai 2009. Le référé précontractuel peut être exercé jusqu'à la signature du marché et le référé contractuel, à partir de la signature du marché"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Cf. le greffe du Tribunal à l'adresse ci-dessus"
+  }
+ ],
+ "type_marche": [
+  "SERVICES"
+ ],
+ "url_avis": "https://www.boamp.fr/pages/avis/?q=idweb:26-90170"
+}

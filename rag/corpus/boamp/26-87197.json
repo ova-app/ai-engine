@@ -1,0 +1,45 @@
+{
+ "code_departement": [
+  "90"
+ ],
+ "datelimitereponse": "2026-10-12T13:00:00+00:00",
+ "dateparution": "2026-09-10",
+ "descripteur_libelle": [
+  "Couverture",
+  "Equipement sportif",
+  "Gros oeuvre",
+  "Menuiserie",
+  "Voirie"
+ ],
+ "idweb": "26-87197",
+ "nomacheteur": "Ville Belfort",
+ "objet": "Aménagement d'une plaine des sports sur le site du stade Serzian- Lots 7 et 21",
+ "procedure_libelle": "Procédure Ouverte",
+ "secteur": "Voirie",
+ "sections": [
+  {
+   "section": "Objet du marché",
+   "texte": "Aménagement d'une plaine des sports sur le site du stade Serzian- Lots 7 et 21"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Chaque lot fera l'objet d'une attribution séparée. Les prestations sont réglées par des prix forfaitaires. Relance des lots 7 et 21"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "L'exécution des prestations débute à compter de la date de notification du contrat.<br/>Une retenue de garantie est prévue au contrat. Elle peut être remplacée par une garantie à première demande.<br/>Le contrat prévoit le versement d'une avance, sans obligation de constituer une garantie financière pour en bénéficier.<br/>Les prix sont révisables.<br/>Le paiement des prestations se fera dans le respect du délai global de paiement applicable à l'acheteur.<br/>"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Gros oeuvre&amp;lt;br/&amp;gt;"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Infiltrométrie&amp;lt;br/&amp;gt;"
+  }
+ ],
+ "type_marche": [
+  "TRAVAUX"
+ ],
+ "url_avis": "https://www.boamp.fr/pages/avis/?q=idweb:26-87197"
+}

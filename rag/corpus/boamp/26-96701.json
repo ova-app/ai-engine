@@ -1,0 +1,33 @@
+{
+ "code_departement": [
+  "971"
+ ],
+ "datelimitereponse": "2026-11-06T11:00:00+00:00",
+ "dateparution": "2026-10-08",
+ "descripteur_libelle": [
+  "Voirie"
+ ],
+ "idweb": "26-96701",
+ "nomacheteur": "Ville de Le Moule",
+ "objet": "FAUCHAGE ET DE DEBROUSSAILLAGE SUR LE TERRITOIRE DE LA VILLE DE LE MOULE",
+ "procedure_libelle": "Procédure Ouverte",
+ "secteur": "Voirie",
+ "sections": [
+  {
+   "section": "Objet du marché",
+   "texte": "FAUCHAGE ET DE DEBROUSSAILLAGE SUR LE TERRITOIRE DE LA VILLE DE LE MOULE"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "FAUCHAGE ET DEBROUSSAILLAGE SUR LE TERRITOIRE DE LA VILLE DE LE MOULE"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Référé précontractuel : pendant toute la durée de la procédure de passation jusqu'à la signature du contrat (article L.551-1 du - Référé contractuel après la signature du contrat (articles L.551-13 à L. 551-23, et R. 551-7 à R. 551-10 du code de justice administrative):"
+  }
+ ],
+ "type_marche": [
+  "SERVICES"
+ ],
+ "url_avis": "https://www.boamp.fr/pages/avis/?q=idweb:26-96701"
+}

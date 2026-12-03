@@ -1,0 +1,45 @@
+{
+ "code_departement": [
+  "56"
+ ],
+ "datelimitereponse": "2026-10-19T10:00:00+00:00",
+ "dateparution": "2026-09-11",
+ "descripteur_libelle": [
+  "Assurance"
+ ],
+ "idweb": "26-87520",
+ "nomacheteur": "Mairie de Quiberon",
+ "objet": "Marché de service relatif à la prestation d'assurance pour les besoins de la Ville de Quiberon",
+ "procedure_libelle": "Procédure Ouverte",
+ "secteur": "Assurance",
+ "sections": [
+  {
+   "section": "Objet du marché",
+   "texte": "Marché de service relatif à la prestation d'assurance pour les besoins de la Ville de Quiberon"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Marché de service relatif à la prestation d'assurance pour les besoins de la Ville de Quiberon Marché divisé en 3 lots : - lot 1 : Responsabilité et risques annexes - lot 2 : Flotte automobiles et risques annexes - lot 3 : Risques statutaires du personnel"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "voir documents de la consultation"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Assurance \"Responsabilité et risques annexes\""
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Assurance \"Flotte automobile et risques annexes\""
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Assurance \"Risques statutaires du personnel\""
+  }
+ ],
+ "type_marche": [
+  "SERVICES"
+ ],
+ "url_avis": "https://www.boamp.fr/pages/avis/?q=idweb:26-87520"
+}

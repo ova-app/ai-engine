@@ -1,0 +1,80 @@
+{
+ "code_departement": [
+  "38",
+  "69",
+  "1",
+  "7",
+  "42",
+  "43",
+  "73",
+  "74"
+ ],
+ "datelimitereponse": "2026-10-15T10:00:00+00:00",
+ "dateparution": "2026-09-12",
+ "descripteur_libelle": [
+  "Assurance"
+ ],
+ "idweb": "26-88037",
+ "nomacheteur": "MAIRIE DE CROLLES",
+ "objet": "Prestation de services d'assurance",
+ "procedure_libelle": "Procédure Ouverte",
+ "secteur": "Assurance",
+ "sections": [
+  {
+   "section": "Objet du marché",
+   "texte": "Prestation de services d'assurance"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Consultation pour la souscription des contrats d'assurances"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "LOT 1 Responsabilité civile"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Assurance responsabilité civile"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Pse décrites dans les documents de consultation"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "LOT 2 Protection fonctionnelle"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Assurance Protection fonctionnelle"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "LOT 3 Protection juridique"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Assurance Protection juridique"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Assurance Automobile"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "LOT 5 Dommages aux biens"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Assurance Dommages aux biens"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Assurance Cyber-Risques"
+  }
+ ],
+ "type_marche": [
+  "SERVICES"
+ ],
+ "url_avis": "https://www.boamp.fr/pages/avis/?q=idweb:26-88037"
+}

@@ -1,0 +1,45 @@
+{
+ "code_departement": [
+  "972"
+ ],
+ "datelimitereponse": "2026-10-09T16:00:00+00:00",
+ "dateparution": "2026-09-05",
+ "descripteur_libelle": [
+  "Assurance"
+ ],
+ "idweb": "26-85783",
+ "nomacheteur": "CAP NORD MARTINIQUE",
+ "objet": "Souscription de polices d’assurances pour les services de cap nord Martinique",
+ "procedure_libelle": "Procédure Ouverte",
+ "secteur": "Assurance",
+ "sections": [
+  {
+   "section": "Objet du marché",
+   "texte": "Souscription de polices d'assurances pour les services de CAP Nord Martinique"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Territoire communautaire"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Les informations sont communiquées dans le règlement de la consultation"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Souscription de police d’assurance Dommages aux biens- responsabilité civile des propriétaires d’immeubles."
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Souscription de police d’assurance Responsabilité Civile des collectivités"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Souscription de police d’assurance Responsabilité civile des collectivités."
+  }
+ ],
+ "type_marche": [
+  "SERVICES"
+ ],
+ "url_avis": "https://www.boamp.fr/pages/avis/?q=idweb:26-85783"
+}

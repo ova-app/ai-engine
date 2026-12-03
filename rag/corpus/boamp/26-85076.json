@@ -1,0 +1,49 @@
+{
+ "code_departement": [
+  "12"
+ ],
+ "datelimitereponse": "2026-10-02T11:00:00+00:00",
+ "dateparution": "2026-09-03",
+ "descripteur_libelle": [
+  "Assurance"
+ ],
+ "idweb": "26-85076",
+ "nomacheteur": "Rodez Agglo Habitat",
+ "objet": "MARCHE DE MUTUELLE ET PREVOYANCE",
+ "procedure_libelle": "Procédure Ouverte",
+ "secteur": "Assurance",
+ "sections": [
+  {
+   "section": "Objet du marché",
+   "texte": "MARCHE d'ASSURANCE MUTUELLE ET PREVOYANCE"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Le marché a pour objet de confier à un professionnel de l'assurance : > La gestion des polices d’assurance suivantes : o Lot 1 : Frais de santé o Lot 2 : Prévoyance > Le placement des risques à 100%, > Et une mission de conseil et d’accompagnement"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Les informations relatives au recours sont détaillées à l'article 7 du Règlement de consultation."
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "LOT 1 : FRAIS DE SANTE"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Le présent marché a pour objet d’accorder aux salariés, et le cas échéant à leurs ayants droit, un remboursement complémentaire à celui effectué par la Sécurité Sociale, au titre des soins médicaux, et ce dans la limite des montants de garanties fixés dans les tableaux ci-après. Les prestations ainsi définies sont réputées intervenir sous déduction de celles versées par le régime social de base, sauf mention contraire."
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Les voies de recours sont détaillées à l'article 7 du RC."
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "- Le contrat a pour objet la mise en place de garanties de Prévoyance, pour l’ensemble du personnel, répondant aux conditions d'admission pour les garanties retenues par le souscripteur, telles que définies dans les tableaux des garanties du DCE."
+  }
+ ],
+ "type_marche": [
+  "SERVICES"
+ ],
+ "url_avis": "https://www.boamp.fr/pages/avis/?q=idweb:26-85076"
+}

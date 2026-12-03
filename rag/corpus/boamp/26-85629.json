@@ -1,0 +1,90 @@
+{
+ "code_departement": [
+  "29",
+  "75"
+ ],
+ "datelimitereponse": "2026-09-11T10:00:00+00:00",
+ "dateparution": "2026-09-04",
+ "descripteur_libelle": [
+  "Assurance"
+ ],
+ "idweb": "26-85629",
+ "nomacheteur": "BRESTPORT",
+ "objet": "Prestations de services d'assurances",
+ "procedure_libelle": "Procédure Ouverte",
+ "secteur": "Assurance",
+ "sections": [
+  {
+   "section": "Objet du marché",
+   "texte": "Prestations de services d'assurances"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "La présente consultation est organisée en vue de choisir le ou les intermédiaires(s) d'assurance et le ou les assureur(s), dans le cadre de l'application des dispositions du code de la Commande Publique et pour ce qui concerne les prestations d'assurance de la société BRESTPORT."
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Dommages aux biens, pertes d'exploitation et Risques annexes- 1ère Ligne"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Souscription et la gestion d'un contrat d'assurance « Dommages aux Biens, Pertes d'exploitation et Risques Annexes - 1ère Ligne » pour le compte de l'acheteur"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Dommages aux biens, pertes d'exploitation et Risques annexes - 2ème Ligne"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Le présent marché a pour objet la souscription et la gestion d'un contrat d'assurance « Dommages aux Biens, Pertes d’exploitation et Risques Annexes – 2ème Ligne » pour le compte de l’acheteur."
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Responsabilité civile et Risques annexes - 1ère Ligne"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Le présent marché a pour objet la souscription et la gestion d'un contrat d'assurance « Responsabilité civile et Risques annexes - 1ère Ligne » pour le compte de l’acheteur."
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Responsabilité civile et Risques annexes - 2ème Ligne"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Le présent marché a pour objet la souscription et la gestion d'un contrat d'assurance « Responsabilité civile et Risques annexes - 2ème Ligne » pour le compte de l’acheteur."
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Flotte automobile et Risques annexes"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Le présent marché a pour objet la souscription et la gestion d'un contrat d'assurance « Flotte automobile et Risques annexes » pour le compte de l’acheteur."
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Protection juridique"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Le présent marché a pour objet la souscription et la gestion d'un contrat d'assurance « Protection juridique » pour le compte de l’acheteur."
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Responsabilité civile des Mandataires sociaux"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Le présent marché a pour objet la souscription et la gestion d'un contrat d'assurance « Responsabilité civile des Mandataires sociaux » pour le compte de l’acheteur."
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Le présent marché a pour objet la souscription et la gestion d'un contrat d'assurance « Assistance » pour le compte de l’acheteur."
+  }
+ ],
+ "type_marche": [
+  "SERVICES"
+ ],
+ "url_avis": "https://www.boamp.fr/pages/avis/?q=idweb:26-85629"
+}

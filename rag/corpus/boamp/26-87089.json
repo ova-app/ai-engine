@@ -1,0 +1,41 @@
+{
+ "code_departement": [
+  "75"
+ ],
+ "datelimitereponse": null,
+ "dateparution": "2026-09-10",
+ "descripteur_libelle": [
+  "Assurance"
+ ],
+ "idweb": "26-87089",
+ "nomacheteur": "Ets public Musées Orsay et Orangerie",
+ "objet": "Assurance construction pour travaux de réhabilitation portant sur la refonte des espaces d'accueil du Musée d'Orsay",
+ "procedure_libelle": "Procédure Restreinte",
+ "secteur": "Assurance",
+ "sections": [
+  {
+   "section": "Objet du marché",
+   "texte": "Assurance construction pour travaux de réhabilitation portant sur la refonte des espaces d'accueil du Musée d'Orsay Lot 1 : Contrat Collectif de Responsabilité Décennale (CCRD) Lot 2 : Dommages au Bien (DAB)"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Marchés relatifs aux assurance dans le cadre de l'opération de réhabilitation de l'accueil du musée d'Orsay."
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Lot 1 : Contrat Collectif de Responsabilité Décennale (CCRD)"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Lot 2 : Dommages au Bien (DAB)"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "- Lot 2 : Dommages au Bien (DAB)"
+  }
+ ],
+ "type_marche": [
+  "SERVICES"
+ ],
+ "url_avis": "https://www.boamp.fr/pages/avis/?q=idweb:26-87089"
+}

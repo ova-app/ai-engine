@@ -1,0 +1,70 @@
+{
+ "code_departement": [
+  "84"
+ ],
+ "datelimitereponse": "2026-11-20T15:30:00+00:00",
+ "dateparution": "2026-10-22",
+ "descripteur_libelle": [
+  "Voirie",
+  "Signalisation"
+ ],
+ "idweb": "26-102330",
+ "nomacheteur": "Département de Vaucluse",
+ "objet": "Travaux de signalisation horizontale sur les routes départementales et sur les propriétés gérées par le département de Vaucluse",
+ "procedure_libelle": "Procédure Ouverte",
+ "secteur": "Voirie",
+ "sections": [
+  {
+   "section": "Objet du marché",
+   "texte": "Travaux de signalisation horizontale sur les routes départementales et sur les propriétés gérées par le département de Vaucluse"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Réalisation des travaux de signalisation horizontale (permanente ou temporaire, en travaux neuf ou en entretien) sur les routes départementales de Vaucluse et sur les propriétés gérées par le département de Vaucluse"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Prix des prestations"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Qualité des prestations"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Valeur environnementale"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Les voies de recours ouvertes aux candidats sont les suivantes : - Référé précontractuel prévu aux articles L.551-1 à L.551-12 du Code de justice administrative et pouvant être exercé avant la signature du contrat ; - Référé contractuel prévu aux articles L.551-13 à L.551-23 du Code de justice administrative et pouvant être exercé dans les six mois à compter du lendemain du jour de la conclusion du marché ; - Recours pour excès de pouvoir prévu aux articles R.421-1 à R.421-7 du Code de justice administrative contre les clauses réglementaires du contrat et pouvant être exercé dans un délai de deux mois suivant la date à laquelle la conclusion du marché est rendue publique ; - Recours de pleine juridiction ouvert aux tiers justifiant d'un intérêt lésé et pouvant être exercé dans les deux mois suivant la date à laquelle la conclusion du contrat est rendue publique"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Secteur Nord : Agences de Vaison la Romaine et Carpentras"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Réalisation des travaux de signalisation horizontale (permanente ou temporaire, en travaux neuf ou en entretien) sur les routes départementales de Vaucluse et sur les propriétés gérées par le département de Vaucluse, secteur de l'agence de Vaison la Romaine et Carpentras"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Montants contractuels annuels : Minimum : sans minimum Maximum : 2 000 000 euros HT"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Qualité environnementale"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Secteur Sud : Agences de L'Isle sur la Sorgue et Pertuis"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Réalisation des travaux de signalisation horizontale (permanente ou temporaire, en travaux neuf ou en entretien) sur les routes départementales de Vaucluse et sur les propriétés gérées par le département de Vaucluse, secteur de l'agence de L'Isle sur la Sorgue et Pertuis"
+  }
+ ],
+ "type_marche": [
+  "TRAVAUX"
+ ],
+ "url_avis": "https://www.boamp.fr/pages/avis/?q=idweb:26-102330"
+}

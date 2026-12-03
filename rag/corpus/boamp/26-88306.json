@@ -1,0 +1,89 @@
+{
+ "code_departement": [
+  "69"
+ ],
+ "datelimitereponse": "2026-11-04T15:00:00+00:00",
+ "dateparution": "2026-09-13",
+ "descripteur_libelle": [
+  "Assurance"
+ ],
+ "idweb": "26-88306",
+ "nomacheteur": "Ecole centrale de Lyon",
+ "objet": "PRESTATION DE SERVICES D'ASSURANCES",
+ "procedure_libelle": "Procédure Ouverte",
+ "secteur": "Assurance",
+ "sections": [
+  {
+   "section": "Objet du marché",
+   "texte": "PRESTATION DE SERVICES D'ASSURANCES"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "La présente consultation porte sur des prestations de services d'assurance."
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Valeur technique de l'offre jugée, par référence au CCTP"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Les différentes garanties et définitions, pour chaque lot, sont notées de 1 à 3, selon leur conformité aux besoins exprimés dans le cahier des charges, sur la base de l'analyse de l'amplitude des garanties, le nombre et la portée des exclusions, le montant des capitaux proposés. 1 : inférieur au standard du CCTP 2 : strictement conforme au standard du CCTP 3 : supérieur au standard du CCTP."
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Le prix des prestations"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "(Offre la plus basse / offre considérée) x 40"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "SERVICE MARCHES PUBLICS CENTRALE LYON"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Dommages aux biens et risques annexes pour les campus de Centrale Lyon : Cf DCE"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Assurance des Dommages aux biens et risques annexes CF DCE"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Toutes les informations sont disponibles dans le DCE - La donnée renseignée au champs BT-113-Lot Nombre maximum de participants à l'accord-cadre constitue n'a aucune valeur juridique"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Prix des prestations"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Responsabilité civile et risques annexes"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Assurance Responsabilité civile et risques annexes CF DCE"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "FLOTTE AUTOMOBILE ET AUTO-MISSION"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Assurance de la Flotte automobile et des auto-missions CF DCE"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "ASSISTANCE ET RAPATRIEMENT DES PERSONNELS ET ÉTUDIANTS EN FRANCE ET A L'ÉTRANGER"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Assurance assistance et rapatriement des personnels et étudiants en France et à l'étranger CF DCE"
+  }
+ ],
+ "type_marche": [
+  "SERVICES"
+ ],
+ "url_avis": "https://www.boamp.fr/pages/avis/?q=idweb:26-88306"
+}

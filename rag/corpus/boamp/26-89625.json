@@ -1,0 +1,53 @@
+{
+ "code_departement": [
+  "88"
+ ],
+ "datelimitereponse": "2026-11-03T09:00:00+00:00",
+ "dateparution": "2026-09-17",
+ "descripteur_libelle": [
+  "Assurance"
+ ],
+ "idweb": "26-89625",
+ "nomacheteur": "EHPAD CHASVM",
+ "objet": "Mise en concurrence des contrats d'assurance du CHASVM (Centre d'Hébergement, d'Accueil et de Soins des Vosges Méridionales)",
+ "procedure_libelle": "Procédure Ouverte",
+ "secteur": "Assurance",
+ "sections": [
+  {
+   "section": "Objet du marché",
+   "texte": "Mise en concurrence des contrats d'assurance du CHASVM (Centre d'Hébergement, d'Accueil et de Soins des Vosges Méridionales)"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Le présent marché a pour objet le renouvellement des contrats d'assurance du CHASVM composé des EHPAD PUBLICS DU VAL D'AJOL, DE PLOMBIERES LES BAINS et du SSIAD de ST-NABORD"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Assurances Responsabilité Civile"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Services d'assurance"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Défense Pénale des agents et Protection Juridique de l'Etablissement"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Assurance Dommages Aux Biens"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Assurance Automobile et auto-mission Collaborateurs"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Risques statutaires du Personnel CNRACL"
+  }
+ ],
+ "type_marche": [
+  "SERVICES"
+ ],
+ "url_avis": "https://www.boamp.fr/pages/avis/?q=idweb:26-89625"
+}

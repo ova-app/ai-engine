@@ -1,0 +1,97 @@
+{
+ "code_departement": [
+  "59",
+  "62",
+  "60",
+  "2",
+  "75"
+ ],
+ "datelimitereponse": "2026-09-21T10:00:00+00:00",
+ "dateparution": "2026-09-10",
+ "descripteur_libelle": [
+  "Assurance"
+ ],
+ "idweb": "26-87374",
+ "nomacheteur": "Mairie de Tourcoing",
+ "objet": "Services d'assurances pour la Ville de Tourcoing",
+ "procedure_libelle": "Procédure Ouverte",
+ "secteur": "Assurance",
+ "sections": [
+  {
+   "section": "Objet du marché",
+   "texte": "Services d'assurances pour la Ville de Tourcoing"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Le présent marché a pour objet la souscription et la gestion de plusieurs contrats d'assurance destinés à couvrir un bon nombre de risques auxquels est exposée la collectivité. Il est structuré en plusieurs polices distinctes, chacune correspondant à une catégorie spécifique de risques. Chaque police fait l'objet de dispositions techniques particulières définissant les garanties attendues, les niveaux de couverture, les franchises, les exclusions et les modalités d'exécution."
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "l'ensemble des règles de notation sont décrites dans le Règlement de la consultation."
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Avant la signature du contrat, il est possible d'introduire un recours en référé précontractuel à l'encontre de la procédure de passation (articles L.5511 et suivants du Code de justice administrative). Après la signature du contrat, il est également possible d'introduire un recours en référé contractuel (articles L.55113 et suivants du code de justice administrative), dans les 31 jours à compter de la publication de l'avis d'attribution du contrat au Journal Officiel de l'Union Européenne ou dans les six mois, à compter du lendemain du jour de la conclusion du contrat, si aucun avis d'attribution n'a été publié ou si aucune notification de la conclusion du contrat n'a été effectuée."
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Hôtel de Ville de Tourcoing"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Assurance des dommages aux biens et des risques annexes (ref. 26.060)"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "le lot \" Assurance dommages aux biens et risques annexes \" a pour objet de garantir le patrimoine mobilier et immobilier de la collectivité contre les conséquences financières des dommages. l' ensemble des dispositions sont présentées dans les pièces du DCE."
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Assurance des responsabilités et des risques annexes (ref.26.061)"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Le lot \" Assurance des responsabilités et des risques annexes \" a pour objet de garantir les conséquences pécuniaires de la responsabilité civile pouvant incomber à la collectivité en raison des dommages causés aux tiers dans le cadre de ses activités, de ses compétences et de l'exploitation de ses biens."
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Assurance des véhicules à moteur et des risques annexes (ref. 26.062)"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Le lot \" Assurance des véhicules à moteur et des risques annexes \" a pour objet de garantir l'ensemble des véhicules de la collectivité contre les risques liés à leur circulation et à leur utilisation."
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "1 PSE = PSE 1: bris de machine"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Assurance de la protection juridique de la collectivité et des agents et des élus (ref.26.063)"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Le lot \" Assurance de la protection juridique de la collectivité, des agents et des élus \" a pour objet de garantir la prise en charge des frais de défense, de recours et de procédure engagés dans le cadre de litiges liés à l'exercice des compétences et des missions de la collectivité."
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Assurance tous risques expositions-musées (ref. 26.064)"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Le lot \" Assurance tous risques expositions-musées \" a pour objet de garantir les oeuvres, objets et collections, permanents ou temporaires, appartenant à la collectivité ou confiés par des tiers, contre les risques de perte, de destruction, de détérioration ou de vol."
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Assurance tous risques informatiques (ref.26.065)"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Le lot \" Assurance tous risques informatiques \" a pour objet de garantir les équipements, matériels et infrastructures informatiques de la collectivité contre les dommages matériels accidentels susceptibles d'affecter leur fonctionnement."
+  }
+ ],
+ "type_marche": [
+  "SERVICES"
+ ],
+ "url_avis": "https://www.boamp.fr/pages/avis/?q=idweb:26-87374"
+}

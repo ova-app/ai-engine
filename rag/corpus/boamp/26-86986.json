@@ -1,0 +1,49 @@
+{
+ "code_departement": [
+  "76"
+ ],
+ "datelimitereponse": "2026-10-26T11:00:00+00:00",
+ "dateparution": "2026-09-09",
+ "descripteur_libelle": [
+  "Assurance"
+ ],
+ "idweb": "26-86986",
+ "nomacheteur": "Mairie de Pavilly",
+ "objet": "SERVICES D'ASSURANCES POUR LE GROUPEMENT DE COMMANDES CONSTITUE ENTRE LA COMMUNE DE PAVILLY ET LE CCAS DE PAVILLY",
+ "procedure_libelle": "Procédure Ouverte",
+ "secteur": "Assurance",
+ "sections": [
+  {
+   "section": "Objet du marché",
+   "texte": "SERVICES D'ASSURANCES POUR LE GROUPEMENT DE COMMANDES CONSTITUE ENTRE LA COMMUNE DE PAVILLY ET LE CCAS DE PAVILLY"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Le présent appel d'offres a pour objet la souscription des contrats d'assurance du groupement de commandes constitué entre la Commune et le CCAS de PAVILLY Dans un objectif de mutualisation des compétences et d'optimisation du budget, il a été décidé de constituer un groupement de commandes en application des dispositions du code de la Commande publique, approuvé par tous les organes exécutifs de tous les membres du groupement. La Commune de PAVILLY, représentée par son Maire, assure le rôle de coordonnateur du groupement et est chargée de la procédure de passation du ou des marchés à intervenir.L'opération est composée de 4 lots distincts, à savoir : Lot 1 : assurance des responsabilités et des risques annexes Classification CPV : Objet principal : 66516000-0 Lot 2 : assurance des véhicules à moteur et des risques annexes Classification CPV : Objet principal : 66514110-0 Lot 3 : assurance de la protection juridique de la collectivité et des agents et des élus Classification CPV : Objet principal : 66513100-0 Lot 4 : assurance des prestations statutaires Classification CPV - Objet principal : 66512000-2"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Procédure sur plateforme acheteur"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "ASSURANCE DES RESPONSABILITES ET RISQUES ANNEXES"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "ASSURANCE DES VEHICULES A MOTEUR ET DES RISQUES ANNEXES"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "ASSURANCE DE LA PROTECTION JURIDIQUE DE LA COLLECTIVITE ET DES AGENTS ELUS"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "ASSURANCE DES PRESTATIONS STATUTAIRES"
+  }
+ ],
+ "type_marche": [
+  "SERVICES"
+ ],
+ "url_avis": "https://www.boamp.fr/pages/avis/?q=idweb:26-86986"
+}

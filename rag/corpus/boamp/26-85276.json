@@ -1,0 +1,41 @@
+{
+ "code_departement": [
+  "20A"
+ ],
+ "datelimitereponse": "2026-09-17T09:00:00+00:00",
+ "dateparution": "2026-09-03",
+ "descripteur_libelle": [
+  "Assurance"
+ ],
+ "idweb": "26-85276",
+ "nomacheteur": "Ville d'Ajaccio",
+ "objet": "Prestation assurance pour les besoins de la Ville d'Ajaccio \"responsabilité civile et risques annexes\"",
+ "procedure_libelle": "Procédure Ouverte",
+ "secteur": "Assurance",
+ "sections": [
+  {
+   "section": "Objet du marché",
+   "texte": "Prestation assurance pour les besoins de la Ville d'Ajaccio &amp;quot;responsabilité civile et risques annexes&amp;quot;"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Responsabilité Civile Générale d'Exploitation et Protection Juridique"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "L'exécution des prestations débute à compter de la date fixée par le contrat. Le paiement des prestations se fera dans le respect du délai global de paiement applicable à l'acheteur"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Prestation assurance pour les besoins de la Ville d'Ajaccio &quot;responsabilité civile et risques annexes&quot;"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Le contrat est susceptible d'être reconduit dans les conditions du cahier des charges"
+  }
+ ],
+ "type_marche": [
+  "SERVICES"
+ ],
+ "url_avis": "https://www.boamp.fr/pages/avis/?q=idweb:26-85276"
+}

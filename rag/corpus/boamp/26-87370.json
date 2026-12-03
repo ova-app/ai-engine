@@ -1,0 +1,45 @@
+{
+ "code_departement": [
+  "23"
+ ],
+ "datelimitereponse": "2026-09-24T10:00:00+00:00",
+ "dateparution": "2026-09-10",
+ "descripteur_libelle": [
+  "Assurance"
+ ],
+ "idweb": "26-87370",
+ "nomacheteur": "Service Départemental d'Incendie et de Secours de la Creuse",
+ "objet": "Mise en place d'un marché d'assurance prévoyance à adhésion obligatoire pour les agents au profit du SDIS 23",
+ "procedure_libelle": "Procédure Ouverte",
+ "secteur": "Assurance",
+ "sections": [
+  {
+   "section": "Objet du marché",
+   "texte": "Mise en place d'un marché d'assurance prévoyance à adhésion obligatoire pour les agents au profit du SDIS 23"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Dans le cadre de la mise en conformité avec la loi n°2025-1251 du 22 décembre 2025, le SDIS23 souhaite la mise en place d'un contrat de groupe prévoyance à adhésion obligatoire pour les agents du SDIS23 à compter du 01 janvier 2027 pour une durée de 5 ans."
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Conditions d’exécution environnementales : l’organisme assureur assure la gestion du contrat selon les modalités dématérialisées auxquelles il s’est engagé à l’annexe n°4 de l’acte d’engagement. Il produit chaque année, à l’appui du compte de résultats, la part des affiliations et des déclarations de sinistre traitées par voie dématérialisée ainsi que le nombre de déplacements sur site réalisés au cours de l’exercice. Ces éléments sont examinés en commission de suivi du contrat."
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Prix des prestations : 55 points sur 100 Sous critères : tarifs : 45 points Evolution tarifs avec un engagement de non résiliation : 10 points"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Valeur Technique : 45 points sur 100 décliné : - Poids des réserves au cahier des charges/respect de la grille de prestation : 10points - Gestion du contrat : 30 points (au lieu de 35) - empreinte environnementale des modalités de gestion : 5 points"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Lot unique - marché d'assurance prévoyance à adhésion obligatoire pour les agents"
+  }
+ ],
+ "type_marche": [
+  "SERVICES"
+ ],
+ "url_avis": "https://www.boamp.fr/pages/avis/?q=idweb:26-87370"
+}

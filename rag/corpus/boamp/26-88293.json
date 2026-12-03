@@ -1,0 +1,37 @@
+{
+ "code_departement": [
+  "94"
+ ],
+ "datelimitereponse": "2026-10-12T10:00:00+00:00",
+ "dateparution": "2026-09-13",
+ "descripteur_libelle": [
+  "Assurance"
+ ],
+ "idweb": "26-88293",
+ "nomacheteur": "REGIE DES EAUX DE LA SEINE ET DE LA BIEVRE (ES&B)",
+ "objet": "Assurance flotte automobile et risques annexes",
+ "procedure_libelle": "Procédure Ouverte",
+ "secteur": "Assurance",
+ "sections": [
+  {
+   "section": "Objet du marché",
+   "texte": "Assurance flotte automobile et risques annexes"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "La présente consultation a pour objet la souscription d'un contrat d'assurance « Flotte automobile et risques annexes » destiné à garantir l'ensemble des véhicules, engins et matériels roulants de l'Acheteur, ainsi que les risques annexes qui y sont attachés. Le marché comprend : - Une offre de base : assurance « flotte automobile » (responsabilité civile, protection juridique, individuelle conducteur, vol, incendie, vandalisme, attentat, forces de la nature, bris de glaces, dommages accidentels, contenu des véhicules, catastrophes naturelles, assistance) ; - La prestation supplémentaire éventuelle n° 1 : assurance « marchandises transportées » ; La garantie est acquise sur 3 véhicules (y compris remorques) non identifiés, appartenant à l'assuré ou à ses préposés, loués par eux ou mis à leur disposition, à hauteur de 5 000 euro(s) par véhicule (ce montant de garantie constitue un premier risque). La garantie est acquise sans franchise. - La prestation supplémentaire éventuelle n° 2 : assurance « auto-mission préposés ». Le contrat est de première ligne. La garantie est acquise sans franchise"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Aucun cautionnement ni garanties ne sont exigés dans le marché"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Le paiement s'effectuera par virement administratif et selon les dispositions spécifiques propres au code des assurances et prévues au cahier des clauses techniques particulières. En application de l'article R. 2191-3 du code de la commande publique, une avance est accordée lorsque le montant du marché est supérieur à 50 000 euro(s) Ht et dans la mesure où le délai d'exécution est supérieur à deux mois. Le financement du présent marché sera effectué sur le budget de fonctionnement de l'acheteur"
+  }
+ ],
+ "type_marche": [
+  "SERVICES"
+ ],
+ "url_avis": "https://www.boamp.fr/pages/avis/?q=idweb:26-88293"
+}

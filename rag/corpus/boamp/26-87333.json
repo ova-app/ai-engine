@@ -1,0 +1,83 @@
+{
+ "code_departement": [
+  "75",
+  "92"
+ ],
+ "datelimitereponse": "2026-09-09T11:00:00+00:00",
+ "dateparution": "2026-09-10",
+ "descripteur_libelle": [
+  "Assurance",
+  "Prestations de services"
+ ],
+ "idweb": "26-87333",
+ "nomacheteur": "OPCO SANTE",
+ "objet": "La présente consultation porte sur un marché de services d’assurances pour le compte d’OPCO SANTE.",
+ "procedure_libelle": "Procédure Ouverte",
+ "secteur": "Assurance",
+ "sections": [
+  {
+   "section": "Objet du marché",
+   "texte": "Marché de services d'assurances"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "La présente consultation porte sur un marché de services d’assurances pour le compte de l’OPCO SANTE."
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Les délais d'introduction des recours sont ceux des articles et jurisprudence suivants : • Référé précontractuel prévu aux articles L.551-1 à L.551-12 du Code de justice administrative (CJA), et pouvant être exercé avant la signature du contrat. • Référé contractuel prévu aux articles L.551-13 à L.551-23 du CJA, et pouvant être exercé dans les délais prévus à l’article R. 551-7 du CJA. • Recours pour excès de pouvoir contre une décision administrative prévu aux articles R. 421-1 à R.421-7 du CJA, et pouvant être exercé dans les 2 mois suivant la notification ou publication de la décision de l’organisme. • Recours en contestation de la validité du contrat dans un délai de deux mois à compter de l’accomplissement des mesures de publicité appropriées, dans les conditions prévues par l’arrêt du Conseil d’Etat du 4 avril 2014, Département du Tarn et Garonne."
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "DOMMAGES AUX BIENS – BRIS DE MACHINES TOUS RISQUES INFORMATIQES & AUTRES MATERIELS"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "LE LOT PORTE SUR LES DOMMAGES AUX BIENS – BRIS DE MACHINES TOUS RISQUES INFORMATIQES & AUTRES MATERIELS"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "RESPONSABILITE CIVILE GÉNÉRALE & RISQUES ANNEXES"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "LE LOT PORTE SUR LA RESPONSABILITE CIVILE GÉNÉRALE & RISQUES ANNEXES"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "FLOTTE AUTOMOBILE & RISQUES ANNEXES"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "LE LOT PORTE SUR LA FLOTTE AUTOMOBILE & RISQUES ANNEXES"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "RESPONSABILITE CIVILE DES DIRIGEANTS"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "LE LOT PORTE SUR LA RESPONSABILITE CIVILE DES DIRIGEANTS"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "INDIVIDUELLE ACCIDENT"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "LE LOT PORTE SUR L'INDIVIDUELLE ACCIDENT"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "PROTECTION JURIDIQUE DE L’ETABLISSEMENT/ PROTECTION JURIDIQUE DES SALARIES ET ADMINISTRATEURS"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "LE LOT PORTE SUR LA PROTECTION JURIDIQUE DE L’ETABLISSEMENT/ PROTECTION JURIDIQUE DES SALARIES ET ADMINISTRATEURS"
+  }
+ ],
+ "type_marche": [
+  "SERVICES"
+ ],
+ "url_avis": "https://www.boamp.fr/pages/avis/?q=idweb:26-87333"
+}

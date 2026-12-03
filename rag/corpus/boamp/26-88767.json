@@ -1,0 +1,37 @@
+{
+ "code_departement": [
+  "73"
+ ],
+ "datelimitereponse": "2026-10-19T10:00:00+00:00",
+ "dateparution": "2026-09-15",
+ "descripteur_libelle": [
+  "Assurance"
+ ],
+ "idweb": "26-88767",
+ "nomacheteur": "GHT Savoie Belley - CH Métropole Savoie",
+ "objet": "Prestations d'assurances pour les Établissements  du GHT Savoie Belley",
+ "procedure_libelle": "Procédure Ouverte",
+ "secteur": "Assurance",
+ "sections": [
+  {
+   "section": "Objet du marché",
+   "texte": "Prestations d'assurances pour les Établissements du GHT Savoie Belley"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Les prestations sont réglées par des prix forfaitaires"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "L'exécution des prestations débute à compter de la date fixée par le contrat. Aucune clause de garantie financière prévue. Aucune avance prévue. Le paiement des prestations se fera dans le respect du délai global de paiement applicable à l'acheteur. La consultation comporte des conditions d'exécution à caractère social et environnemental détaillées au cahier des charges"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Les établissements du Ght Savoie-Belley 73000 Chambéry"
+  }
+ ],
+ "type_marche": [
+  "SERVICES"
+ ],
+ "url_avis": "https://www.boamp.fr/pages/avis/?q=idweb:26-88767"
+}

@@ -1,0 +1,58 @@
+{
+ "code_departement": [
+  "57"
+ ],
+ "datelimitereponse": "2026-11-30T11:00:00+00:00",
+ "dateparution": "2026-10-30",
+ "descripteur_libelle": [
+  "Voirie",
+  "Voirie et réseaux divers"
+ ],
+ "idweb": "26-105106",
+ "nomacheteur": "CC Rives de Moselle",
+ "objet": "Travaux de voirie 2027-2031",
+ "procedure_libelle": "Procédure Ouverte",
+ "secteur": "Voirie",
+ "sections": [
+  {
+   "section": "Objet du marché",
+   "texte": "Travaux de voirie 2027-2031"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "L'accord-cadre porte sur les travaux de voirie pour la période 2027-2031 des membres du groupement de commandes constitué entre la communauté de communes Rives de Moselle et les communes membres du groupement."
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Territoire de Rives de Moselle"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Prix des prestations"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Méthodologie d'exécution et maîtrise de la qualité"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Sécurité des chantiers et protection des usagers et des personnels"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Organisation, moyens humains et matériels affectés à l'accord-cadre"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Qualité technique et fiabilité des approvisionnements en matériaux et produits"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Approche environnementale et développement durable"
+  }
+ ],
+ "type_marche": [
+  "TRAVAUX"
+ ],
+ "url_avis": "https://www.boamp.fr/pages/avis/?q=idweb:26-105106"
+}

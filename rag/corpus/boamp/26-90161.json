@@ -1,0 +1,73 @@
+{
+ "code_departement": [
+  "60",
+  "75",
+  "77",
+  "78",
+  "91",
+  "92",
+  "93",
+  "94",
+  "95"
+ ],
+ "datelimitereponse": "2026-11-05T11:00:00+00:00",
+ "dateparution": "2026-09-19",
+ "descripteur_libelle": [
+  "Assurance"
+ ],
+ "idweb": "26-90161",
+ "nomacheteur": "Université Pantheon-Assas",
+ "objet": "La consultation porte sur les prestations d’assurances. Il s’agit d’une prestation de placement et de gestion des assurances pour l’Université.",
+ "procedure_libelle": "Procédure Ouverte",
+ "secteur": "Assurance",
+ "sections": [
+  {
+   "section": "Objet du marché",
+   "texte": "PRESTATION DE SERVICES D'ASSURANCES"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Référé précontractuel : avant la signature du marché (article L. 551-1 du CJA). Recours pour excès de pouvoir : dans les deux mois suivant la notification ou la publication de la décision (article R. 421-1 du CJA)."
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "lot n°1 Dommages aux biens immobiliers et risques annexes"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Dommages aux biens immobiliers et risques annexes"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "lot n°2 Responsabilité civile générale et risques annexes"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Responsabilité civile générale et risques annexes"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Lot n°4 INDIVIDUELLE ACCIDENT"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "INDIVIDUELLE ACCIDENT"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Lot n°5 AUTO-MISSION"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Lot n°6 Protection Fonctionnelle"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Protection Fonctionnelle"
+  }
+ ],
+ "type_marche": [
+  "SERVICES"
+ ],
+ "url_avis": "https://www.boamp.fr/pages/avis/?q=idweb:26-90161"
+}

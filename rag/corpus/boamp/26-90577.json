@@ -1,0 +1,49 @@
+{
+ "code_departement": [
+  "38"
+ ],
+ "datelimitereponse": "2026-10-26T11:00:00+00:00",
+ "dateparution": "2026-09-20",
+ "descripteur_libelle": [
+  "Voirie"
+ ],
+ "idweb": "26-90577",
+ "nomacheteur": "Département de l'Isère",
+ "objet": "Fourniture et mise en oeuvre de graves émulsions sur les routes du département de l'Isère",
+ "procedure_libelle": "Procédure Ouverte",
+ "secteur": "Voirie",
+ "sections": [
+  {
+   "section": "Objet du marché",
+   "texte": "Fourniture et mise en oeuvre de graves émulsions sur les routes du département de l'Isère"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "L'accord-cadre sera exécuté par l'émission de bons de commande. Les prestations sont réglées par des prix unitaires et forfaitaires"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "L'exécution des prestations débute à compter de la réception du premier bon de commande. Une retenue de garantie est prévue au contrat. Elle peut être remplacée par une garantie à première demande. Le contrat prévoit le versement d'une avance, avec obligation de constituer une garantie à première demande en contrepartie. Les prix sont révisables. Le paiement des prestations se fera dans le respect du délai global de paiement applicable à l'acheteur. La consultation comporte des conditions d'exécution à caractère social et environnemental détaillées au cahier des charges. ressources propres du Département de l'Isère, y compris les emprunts"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Performances en matière de protection de l'environnement"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Prix des prestations"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "La présente consultation porte sur les routes du Département de l'Isère"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Le contrat est susceptible d'être reconduit dans les conditions du cahier des charges"
+  }
+ ],
+ "type_marche": [
+  "TRAVAUX"
+ ],
+ "url_avis": "https://www.boamp.fr/pages/avis/?q=idweb:26-90577"
+}

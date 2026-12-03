@@ -1,0 +1,55 @@
+{
+ "code_departement": [
+  "28",
+  "45",
+  "78"
+ ],
+ "datelimitereponse": "2026-10-30T11:00:00+00:00",
+ "dateparution": "2026-09-17",
+ "descripteur_libelle": [
+  "Assurance"
+ ],
+ "idweb": "26-89279",
+ "nomacheteur": "CHARTRES METROPOLE ENERGIES",
+ "objet": "Prestations de services d'assurance pour la SPL Chartres Métropole Energies (Dommage aux biens et Responsabilité civile)",
+ "procedure_libelle": "Procédure Ouverte",
+ "secteur": "Assurance",
+ "sections": [
+  {
+   "section": "Objet du marché",
+   "texte": "Prestations de services d'assurance pour la SPL Chartres Métropole Energies (Dommage aux biens et Responsabilité civile)"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Le présent marché concerne la souscription et la gestion de contrats d'assurances pour la SPL Chartres Métropole Energies incluant deux lots : Dommages aux biens (Lot 1) et Responsabilité civile (Lot 2). Chaque lot fera l'objet d'un marché séparé et peut être attribué ensemble ou séparément. Une variante est imposée pour le lot 1 et concerne le niveau de franchise générale demandé. Elle devra faire l'objet d'une tarification de la part des candidats. Les soumissionnaires ont la faculté de présenter en annexe des variantes libres pour chaque lot (à condition qu'elles correspondent aux éléments qualifiés comme représentant l'« offre de base » dans chaque CCTP)"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Périmètres des biens assurés : - La Chaufferie La Madeleine - Avenue Aristide Briand - 28000 Chartres - La Centrale De Cogeneration Biomasse - Rue Hélène Boucher - 28000 Gellainville L'acheteur se réserve la possibilité de confier ultérieurement au titulaire du marché, en application des articles L.2122-1 et R.2122-7 du Code de la commande publique, un ou plusieurs nouveaux marchés publics ayant pour objet la réalisation de prestations similaires"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Les prestations seront financées selon les modalités suivantes : ressources propres (budget de la Spl)"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Le marché est réservé aux entreprises d'assurances et personnes habilitées à présenter des opérations d'assurances en vertu des articles L 310-1 et suivants et L.511-1 et suivants du Code des Assurances"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Les voies de recours ouvertes aux candidats sont les suivantes : - Référé précontractuel prévu aux articles L.551-1 et suivants du Code de justice administrative (CJA), et pouvant être exercé avant la signature du contrat. - Référé contractuel prévu aux articles L.551-13 et suivants du Code de justice administrative (CJA), et pouvant être exercé dans un délai de 31 jours à compter de la publication de l'avis d'attribution du marché. - Recours en contestation de validité du contrat, issu de la jurisprudence &quot;Tarn-et-Garonne&quot;, qui peut être exercé par les tiers au contrat, dans un délai de 2 mois à compter des mesures de publicité appropriées"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "- La Chaufferie de La Madeleine - Avenue Aristide Briand - Zup La Madeleine - 28000 Chartres - La Centrale De Cogeneration Biomasse - Rue Hélène Boucher - 28630 Gellainville"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Responsabilité civile"
+  }
+ ],
+ "type_marche": [
+  "SERVICES"
+ ],
+ "url_avis": "https://www.boamp.fr/pages/avis/?q=idweb:26-89279"
+}

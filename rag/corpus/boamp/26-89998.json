@@ -1,0 +1,65 @@
+{
+ "code_departement": [
+  "84"
+ ],
+ "datelimitereponse": "2026-11-02T11:00:00+00:00",
+ "dateparution": "2026-09-18",
+ "descripteur_libelle": [
+  "Assurance"
+ ],
+ "idweb": "26-89998",
+ "nomacheteur": "Communauté de Communes Pays d'Apt Luberon",
+ "objet": "Prestation de services d'assurance pour la Communauté de Communes Pays Pays d'Apt Luberon et certaines de ses communes membres",
+ "procedure_libelle": "Procédure Ouverte",
+ "secteur": "Assurance",
+ "sections": [
+  {
+   "section": "Objet du marché",
+   "texte": "Prestation de services d'assurance pour la Communauté de Communes Pays Pays d'Apt Luberon et certaines de ses communes membres"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "La Communauté de Communes Pays d'Apt Luberon et certaines de ses communes membres souhaitent confier la gestion de leurs contrats d'assurance à un ou plusieurs prestataires. Ce marché porte sur les assurances dommages aux biens, responsabilité civile, flotte automobile et cyber risques"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Groupement de commande composé des communes suivantes : Communauté de communes Pays d'Apt Luberon, Sirtom de la région d'Apt, le Ccas et le Gip d'Apt ainsi que des communes d'Apt, Gargas, Goult, Gignac, Lacoste, Murs, Viens, et Saignon"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Ces prestations concernent la communauté de communes Pays d'Apt Luberon et les communes de Gargas, Goult, Gignac, Lacoste, Viens, Murs et Saignon"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Responsabilité Civile"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Assurance responsabilité civile"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Ces prestations concernent la communauté de communes Pays d'Apt Luberon, le Ccas d'Apt, le Gip d'Apt et les communes d'Apt, Gargas, Goult, Gignac, Lacoste, Viens, Murs et Saignon"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Assurance des véhicules"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Ces prestations concernent la communauté de communes Pays d'Apt Luberon, le Sirtom de la région d'Apt et les communes de Gargas, Goult, Gignac, Lacoste, Viens, Murs et Saignon"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Assurance des cyber risques"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Ces prestations concernent la communauté de communes Pays d'Apt Luberon et les communes d'Apt, Gargas, Goult, Lacoste, et Murs"
+  }
+ ],
+ "type_marche": [
+  "SERVICES"
+ ],
+ "url_avis": "https://www.boamp.fr/pages/avis/?q=idweb:26-89998"
+}

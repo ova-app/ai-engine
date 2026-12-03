@@ -1,0 +1,52 @@
+{
+ "code_departement": [
+  "22",
+  "29",
+  "35",
+  "44",
+  "53",
+  "56",
+  "75"
+ ],
+ "datelimitereponse": "2026-11-04T16:00:00+00:00",
+ "dateparution": "2026-09-13",
+ "descripteur_libelle": [
+  "Assurance",
+  "Prestations de services"
+ ],
+ "idweb": "26-88305",
+ "nomacheteur": "COMMUNE DE MALESTROIT",
+ "objet": "La présente consultation a pour objet la souscription et la gestion des contrats d’assurance du pouvoir adjudicateur.",
+ "procedure_libelle": "Procédure Ouverte",
+ "secteur": "Assurance",
+ "sections": [
+  {
+   "section": "Objet du marché",
+   "texte": "Prestation de services d’assurances"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Prestation de services d’assurances pour la commune et CCAS de Malestroit"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Le tribunal territorialement compétent est le tribunal administratif de Rennes, 3 Contour de la Motte CS 44416 - 35044 Rennes Cedex. Tél. 02 23 21 28 28. Fax 02 99 63 56 84. courriel : greffe.ta-rennes@juradm.fr Introduction des recours en application du décret Nº09-1456 du 27/11/2009 : - avant la conclusion du contrat, par référé précontractuel, conformément aux dispositions de l’article L 551-1 du Code de Justice Administrative. - par référé contractuel, conformément aux dispositions des articles L 551-13 et suivants du Code de Justice Administrative."
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Responsabilité générale"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Protection juridique et fonctionnelle"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Flotte automobile et auto missions"
+  }
+ ],
+ "type_marche": [
+  "SERVICES"
+ ],
+ "url_avis": "https://www.boamp.fr/pages/avis/?q=idweb:26-88305"
+}

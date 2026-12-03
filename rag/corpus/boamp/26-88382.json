@@ -1,0 +1,61 @@
+{
+ "code_departement": [
+  "10"
+ ],
+ "datelimitereponse": "2026-10-15T17:00:00+00:00",
+ "dateparution": "2026-09-13",
+ "descripteur_libelle": [
+  "Assurance"
+ ],
+ "idweb": "26-88382",
+ "nomacheteur": "Commune de Sainte-Savine",
+ "objet": "Marché public de prestation d’assurance-.",
+ "procedure_libelle": "Procédure Ouverte",
+ "secteur": "Assurance",
+ "sections": [
+  {
+   "section": "Objet du marché",
+   "texte": "Marché public de prestation d’assurance-."
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Marché public de prestation d’assurance pour la commune de Sainte Savine scindé en six (6) lots."
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Tout document justifiant de la capacité économique et financière ainsi que des capacités techniques et professionnelles"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Se reporter au règlement de la consultation"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Assurance Responsabilité civile"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Assurance Protection fonctionnelle"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Assurance Protection juridique"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Assurance Automobile"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Assurance Dommages aux biens"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Assurance Multirisques Exposition"
+  }
+ ],
+ "type_marche": [
+  "SERVICES"
+ ],
+ "url_avis": "https://www.boamp.fr/pages/avis/?q=idweb:26-88382"
+}

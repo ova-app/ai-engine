@@ -1,0 +1,69 @@
+{
+ "code_departement": [
+  "24"
+ ],
+ "datelimitereponse": "2026-10-15T10:00:00+00:00",
+ "dateparution": "2026-09-09",
+ "descripteur_libelle": [
+  "Assurance"
+ ],
+ "idweb": "26-86704",
+ "nomacheteur": "CDC Vallée de la Dordogne et Forêt Bessède",
+ "objet": "Marché de service d'assurances",
+ "procedure_libelle": "Procédure Ouverte",
+ "secteur": "Assurance",
+ "sections": [
+  {
+   "section": "Objet du marché",
+   "texte": "Marché de service d'assurances"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Les caractéristiques juridiques et techniques des prestations à réaliser sont définies dans le CCTP du marché"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Voies et délais de recours dont dispose le candidat : - Référé précontractuel prévu aux articles L.551-1 à L.551-12 du code de justice administrative (CJA), et pouvant être exercé avant la signature du contrat. - Référé contractuel prévu aux articles L.551-13 à L.551-23 du CJA, et pouvant être exercé dans les délais prévus à l'article R.551-7 du CJA. - Recours de pleine juridiction pouvant être exercé dans les deux mois suivant la date à laquelle la conclusion du contrat est rendue publique conformément à l'arrêt du Conseil d'État n°358994 du 04/11/2014, Département du Tarn et Garonne"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Commission d'Appel d'Offres de la Ccvdfb"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Dommages aux biens et risques annexes"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Sur le territoire communautaire"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Certains lots comportent des Prestations Supplémentaires Eventuelles (Pse). Consulter le Cctp propre à chacun des lots"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Durée initiale d'un an, reconductible 3 fois"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Responsabilité civile - défense recours"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Flotte automobile et accessoires"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Protection juridique de la personne morale"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Protection fonctionnelle et protection juridique - Défense pénale des agents et des élus"
+  }
+ ],
+ "type_marche": [
+  "SERVICES"
+ ],
+ "url_avis": "https://www.boamp.fr/pages/avis/?q=idweb:26-86704"
+}

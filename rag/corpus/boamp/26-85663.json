@@ -1,0 +1,45 @@
+{
+ "code_departement": [
+  "59"
+ ],
+ "datelimitereponse": "2026-09-18T10:00:00+00:00",
+ "dateparution": "2026-09-04",
+ "descripteur_libelle": [
+  "Assurance"
+ ],
+ "idweb": "26-85663",
+ "nomacheteur": "Ville de Dunkerque (59)",
+ "objet": "ASSURANCE RESPONSABILITE CIVILE ET RISQUE ANNEXES",
+ "procedure_libelle": "Procédure Ouverte",
+ "secteur": "Assurance",
+ "sections": [
+  {
+   "section": "Objet du marché",
+   "texte": "ASSURANCE RESPONSABILITE CIVILE ET RISQUES ANNEXES"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "L'accord-cadre prendra effet le 1er janvier 2027 pour une durée de 48 mois. Le présent marché est un marché ordinaire mono-attributaire."
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Critères d'attribution - Valeur Technique"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Valeur technique : sur 60 points (conditions de garanties sur 50 points et modalités de gestion des dossiers et des sinistres sur 10 points) Se référer au règlement de la consultation et ses annexes pour le détail de la notation"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Critères d'attribution - Prix"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Notation sur 40 points. Ce critère sera jugé sur la tarification des primes. Se référer au règlement de la consultation et ses annexes pour le détail de la notation."
+  }
+ ],
+ "type_marche": [
+  "SERVICES"
+ ],
+ "url_avis": "https://www.boamp.fr/pages/avis/?q=idweb:26-85663"
+}

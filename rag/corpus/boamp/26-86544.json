@@ -1,0 +1,81 @@
+{
+ "code_departement": [
+  "974"
+ ],
+ "datelimitereponse": "2026-10-19T20:00:00+00:00",
+ "dateparution": "2026-09-08",
+ "descripteur_libelle": [
+  "Assurance"
+ ],
+ "idweb": "26-86544",
+ "nomacheteur": "SUDEC",
+ "objet": "La présente procédure a pour objet la souscription du contrat d'assurance pour la SPL SUDEC",
+ "procedure_libelle": "Procédure Ouverte",
+ "secteur": "Assurance",
+ "sections": [
+  {
+   "section": "Objet du marché",
+   "texte": "La présente procédure a pour objet la souscription du contrat d'assurance pour la SPL SUDEC"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Lot 1 : assurance des dommages aux biens et des risques annexes Lot 2 : assurance des responsabilités et des risques annexes Lot 3 : assurance des véhicules à moteur et des risques annexes Lot 4 : assurance de la protection juridique et des risques annexes Lot 5 : assurance des responsabilités mandataires et dirigeants sociaux"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Assurance dommages aux biens"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Assurance des dommages aux biens et des risques annexes"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Département de La Réunion"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "assurance des responsabilités"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "assurance des responsabilités et des risques annexes"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Prestation supplémentaire - atteintes à l'environnement"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "assurance des véhicules à moteur"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "assurance des véhicules à moteur et des risques annexes"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Prestations supplémentaires éventuelles : auto mission Prestations supplémentaires éventuelles: Bris de machine"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "assurance de la protection juridique"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "assurance de la protection juridique et des risques annexes"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "assurance des responsabilités mandataires sociaux"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "assurance des responsabilités mandataires et dirigeants sociaux"
+  }
+ ],
+ "type_marche": [
+  "SERVICES"
+ ],
+ "url_avis": "https://www.boamp.fr/pages/avis/?q=idweb:26-86544"
+}

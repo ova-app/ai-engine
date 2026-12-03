@@ -1,0 +1,52 @@
+{
+ "code_departement": [
+  "1",
+  "69",
+  "71",
+  "75"
+ ],
+ "datelimitereponse": "2026-10-15T11:00:00+00:00",
+ "dateparution": "2026-09-16",
+ "descripteur_libelle": [
+  "Assurance"
+ ],
+ "idweb": "26-88866",
+ "nomacheteur": "Centre hospitalier de Mâcon",
+ "objet": "Assurances responsabilité civile et risques annexes pour les établissements du GHT Bourgogne Méridionale",
+ "procedure_libelle": "Procédure Ouverte",
+ "secteur": "Assurance",
+ "sections": [
+  {
+   "section": "Objet du marché",
+   "texte": "Assurances responsabilité civile et risques annexes pour les établissements du GHT Bourgogne Méridionale"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Le marché a pour objet des prestations d'assurances concernant la responsabilité civile et les risques annexes, destinées aux établissements du Groupement Hospitalier de Territoire (GHT) de la Bourgogne Méridionale. Il s'agit de la relance d'un lot ayant fait l'objet d'une déclaration sans suite pour motif d'intérêt général."
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "La prestation est réservée à une profession déterminée. La consultation est réservée aux organismes portant et provisionnant les risques objet du marché auquel ils postulent et pour lesquels ils disposent d’un agrément de l’autorité de contrôle nationale dont ils dépendent. Les intermédiaires d’assurance habilités à présenter des opérations d’assurance peuvent également candidater en complément de ces organismes."
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Référé précontractuel (articles L.551-1 à L551-12 et R551-1 à R551-6 du code de justice administrative (CJA)), référé contractuel (articles L.551-13 à L.551-23 et R551-7 et R551-10 du CJA), recours pour excès de pouvoir (articles R421-1 à R421-7 du CJA) et recours de plein contentieux."
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Assurances responsabilité civile et risques annexes pour les établissements du GHT de Bourgogne Méridionale"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Le marché a pour objet des prestations d'assurances concernant la responsabilité civile et les risques annexes, destinées aux établissements du Groupement Hospitalier de Territoire (GHT) de la Bourgogne Méridionale"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "La prestation est réservée à une profession déterminée. La consultation est réservée aux organismes portant et provisionnant les risques objet du marché auquel ils postulent et pour lesquels ils disposent d’un agrément de l’autorité de contrôle nationale dont ils dépendent. Les intermédiaires d’assurance habilités à présenter des opérations d’assurance peuvent également candidater en complément de ces organismes. Le soumissionnaire peut proposer une variante (notamment en cas de formulation de réserves) dès l’instant qu’elle répond aux exigences minimales décrites au Règlement de la consultation. Une prestation supplémentaire éventuelle (PSE) obligatoire ainsi qu'une prestation supplémentaire éventuelle facultative sont prévues dans le cadre de ce marché."
+  }
+ ],
+ "type_marche": [
+  "SERVICES"
+ ],
+ "url_avis": "https://www.boamp.fr/pages/avis/?q=idweb:26-88866"
+}

@@ -1,0 +1,74 @@
+{
+ "code_departement": [
+  "76",
+  "27"
+ ],
+ "datelimitereponse": "2026-10-19T10:00:00+00:00",
+ "dateparution": "2026-09-10",
+ "descripteur_libelle": [
+  "Assurance"
+ ],
+ "idweb": "26-87255",
+ "nomacheteur": "COMMUNE DU MESNIL-ESNARD",
+ "objet": "Services d'assurances",
+ "procedure_libelle": "Procédure Ouverte",
+ "secteur": "Assurance",
+ "sections": [
+  {
+   "section": "Objet du marché",
+   "texte": "Services d'assurances"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Groupement de commandes constitué entre la Commune et le CCAS du Mesnil-Esnard"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Mairie du Mesnil-Esnard"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Assurance des dommages aux biens et des risques annexes"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Ce lot concerne uniquement la Ville. Superficie à assurer : 19 943 m²"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Assurance des responsabilités et des risques annexes"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Ce lot concerne la Ville et le CCAS. Masse salariale Ville : 2 973 940,94 euros. Masse salariale CCAS : 276 555,43 euros"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Assurances des véhicules à moteur et des risques annexes"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Ce lot concerne la Ville et le CCAS. Nombre de véhicules Ville : 31. Age moyen parc automobile Ville : 7 ans. Nombre de véhicules CCAS : 3. Age moyen parc automobile CCAS : 1 an. Une PSE n°1 Bris de machine est imposée pour la Ville"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Assurance de la protection juridique de la collectivité et des agents et des élus"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Ce lot concerne la Ville et le CCAS. Nombre d'agents pour la Ville : 124. Nombre d'élus pour la Ville : 29. Nombre d'agents pour le CCAS : 17. Nombre d'élus pour le CCAS : 6"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Assurance des prestations statutaires"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Ce lot concerne la Ville et le CCAS. Masse salariale personnel CNRACL Ville : 1 732 170 euros hors charges. Masse salariale personnel CNRACL CCAS : 63 200 euros hors charges. Une variante est imposée (solution alternative n°1) pour la Ville et le CCAS"
+  }
+ ],
+ "type_marche": [
+  "SERVICES"
+ ],
+ "url_avis": "https://www.boamp.fr/pages/avis/?q=idweb:26-87255"
+}

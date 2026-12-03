@@ -1,0 +1,44 @@
+{
+ "code_departement": [
+  "75",
+  "91",
+  "92",
+  "93"
+ ],
+ "datelimitereponse": null,
+ "dateparution": "2026-09-04",
+ "descripteur_libelle": [
+  "Assurance"
+ ],
+ "idweb": "26-85381",
+ "nomacheteur": "REGION ILE-DE-FRANCE",
+ "objet": "Marché d'Assurances DO/CCRD du projet neuf de la Cité Scolaire Internationale de Gonesse",
+ "procedure_libelle": "Procédure Négociée",
+ "secteur": "Assurance",
+ "sections": [
+  {
+   "section": "Objet du marché",
+   "texte": "Marché d'Assurances DO/CCRD du projet neuf de la Cité Scolaire Internationale de Gonesse"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Informations relatives aux Questions/Réponses : Avant la remise des plis, la faculté pour les candidats de poser des questions sur la présente consultation leur est ouverte jusqu'à 10 jours calendaires avant la date limite de remise des offres : il leur sera répondu au plus tard 6 jours calendaires avant la date limite de remise des offres. Toute modification du DCE interviendra au plus tard dans un délai de 6 jours calendaires avec la date limite de remise des offres."
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Le marché en phase offre comporte des critères et des clauses environnementaux visant à prendre en compte les enjeux de développement durable dans l'exécution du marché."
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Les voies et délais des recours sont : Référé précontractuel prévu aux articles L. 5511 à L. 55112 et R.5511 à R.5516 du Code de justice administrative (CJA) et pouvant être exercé avant la signature du contrat. Référé contractuel prévu aux articles L.55113 à L. 55123 et R.5517 à 55110 du CJA et pouvant être exercé dans les délais prévus à l'article R. 5517 du CJA, après la signature du contrat. Recours de pleine juridiction en contestation de la validité du contrat, ouvert aux tiers dans le délai de 2 mois à compter de l'accomplissement des mesures de publicité appropriées."
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Le maître d'ouvrage se réserve la possibilité de confier au titulaire du marché, en application de l'article R. 2122-7 du Code de la commande publique, des marchés ayant pour objet la réalisation de prestations similaires à celles qui lui sont confiées au titre du présent marché dans le cadre d'une procédure sans publicité ni mise en concurrence préalables."
+  }
+ ],
+ "type_marche": [
+  "SERVICES"
+ ],
+ "url_avis": "https://www.boamp.fr/pages/avis/?q=idweb:26-85381"
+}

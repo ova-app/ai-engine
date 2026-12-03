@@ -1,0 +1,42 @@
+{
+ "code_departement": [
+  "76"
+ ],
+ "datelimitereponse": "2026-09-15T10:00:00+00:00",
+ "dateparution": "2026-09-03",
+ "descripteur_libelle": [
+  "Voirie",
+  "Voirie et réseaux divers"
+ ],
+ "idweb": "26-85274",
+ "nomacheteur": "COMMUNAUTE DE COMMUNES FALAISES DU TALOU",
+ "objet": "Accord cadre :  travaux de voirie, d'aménagement et de réseaux divers",
+ "procedure_libelle": "Procédure Ouverte",
+ "secteur": "Voirie",
+ "sections": [
+  {
+   "section": "Objet du marché",
+   "texte": "Accord cadre : travaux de voirie, d'aménagement et de réseaux divers"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Marché unique destiné à couvrir les travaux de voirie, d'aménagement et de réseaux divers pour les membres du groupement de commandes coordonné par la Communauté de Communes Falaises du Talou. Durée du marché : 12 mois, reconductible 3 fois 1 an"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Valeur technique (Moyens humains et matériels, organisation, méthodologie)"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Prix des prestations"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "12 mois, reconductible 3 fois 12 mois"
+  }
+ ],
+ "type_marche": [
+  "TRAVAUX"
+ ],
+ "url_avis": "https://www.boamp.fr/pages/avis/?q=idweb:26-85274"
+}

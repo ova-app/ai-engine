@@ -1,0 +1,65 @@
+{
+ "code_departement": [
+  "93"
+ ],
+ "datelimitereponse": "2026-10-16T10:00:00+00:00",
+ "dateparution": "2026-10-09",
+ "descripteur_libelle": [
+  "Espaces verts",
+  "Travaux de viabilité",
+  "Mobilier urbain",
+  "Eclairage public",
+  "Voirie"
+ ],
+ "idweb": "26-97093",
+ "nomacheteur": "Etablissement Public Territorial Plaine Commune",
+ "objet": "Travaux pour la phase 1 de la requalification des espaces publics du quartier du Clos Saint-Lazare à Stains",
+ "procedure_libelle": "Procédure Ouverte",
+ "secteur": "Voirie",
+ "sections": [
+  {
+   "section": "Objet du marché",
+   "texte": "Travaux pour la phase 1 de la requalification des espaces publics du quartier du Clos Saint-Lazare à Stains"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "La consultation a pour objet des travaux pour la phase 1 de la requalification des espaces publics du quartier du Clos Saint-Lazare à Stains."
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Critère 1 : Prix des prestations"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Critère 2 : Valeur technique de l'offre"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Critère 3 : Qualité environnementale des offres"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Critère 4 : Pertinence et qualité de la démarche d’insertion envisagée pour l’exécution du marché"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "voir documents de la consultation"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "VRD (Démolition, terrassement, revêtements, réseaux, mobiliers urbains)"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Éclairage public (Candélabres, Câblage et armoires)"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Espace vert jeux et mobiliers"
+  }
+ ],
+ "type_marche": [
+  "TRAVAUX"
+ ],
+ "url_avis": "https://www.boamp.fr/pages/avis/?q=idweb:26-97093"
+}

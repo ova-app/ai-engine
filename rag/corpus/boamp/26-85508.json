@@ -1,0 +1,29 @@
+{
+ "code_departement": [
+  "29"
+ ],
+ "datelimitereponse": "2026-10-10T16:00:00+00:00",
+ "dateparution": "2026-09-04",
+ "descripteur_libelle": [
+  "Assurance"
+ ],
+ "idweb": "26-85508",
+ "nomacheteur": "COMMUNE DE SAINT RENAN",
+ "objet": "Prestations de services d’assurances risques statutaires",
+ "procedure_libelle": "Procédure Ouverte",
+ "secteur": "Assurance",
+ "sections": [
+  {
+   "section": "Objet du marché",
+   "texte": "Prestations de services d’assurances risques statutaires"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "En cas de recours, il est rappelé la possibilité d'introduire un référé précontractuel, dans les conditions prévues à l’article L. 551-1 du code de justice administrative, avant la signature du marché public ; un référé contractuel, dans les conditions prévues à l’article L. 551-13 du code de justice administrative, à compter de la signature du marché public ; un recours en contestation de validité du marché public dans un délai de deux mois à compter de la publicité de la conclusion du marché public"
+  }
+ ],
+ "type_marche": [
+  "SERVICES"
+ ],
+ "url_avis": "https://www.boamp.fr/pages/avis/?q=idweb:26-85508"
+}

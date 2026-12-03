@@ -1,0 +1,53 @@
+{
+ "code_departement": [
+  "29"
+ ],
+ "datelimitereponse": "2026-10-26T15:00:00+00:00",
+ "dateparution": "2026-09-03",
+ "descripteur_libelle": [
+  "Assurance"
+ ],
+ "idweb": "26-85065",
+ "nomacheteur": "MAIRIE DE BOHARS COLLECTIVITE",
+ "objet": "PRESTATIONS DE SERVICES D'ASSURANCES",
+ "procedure_libelle": "Procédure Ouverte",
+ "secteur": "Assurance",
+ "sections": [
+  {
+   "section": "Objet du marché",
+   "texte": "PRESTATIONS DE SERVICES D'ASSURANCES"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "CONSULTATION MARCHE ASSURANCE POUR LES RISQUES DOMMAGES AUX BIENS ET RISQUES ANNEXES-LOT1, RESPONSABILITE CIVILE ET RISQUES ANNEXES-LOT2, FLOTTE AUTOMOBILE ET RISQUES ANNEXES-LOT3, PROTECTION JURIDIQUE-LOT4, RISQUES STATUTAIRES-LOT5"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "voir documents de la consultation"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "DOMMAGES AUX BIENS ET RISQUES ANNEXES"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "RESPONSABILITE CIVILE ET RISQUES ANNEXES"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "FLOTTE AUTOMOBILE ET RISQUES ANNEXES"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "PROTECTION JURIDIQUE"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "RISQUES STATUTAIRES POUR LES AGENTS CNRACL ET IRCANTEC"
+  }
+ ],
+ "type_marche": [
+  "SERVICES"
+ ],
+ "url_avis": "https://www.boamp.fr/pages/avis/?q=idweb:26-85065"
+}

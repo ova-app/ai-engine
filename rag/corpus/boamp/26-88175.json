@@ -1,0 +1,61 @@
+{
+ "code_departement": [
+  "82"
+ ],
+ "datelimitereponse": "2026-10-13T10:00:00+00:00",
+ "dateparution": "2026-09-13",
+ "descripteur_libelle": [
+  "Assurance"
+ ],
+ "idweb": "26-88175",
+ "nomacheteur": "COMMUNAUTE DE COMMUNES GRAND SUD TARN-ET-GARONNE",
+ "objet": "Prestation de services d'assurance au bénéfice de la communauté de communes de Grand Sud Tarn et Garonne",
+ "procedure_libelle": "Procédure Ouverte",
+ "secteur": "Assurance",
+ "sections": [
+  {
+   "section": "Objet du marché",
+   "texte": "Prestation de services d'assurance au bénéfice de la communauté de communes de Grand Sud Tarn et Garonne"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Marché composé de 9 lots : Lot 1 :Dommages aux Biens Lot 2 : Responsabilité civile générale Lot 3 :Protection juridique et défense pénale des agents et des élus. Lot 4: Flotte-automobiles et auto-missions Lot 5: Droits statutaires Lot 6 :Garantie des accidents corporels et Assistance Lot 7 :Cyber risques Lot 8 :RC atteinte à l'environnement Lot 9 :Dommages aux biens bâtiments déchetteries"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "&quot;cf. Le Greffe du TA à l'adresse ci-dessus&quot;"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "labastide saint pierre 82370"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Responsabilité civile générale"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Protection juridique et défense pénale des élus"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Flotte-automobiles et auto-missions"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Garantie des accidents corporels et assistance"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "RC atteinte à l'environnement"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Dommages aux Biens bâtiments déchetteries"
+  }
+ ],
+ "type_marche": [
+  "SERVICES"
+ ],
+ "url_avis": "https://www.boamp.fr/pages/avis/?q=idweb:26-88175"
+}

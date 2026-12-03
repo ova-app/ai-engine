@@ -1,0 +1,38 @@
+{
+ "code_departement": [
+  "78"
+ ],
+ "datelimitereponse": "2026-12-14T11:00:00+00:00",
+ "dateparution": "2026-11-06",
+ "descripteur_libelle": [
+  "Voirie et réseaux divers",
+  "Voirie"
+ ],
+ "idweb": "26-107414",
+ "nomacheteur": "Ville de Chevreuse",
+ "objet": "travaux d'entretien et de rénovation des voiries communales des villes de :\nChevreuse,\nLévis-Saint-Nom,\nChoisel,\nDampierre-en-Yvelines,\nSaint Forget,\nSenlisse,\nMilon",
+ "procedure_libelle": "Procédure Ouverte",
+ "secteur": "Voirie",
+ "sections": [
+  {
+   "section": "Objet du marché",
+   "texte": "travaux d'entretien et de rénovation des voiries communales des villes de : Chevreuse, Lévis-Saint-Nom, Choisel, Dampierre-en-Yvelines, Saint Forget, Senlisse, Milon-la Chapelle Et la Communauté de Communes de la Haute Vallée de Chevreuse"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "travaux d'entretien et de rénovation des voiries communales"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Groupement de commandes sur les communes suivantes: Chevreuse, Lévis-Saint-Nom, Choisel, Dampierre-en-Yvelines, Saint Forget, Senlisse, Milon-la Chapelle Et la Communauté de Communes de la Haute Vallée de Chevreuse"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "renouvelable 3 fois par période de 12 mois. Totalité maximum du marché 4 ans"
+  }
+ ],
+ "type_marche": [
+  "TRAVAUX"
+ ],
+ "url_avis": "https://www.boamp.fr/pages/avis/?q=idweb:26-107414"
+}

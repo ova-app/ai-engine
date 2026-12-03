@@ -1,0 +1,32 @@
+{
+ "code_departement": [
+  "78",
+  "91",
+  "92"
+ ],
+ "datelimitereponse": "2026-11-12T10:00:00+00:00",
+ "dateparution": "2026-10-06",
+ "descripteur_libelle": [
+  "Nettoyage urbain",
+  "Voirie"
+ ],
+ "idweb": "26-95834",
+ "nomacheteur": "Commune de Buc",
+ "objet": "Propreté urbaine",
+ "procedure_libelle": "Procédure Ouverte",
+ "secteur": "Voirie",
+ "sections": [
+  {
+   "section": "Objet du marché",
+   "texte": "La présente consultation porte sur l'ensemble des prestations de propreté urbaine, incluant le nettoyage et le désherbage de la voirie, la vidange régulière des corbeilles de propreté, le nettoyage des panneaux d'affichage libre, les opérations de montage, démontage et de nettoyage du marché, ainsi que l'entretien des cours et abords des groupes scolaires."
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Ensemble des prestations de propreté urbaine, incluant le nettoyage et le désherbage (manuel et mécanique) de la voirie, la vidange régulière des corbeilles de propreté, le nettoyage des panneaux d’affichage libre, les opérations de montage, démontage et de nettoyage du marché, ainsi que l’entretien des cours et abords des groupes scolaires."
+  }
+ ],
+ "type_marche": [
+  "SERVICES"
+ ],
+ "url_avis": "https://www.boamp.fr/pages/avis/?q=idweb:26-95834"
+}

@@ -1,0 +1,77 @@
+{
+ "code_departement": [
+  "71"
+ ],
+ "datelimitereponse": "2026-10-26T10:00:00+00:00",
+ "dateparution": "2026-09-13",
+ "descripteur_libelle": [
+  "Assurance"
+ ],
+ "idweb": "26-88225",
+ "nomacheteur": "MAIRIE DE CHARNAY LES MACON",
+ "objet": "PRESTATION DE SERVICES D'ASSURANCE",
+ "procedure_libelle": "Procédure Ouverte",
+ "secteur": "Assurance",
+ "sections": [
+  {
+   "section": "Objet du marché",
+   "texte": "PRESTATION DE SERVICES D'ASSURANCE"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "La consultation porte sur une prestation de services d’assurance au bénéfice de la COMMUNE DE CHARNAY LES MACON"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "voir documents de la consultation"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Services d'assurance dommage ou pertes"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Le champ \"Nombre maximal de participants\" n'est pas à prendre en compte, il n'a pas de valeur juridique"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "RESPONSABILITE CIVILE GENERALE"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Assurance responsabilité civile"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "PROTECTION JURIDIQUE ET DEFENSE PENALE DES ELUS ET AGENTS"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Services d'assurance défense et recours"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "FLOTTE AUTOMOBILES ET AUTO-MISSIONS"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Services d'assurance de véhicules à moteur"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "PSE 1 : Garantie Auto-missions"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "GARANTIE DES ACCIDENTS CORPORELS ET ASSISTANCE"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Services d'assurance accidents"
+  }
+ ],
+ "type_marche": [
+  "SERVICES"
+ ],
+ "url_avis": "https://www.boamp.fr/pages/avis/?q=idweb:26-88225"
+}

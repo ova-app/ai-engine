@@ -1,0 +1,77 @@
+{
+ "code_departement": [
+  "32"
+ ],
+ "datelimitereponse": "2026-10-19T10:00:00+00:00",
+ "dateparution": "2026-09-12",
+ "descripteur_libelle": [
+  "Assurance"
+ ],
+ "idweb": "26-87854",
+ "nomacheteur": "CENTRE DE GESTION DE LA FPT DU GERS",
+ "objet": "Consultation pour la souscription des contrats d'assurances",
+ "procedure_libelle": "Procédure Ouverte",
+ "secteur": "Assurance",
+ "sections": [
+  {
+   "section": "Objet du marché",
+   "texte": "Consultation pour la souscription des contrats d'assurances"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "7 lots détaillés dans les documents de la consultation (règlement de la consultation et DCE)"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "cf le Greffe du Tribunal Administratif à l'adresse ci-dessus"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Responsabilité civile"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Assurance Responsabilité civile"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Prestation supplémentaires éventuelles (Pse)"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Protection fonctionnelle"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Assurance Protection fonctionnelle"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Protection juridique"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Assurance Protection juridique"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Assurance Automobile"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Assurance Dommages aux biens"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Assurance Risques statutaires"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Assurance Cyber-Risques"
+  }
+ ],
+ "type_marche": [
+  "SERVICES"
+ ],
+ "url_avis": "https://www.boamp.fr/pages/avis/?q=idweb:26-87854"
+}

@@ -1,0 +1,57 @@
+{
+ "code_departement": [
+  "95"
+ ],
+ "datelimitereponse": "2026-11-23T10:00:00+00:00",
+ "dateparution": "2026-10-25",
+ "descripteur_libelle": [
+  "Voirie"
+ ],
+ "idweb": "26-103103",
+ "nomacheteur": "Commune de Cergy",
+ "objet": "Accord-cadre multi-attributaires relatif aux travaux d’aménagement des espaces publics et des cours d’école pour la ville de Cergy.",
+ "procedure_libelle": "Procédure Ouverte",
+ "secteur": "Voirie",
+ "sections": [
+  {
+   "section": "Objet du marché",
+   "texte": "Accord-cadre multi-attributaires relatif aux travaux d’aménagement des espaces publics et des cours d’école pour la ville de Cergy."
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Prix des prestations"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Démarche environnementale"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Voies et délais de recours dont dispose le candidat : - référé précontractuel prévu aux articles L. 551-1 à L. 551-12 du Code de Justice Administrative (CJA), et pouvant être exercé avant la signature du contrat. - référé contractuel prévu aux articles L. 551-13 à L. 551-23 du CJA, et pouvant être exercé dans les délais prévus à l’article R. 551-7 du CJA. - recours contre une décision administrative prévu aux articles R. 421-1 à R. 421-7 du CJA, et pouvant être exercé dans les 2 mois suivant la notification ou publication de la décision de l’organisme. - recours en contestation de la validité du contrat : auprès du Tribunal Administratif de Cergy Pontoise, conformément à l’arrêt du Conseil d’Etat du 04 avril 2014 n° 358994 « Département du Tarn-et-Garonne » par tout tiers justifiant d'un intérêt lésé contestant la validité de tout ou partie du marché conclu assorti, les cas échéants, d’un référé suspension en application de l’article L. 521-1 du CJA et de demandes indemnitaires, dans un délai de deux mois à compter de la publication suivant la date à laquelle la conclusion du contrat est rendue publique. Ce recours peut être assorti d’une demande indemnitaire. - recours en contestation d’une décision de refus de résiliation d’un contrat : auprès du Tribunal Administratif de Cergy Pontoise, conformément à l’arrêt du Conseil d’Etat du 30 juin 2017 n°398445 par tout tiers justifiant d’un intérêt lésé de façon suffisamment directe et certaine par la décision de refus de résiliation, dans un délai de 2 mois à partir de la décision expresse ou implicite de refus de résiliation."
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Réalisation de travaux de voirie et de réseaux divers"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Le lot n°1 est un accord-cadre multi-attributaires à marchés subséquents conclu sans montant minimum et avec un montant maximum annuel de 8 000 000 euros HT."
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Le présent accord-cadre est reconductible tacitement 3 fois, par période d'un an, soit une durée de 4 ans au total."
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Réalisation de travaux paysagers"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Le lot n°2 est un accord-cadre multi-attributaires à marchés subséquents conclu sans montant minimum et avec un montant maximum annuel de 5 000 000 euros HT."
+  }
+ ],
+ "type_marche": [
+  "TRAVAUX"
+ ],
+ "url_avis": "https://www.boamp.fr/pages/avis/?q=idweb:26-103103"
+}

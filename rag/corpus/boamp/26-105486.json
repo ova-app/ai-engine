@@ -1,0 +1,66 @@
+{
+ "code_departement": [
+  "5"
+ ],
+ "datelimitereponse": "2026-11-12T11:00:00+00:00",
+ "dateparution": "2026-10-31",
+ "descripteur_libelle": [
+  "Matériaux routiers",
+  "Voirie"
+ ],
+ "idweb": "26-105486",
+ "nomacheteur": "INGENIERIE TERRITORIALE 05",
+ "objet": "Fourniture de granulats routiers 2027-2030",
+ "procedure_libelle": "Procédure Ouverte",
+ "secteur": "Voirie",
+ "sections": [
+  {
+   "section": "Objet du marché",
+   "texte": "Fourniture de granulats routiers 2027-2030"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Le marché consiste à fournir et éventuellement livrer des granulats pour les besoins des adhérents d'IT05"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Le montant de la valeur estimée de 2 360 000 Ht correspond au montant maximum Ht de l'ensemble des lots, toutes période confondues"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Tribunal administratif de Marseille"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Fourniture de granulats routiers pour le secteur de l'antenne technique de Briançon"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Les sites des membres de la centrales d'It05 sur le territoire du Département des Hautes-Alpes"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Fourniture de granulats routiers pour le secteur de l'antenne technique de Guil-Durance"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Fourniture de granulats routiers pour le secteur de de l'antenne technique de Guil-Durance"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Fourniture de granulats routiers pour le secteur de l'antenne technique de Saint-Bonnet"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Fourniture de granulats routiers pour le secteur de l'antenne technique du Buëch"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Fourniture de pouzzolane sur tout le secteur du Département des Hautes-Alpes"
+  }
+ ],
+ "type_marche": [
+  "FOURNITURES"
+ ],
+ "url_avis": "https://www.boamp.fr/pages/avis/?q=idweb:26-105486"
+}

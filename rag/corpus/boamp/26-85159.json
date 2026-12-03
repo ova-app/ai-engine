@@ -1,0 +1,37 @@
+{
+ "code_departement": [
+  "38"
+ ],
+ "datelimitereponse": "2026-10-05T10:00:00+00:00",
+ "dateparution": "2026-09-03",
+ "descripteur_libelle": [
+  "Assurance"
+ ],
+ "idweb": "26-85159",
+ "nomacheteur": "SYCLUM",
+ "objet": "Risques statutaires",
+ "procedure_libelle": "Procédure Ouverte",
+ "secteur": "Assurance",
+ "sections": [
+  {
+   "section": "Objet du marché",
+   "texte": "SYCLUM recherche une assurance pour les risques statutaires liés aux agents titulaires de la fonction publique territoriale"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Les offres peuvent uniquement être remises électroniquement"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Le marché est réservé aux entreprises d'assurance et aux personnes habilitées à présenter des opérations d'assurances selon les articles L 310-1 et suivants ainsi que L 511-1 et suivants du Code des assurances"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Référé pré-contractuel prévu aux articles L.551-1 à L.551-12 du Code de justice administrative (CJA), et pouvant être exercé avant la signature du contrat. Référé contractuel prévu aux articles L.551-13 à L.551-23 du CJA, et pouvant être exercé dans les délais prévus à l'article L.551-7 du CJA. Recours de pleine juridiction ouvert aux tiers justifiant d'un intérêt lésé, et pouvant être exercé dans les deux mois suivant la date à laquelle la conclusion du contrat est rendue publique. Service auprès duquel des renseignements peuvent être obtenus concernant l'introduction de recours : Tribunal administratif de Grenoble 2 Place de Verdun BP 1135 38022 Grenoble Cedex Tél : 04 76 42 90 00 - Fax : 04 76 42 22 69 greffe.ta-grenoble@juradm.fr"
+  }
+ ],
+ "type_marche": [
+  "SERVICES"
+ ],
+ "url_avis": "https://www.boamp.fr/pages/avis/?q=idweb:26-85159"
+}

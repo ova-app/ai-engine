@@ -1,0 +1,61 @@
+{
+ "code_departement": [
+  "37"
+ ],
+ "datelimitereponse": "2026-10-05T10:00:00+00:00",
+ "dateparution": "2026-09-17",
+ "descripteur_libelle": [
+  "Assurance"
+ ],
+ "idweb": "26-89683",
+ "nomacheteur": "SPL TOURS EVENEMENTS",
+ "objet": "Assurances de la Société Publique Locale Tours Evènements (37)",
+ "procedure_libelle": "Procédure Ouverte",
+ "secteur": "Assurance",
+ "sections": [
+  {
+   "section": "Objet du marché",
+   "texte": "Assurances de la Société Publique Locale Tours Evènements (37)"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Le présent marché, régi par le présent Cahier des Clauses Administratives Particulières, porte sur la souscription des contrats d'assurance pour les besoins de la Société Publique Locale (SPL), Tours Evènements. Contexte : Tours Evènements est une société dédiée à l'activité événementielle, qui accueille et organise des manifestations scientifiques, économiques, culturelles, sportives et récréatives, d'envergure locale, nationale et internationale. L'organisation dispose de deux sites distincts, le Palais des Congrès et le Parc Expo, des sites taillés pour tous les types d'événements. L'équipe de Tours Événements, composée de 69 salariés, met ses compétences à disposition des utilisateurs des deux sites pour permettre la conception et la réalisation d'événements variés. La présente consultation a donc pour objet le choix : - Des intermédiaires d'assurances (Agent Général ou Courtier) qui seront chargés du placement du contrat, de leur gestion et du règlement des sinistres, - Ou des sociétés d'assurances mutuelles ou à forme mutuelle sans intermédiaires, qui couvriront les différents risques d'assurances du maître d'ouvrage dans l'exercice de ses fonctions. Ce marché concerne la couverture des risques suivants : - Assurance dommage aux biens, - Assurance responsabilité civile, - Assurance annulation, - Assurance responsabilité civile des mandataires sociaux, - Assurance flotte automobile, - Assurance deux-roues, - Assurance cyber-risques, - Assurance protection de l'image."
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Assurance dommages aux biens"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Assurance responsabilité civile"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Assurance responsabilité civile des mandataires sociaux"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Assurance flotte automobile"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Assurance deux-roues"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Assurance cyber-risques"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Assurance protection de l'image"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Assurance annulation"
+  }
+ ],
+ "type_marche": [
+  "SERVICES"
+ ],
+ "url_avis": "https://www.boamp.fr/pages/avis/?q=idweb:26-89683"
+}
