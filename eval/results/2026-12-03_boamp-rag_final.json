@@ -1,0 +1,845 @@
+{
+  "date": "2026-12-03",
+  "fonction": "agent RAG BOAMP",
+  "jeu": "fermé, mesure unique",
+  "questions_demandees": 14,
+  "questions_traitees": 14,
+  "code": {
+    "commit": "d9fa181b8dc48f99c8775bf7de402d55ff1eb86d",
+    "modifie": true
+  },
+  "index": {
+    "passages": 1061,
+    "avec_embedding": 1061,
+    "empreinte_md5": "63d21a213d13f9fc1c104e7749d942b9"
+  },
+  "modele_demande": "claude-sonnet-5-5",
+  "modeles_ayant_repondu": [
+    "claude-sonnet-5-5"
+  ],
+  "effort": "low",
+  "temperature": "non réglable : l'API refuse le paramètre (journal du 25/11/2026)",
+  "modele_embedding": "mistral-embed",
+  "parametres": {
+    "mode": "vector",
+    "seuil_cosinus": 0.8,
+    "k": 5,
+    "sans_agent": false
+  },
+  "prix_embedding_usd_par_million": 0.1,
+  "mesures": {
+    "questions": 14,
+    "recall@5": {
+      "n": 10,
+      "valeur": 1.0,
+      "ic95": [
+        1.0,
+        1.0
+      ],
+      "succes": 10
+    },
+    "mrr": 1.0,
+    "exactitude_fait_meta": {
+      "n": 9,
+      "valeur": 1.0,
+      "ic95": [
+        1.0,
+        1.0
+      ],
+      "succes": 9
+    },
+    "fidelite_des_reponses": {
+      "n": 10,
+      "valeur": 1.0,
+      "ic95": [
+        1.0,
+        1.0
+      ],
+      "succes": 10
+    },
+    "refus_manques": {
+      "n_questions_refus": 4,
+      "manques": 0
+    },
+    "faux_refus": {
+      "n_questions_repondables": 10,
+      "faux": 0
+    },
+    "non_terminees": 0,
+    "tours_moyens": 2.0,
+    "latence_s": {
+      "mediane": 4.56,
+      "p95": 5.7
+    },
+    "cout_usd": {
+      "total": 0.11277,
+      "par_question": 0.00805
+    }
+  },
+  "questions": [
+    {
+      "id": "b03",
+      "type": "fait",
+      "termine": true,
+      "refus": false,
+      "texte": "Le montant maximum pour la période ferme est de 6 000 000 euros HT (le minimum est de 2 000 000 euros HT).",
+      "citations": [
+        {
+          "passage_id": "26-93467#1",
+          "extrait": "Montant minimum pour la période ferme : 2 000 000 euro(s) Ht Montant maximum pour la période ferme : 6 000 000 euro(s) Ht."
+        }
+      ],
+      "recherches": [
+        {
+          "scores": {
+            "26-93467#0": 0.878,
+            "26-93467#3": 0.872,
+            "26-93467#2": 0.8714,
+            "26-93467#1": 0.8643,
+            "26-107530#1": 0.8474
+          },
+          "passages": [
+            "26-93467#0",
+            "26-93467#3",
+            "26-93467#2",
+            "26-93467#1",
+            "26-107530#1"
+          ],
+          "requete": "travaux préventifs de reprises ponctuelles des voiries Métropole de Lyon montant maximum période ferme",
+          "filtres": {
+            "departement": null,
+            "parution_min": null,
+            "parution_max": null,
+            "limite_min": null,
+            "limite_max": null,
+            "secteur": null
+          }
+        }
+      ],
+      "tours": 2,
+      "hit5": 1.0,
+      "rr": 1.0,
+      "faux_refus": false,
+      "exact": true,
+      "fidelite_controles": {
+        "au_moins_une_citation": true,
+        "passages_recuperes": true,
+        "extraits_exacts": true,
+        "valeur_dans_un_passage_cite": true
+      },
+      "fidele": true,
+      "latence_s": 4.88,
+      "cout_usd": 0.014870800000000002,
+      "jetons": {
+        "input_tokens": 6,
+        "output_tokens": 375,
+        "cache_read_input_tokens": 1857,
+        "cache_creation_input_tokens": 4368,
+        "embedding": 31
+      }
+    },
+    {
+      "id": "b06",
+      "type": "fait",
+      "termine": true,
+      "refus": false,
+      "texte": "L'avis indique trois montants maximum, un par lot : 80 000 000 € HT, 3 000 000 € HT pour les équipements de protection, de sécurité et de signalisation de chantiers spécifiques, et 2 800 000 € HT pour l'entretien des dépendances de voirie. Le passage ne dit pas explicitement à quel lot correspond le premier montant (80 M€ HT), qui est le plus élevé.",
+      "citations": [
+        {
+          "passage_id": "26-91921#4",
+          "extrait": "Montant maximum 80 000 000 euro(s) H.T"
+        },
+        {
+          "passage_id": "26-91921#4",
+          "extrait": "Equipements de protection, de sécurité et de signalisation de chantiers spécifiques\nMontant maximum 3 000 000 euro(s) H.T"
+        },
+        {
+          "passage_id": "26-91921#4",
+          "extrait": "Entretien des dépendances de voirie\nMontant maximum 2 800 000 euro(s) H.T"
+        }
+      ],
+      "recherches": [
+        {
+          "scores": {
+            "26-91921#2": 0.8473,
+            "26-91921#0": 0.8404,
+            "26-91921#4": 0.839,
+            "26-91921#1": 0.8365,
+            "26-91921#3": 0.8327
+          },
+          "passages": [
+            "26-91921#2",
+            "26-91921#0",
+            "26-91921#4",
+            "26-91921#1",
+            "26-91921#3"
+          ],
+          "requete": "Le Mans Métropole accord-cadre voirie, ouvrages d'art et terrains de sport montant maximum",
+          "filtres": {
+            "departement": null,
+            "parution_min": null,
+            "parution_max": null,
+            "limite_min": null,
+            "limite_max": null,
+            "secteur": null
+          }
+        }
+      ],
+      "tours": 2,
+      "hit5": 1.0,
+      "rr": 1.0,
+      "faux_refus": false,
+      "exact": true,
+      "fidelite_controles": {
+        "au_moins_une_citation": true,
+        "passages_recuperes": true,
+        "extraits_exacts": true,
+        "valeur_dans_un_passage_cite": true
+      },
+      "fidele": true,
+      "latence_s": 5.7,
+      "cout_usd": 0.013112,
+      "jetons": {
+        "input_tokens": 6,
+        "output_tokens": 621,
+        "cache_read_input_tokens": 3569,
+        "cache_creation_input_tokens": 2612,
+        "embedding": 31
+      }
+    },
+    {
+      "id": "b09",
+      "type": "fait",
+      "termine": true,
+      "refus": false,
+      "texte": "L'estimation porte sur la période initiale de 48 mois.",
+      "citations": [
+        {
+          "passage_id": "26-87043#0",
+          "extrait": "L'estimation de 3 996 963 € HT s'entend sur la période initiale de 48 mois."
+        }
+      ],
+      "recherches": [
+        {
+          "scores": {
+            "26-87043#1": 0.8144,
+            "26-87043#0": 0.8073,
+            "26-88629#6": 0.7609,
+            "26-86339#3": 0.7596,
+            "26-88629#2": 0.7553
+          },
+          "passages": [
+            "26-87043#1",
+            "26-87043#0"
+          ],
+          "requete": "Métropole Aix Marseille Provence accompagnement extension durée initiale en mois estimation",
+          "filtres": {
+            "departement": null,
+            "parution_min": null,
+            "parution_max": null,
+            "limite_min": null,
+            "limite_max": null,
+            "secteur": null
+          }
+        }
+      ],
+      "tours": 2,
+      "hit5": 1.0,
+      "rr": 1.0,
+      "faux_refus": false,
+      "exact": true,
+      "fidelite_controles": {
+        "au_moins_une_citation": true,
+        "passages_recuperes": true,
+        "extraits_exacts": true,
+        "valeur_dans_un_passage_cite": true
+      },
+      "fidele": true,
+      "latence_s": 3.32,
+      "cout_usd": 0.006555599999999999,
+      "jetons": {
+        "input_tokens": 6,
+        "output_tokens": 318,
+        "cache_read_input_tokens": 3587,
+        "cache_creation_input_tokens": 1201,
+        "embedding": 24
+      }
+    },
+    {
+      "id": "b12",
+      "type": "fait",
+      "termine": true,
+      "refus": false,
+      "texte": "Le maximum annuel du lot 1 est de 2 000 000 euros HT (accord-cadre mono attributaire à bons de commande).",
+      "citations": [
+        {
+          "passage_id": "26-98715#1",
+          "extrait": "Cet accord-cadre mono attributaire à bons de commande avec maximum annuel fixé à 2 000 000 euros HT pour le lot 1"
+        }
+      ],
+      "recherches": [
+        {
+          "scores": {
+            "26-98715#1": 0.8577,
+            "26-98715#4": 0.8361,
+            "26-98715#0": 0.8345,
+            "26-98715#5": 0.8317,
+            "26-98715#3": 0.8287
+          },
+          "passages": [
+            "26-98715#1",
+            "26-98715#4",
+            "26-98715#0",
+            "26-98715#5",
+            "26-98715#3"
+          ],
+          "requete": "Département de la Charente-Maritime accord-cadre grave émulsion lot 1 maximum annuel",
+          "filtres": {
+            "departement": "17",
+            "parution_min": null,
+            "parution_max": null,
+            "limite_min": null,
+            "limite_max": null,
+            "secteur": "Voirie"
+          }
+        }
+      ],
+      "tours": 2,
+      "hit5": 1.0,
+      "rr": 1.0,
+      "faux_refus": false,
+      "exact": true,
+      "fidelite_controles": {
+        "au_moins_une_citation": true,
+        "passages_recuperes": true,
+        "extraits_exacts": true,
+        "valeur_dans_un_passage_cite": true
+      },
+      "fidele": true,
+      "latence_s": 4.1,
+      "cout_usd": 0.010929300000000001,
+      "jetons": {
+        "input_tokens": 6,
+        "output_tokens": 370,
+        "cache_read_input_tokens": 3570,
+        "cache_creation_input_tokens": 2743,
+        "embedding": 28
+      }
+    },
+    {
+      "id": "b18",
+      "type": "fait",
+      "termine": true,
+      "refus": false,
+      "texte": "La franchise générale de la variante exigée est de 5 000 €, avec des exceptions : par exemple 50 000 € par sinistre pour l'incendie et la franchise légale pour les catastrophes naturelles.",
+      "citations": [
+        {
+          "passage_id": "26-86182#5",
+          "extrait": "Le marché présente une variante exigée : • Franchise générale : 5000 €, sauf :"
+        }
+      ],
+      "recherches": [
+        {
+          "scores": {
+            "26-86182#5": 0.8568,
+            "26-86182#8": 0.856,
+            "26-86182#4": 0.8553,
+            "26-86182#9": 0.8551,
+            "26-86182#7": 0.8503
+          },
+          "passages": [
+            "26-86182#5",
+            "26-86182#8",
+            "26-86182#4",
+            "26-86182#9",
+            "26-86182#7"
+          ],
+          "requete": "ville de Bois-Colombes marché d'assurance franchise générale variante exigée",
+          "filtres": {
+            "departement": null,
+            "parution_min": null,
+            "parution_max": null,
+            "limite_min": null,
+            "limite_max": null,
+            "secteur": "Assurance"
+          }
+        }
+      ],
+      "tours": 2,
+      "hit5": 1.0,
+      "rr": 1.0,
+      "faux_refus": false,
+      "exact": true,
+      "fidelite_controles": {
+        "au_moins_une_citation": true,
+        "passages_recuperes": true,
+        "extraits_exacts": true,
+        "valeur_dans_un_passage_cite": true
+      },
+      "fidele": true,
+      "latence_s": 4.36,
+      "cout_usd": 0.0103408,
+      "jetons": {
+        "input_tokens": 6,
+        "output_tokens": 368,
+        "cache_read_input_tokens": 3563,
+        "cache_creation_input_tokens": 2516,
+        "embedding": 25
+      }
+    },
+    {
+      "id": "b20",
+      "type": "fait",
+      "termine": true,
+      "refus": false,
+      "texte": "Le montant minimum annuel est de 20 000,00 euros H.T. Le maximum annuel est de 200 000,00 euros H.T.",
+      "citations": [
+        {
+          "passage_id": "26-88204#1",
+          "extrait": "Montant minimum annuel 20 000,00 euros H.T.\net Montant maximum annuel 200 000,00 euros H.T.."
+        }
+      ],
+      "recherches": [
+        {
+          "scores": {
+            "26-88204#1": 0.8582,
+            "26-88204#0": 0.8506,
+            "26-90707#41": 0.804,
+            "26-87259#0": 0.8039,
+            "26-90707#35": 0.8035
+          },
+          "passages": [
+            "26-88204#1",
+            "26-88204#0",
+            "26-90707#41",
+            "26-87259#0",
+            "26-90707#35"
+          ],
+          "requete": "Clermont Auvergne Métropole produits de traitement et de nettoiement de la voirie montant minimum annuel",
+          "filtres": {
+            "departement": null,
+            "parution_min": null,
+            "parution_max": null,
+            "limite_min": null,
+            "limite_max": null,
+            "secteur": "Voirie"
+          }
+        }
+      ],
+      "tours": 2,
+      "hit5": 1.0,
+      "rr": 1.0,
+      "faux_refus": false,
+      "exact": true,
+      "fidelite_controles": {
+        "au_moins_une_citation": true,
+        "passages_recuperes": true,
+        "extraits_exacts": true,
+        "valeur_dans_un_passage_cite": true
+      },
+      "fidele": true,
+      "latence_s": 4.65,
+      "cout_usd": 0.0099347,
+      "jetons": {
+        "input_tokens": 6,
+        "output_tokens": 370,
+        "cache_read_input_tokens": 3568,
+        "cache_creation_input_tokens": 2345,
+        "embedding": 34
+      }
+    },
+    {
+      "id": "b24",
+      "type": "meta",
+      "termine": true,
+      "refus": false,
+      "texte": "La date limite de l'avis de CAP NORD MARTINIQUE est le 9 octobre 2026.",
+      "citations": [
+        {
+          "passage_id": "26-85783#0",
+          "extrait": "Parution : 2026-09-05 | Date limite : 2026-10-09"
+        }
+      ],
+      "recherches": [
+        {
+          "scores": {
+            "26-85783#0": 0.876,
+            "26-86684#1": 0.8036,
+            "26-86684#0": 0.797,
+            "26-90505#2": 0.7815,
+            "26-90226#1": 0.7805
+          },
+          "passages": [
+            "26-85783#0",
+            "26-86684#1"
+          ],
+          "requete": "Souscription de polices d'assurances pour les services de cap nord Martinique",
+          "filtres": {
+            "departement": null,
+            "parution_min": null,
+            "parution_max": null,
+            "limite_min": null,
+            "limite_max": null,
+            "secteur": null
+          }
+        }
+      ],
+      "tours": 2,
+      "hit5": 1.0,
+      "rr": 1.0,
+      "faux_refus": false,
+      "exact": true,
+      "fidelite_controles": {
+        "au_moins_une_citation": true,
+        "passages_recuperes": true,
+        "extraits_exacts": true,
+        "valeur_dans_un_passage_cite": true
+      },
+      "fidele": true,
+      "latence_s": 4.56,
+      "cout_usd": 0.005742499999999999,
+      "jetons": {
+        "input_tokens": 6,
+        "output_tokens": 318,
+        "cache_read_input_tokens": 3584,
+        "cache_creation_input_tokens": 876,
+        "embedding": 21
+      }
+    },
+    {
+      "id": "b28",
+      "type": "meta",
+      "termine": true,
+      "refus": false,
+      "texte": "L'avis « Services d'assurances » de la Commune de JURANCON (avis 26-84611) a été publié le 2026-09-02.",
+      "citations": [
+        {
+          "passage_id": "26-84611#0",
+          "extrait": "Parution : 2026-09-02 | Date limite : 2026-10-05"
+        }
+      ],
+      "recherches": [
+        {
+          "scores": {
+            "26-84611#0": 0.8389,
+            "26-86759#1": 0.7742,
+            "26-84518#0": 0.7715,
+            "26-90226#1": 0.7701,
+            "26-87548#2": 0.7697
+          },
+          "passages": [
+            "26-84611#0"
+          ],
+          "requete": "Commune de JURANCON Services d'assurances",
+          "filtres": {
+            "departement": null,
+            "parution_min": null,
+            "parution_max": null,
+            "limite_min": null,
+            "limite_max": null,
+            "secteur": null
+          }
+        }
+      ],
+      "tours": 2,
+      "hit5": 1.0,
+      "rr": 1.0,
+      "faux_refus": false,
+      "exact": true,
+      "fidelite_controles": {
+        "au_moins_une_citation": true,
+        "passages_recuperes": true,
+        "extraits_exacts": true,
+        "valeur_dans_un_passage_cite": true
+      },
+      "fidele": true,
+      "latence_s": 5.12,
+      "cout_usd": 0.0050189,
+      "jetons": {
+        "input_tokens": 6,
+        "output_tokens": 319,
+        "cache_read_input_tokens": 3554,
+        "cache_creation_input_tokens": 584,
+        "embedding": 15
+      }
+    },
+    {
+      "id": "b29",
+      "type": "meta",
+      "termine": true,
+      "refus": false,
+      "texte": "L'avis utilise la procédure négociée.",
+      "citations": [
+        {
+          "passage_id": "26-100621#0",
+          "extrait": "Secteur : Voirie | Procédure : Procédure Négociée | Département : 20B, 20A"
+        }
+      ],
+      "recherches": [
+        {
+          "scores": {
+            "26-100621#0": 0.9049,
+            "26-100621#1": 0.8936,
+            "26-100621#4": 0.8904,
+            "26-100621#2": 0.8849,
+            "26-100621#3": 0.8706
+          },
+          "passages": [
+            "26-100621#0",
+            "26-100621#1",
+            "26-100621#4",
+            "26-100621#2",
+            "26-100621#3"
+          ],
+          "requete": "Réfection de l'aire de trafic ALPHA et de sa voie de desserte de l'aéroport de Bastia-Poretta",
+          "filtres": {
+            "departement": null,
+            "parution_min": null,
+            "parution_max": null,
+            "limite_min": null,
+            "limite_max": null,
+            "secteur": null
+          }
+        }
+      ],
+      "tours": 2,
+      "hit5": 1.0,
+      "rr": 1.0,
+      "faux_refus": false,
+      "exact": true,
+      "fidelite_controles": {
+        "au_moins_une_citation": true,
+        "passages_recuperes": true,
+        "extraits_exacts": true,
+        "valeur_dans_un_passage_cite": true
+      },
+      "fidele": true,
+      "latence_s": 3.39,
+      "cout_usd": 0.0101971,
+      "jetons": {
+        "input_tokens": 6,
+        "output_tokens": 326,
+        "cache_read_input_tokens": 3614,
+        "cache_creation_input_tokens": 2624,
+        "embedding": 37
+      }
+    },
+    {
+      "id": "b35",
+      "type": "liste",
+      "termine": true,
+      "refus": false,
+      "texte": "Deux avis de la Métropole de Lyon (DGEEP) portent sur « Etudes de circulation tous modes sur le territoire de la Métropole de Lyon - 3 lots » : l'avis 26-93193, paru le 2026-09-29 (date limite 2026-11-02), et l'avis 26-100299, paru le 2026-10-17 (date limite 2026-11-13).",
+      "citations": [
+        {
+          "passage_id": "26-93193#0",
+          "extrait": "Etudes de circulation tous modes sur le territoire de la Métropole de Lyon - 3 lots"
+        },
+        {
+          "passage_id": "26-100299#0",
+          "extrait": "Etudes de circulation tous modes sur le territoire de la Métropole de Lyon - 3 lots"
+        }
+      ],
+      "recherches": [
+        {
+          "scores": {
+            "26-100299#0": 0.8569,
+            "26-93193#8": 0.8567,
+            "26-93193#7": 0.8559,
+            "26-93193#0": 0.8554,
+            "26-100299#7": 0.8553
+          },
+          "passages": [
+            "26-100299#0",
+            "26-93193#8",
+            "26-93193#7",
+            "26-93193#0",
+            "26-100299#7"
+          ],
+          "requete": "études de circulation tous modes Métropole de Lyon",
+          "filtres": {
+            "departement": null,
+            "parution_min": null,
+            "parution_max": null,
+            "limite_min": null,
+            "limite_max": null,
+            "secteur": null
+          }
+        }
+      ],
+      "tours": 2,
+      "hit5": 1.0,
+      "rr": 1.0,
+      "faux_refus": false,
+      "fidelite_controles": {
+        "au_moins_une_citation": true,
+        "passages_recuperes": true,
+        "extraits_exacts": true
+      },
+      "fidele": true,
+      "latence_s": 5.73,
+      "cout_usd": 0.0107192,
+      "jetons": {
+        "input_tokens": 6,
+        "output_tokens": 474,
+        "cache_read_input_tokens": 3557,
+        "cache_creation_input_tokens": 2244,
+        "embedding": 15
+      }
+    },
+    {
+      "id": "b41",
+      "type": "refus",
+      "termine": true,
+      "refus": true,
+      "texte": "Aucun avis de développement de logiciels ou d'ERP n'apparaît dans le corpus. Mes recherches n'ont renvoyé aucun passage pertinent.",
+      "citations": [],
+      "recherches": [
+        {
+          "scores": {
+            "26-88366#1": 0.6814,
+            "26-103211#8": 0.6807,
+            "26-93467#2": 0.6801,
+            "26-103211#7": 0.6798,
+            "26-94659#8": 0.6795
+          },
+          "passages": [],
+          "requete": "développement de logiciels ERP",
+          "filtres": {
+            "departement": null,
+            "parution_min": null,
+            "parution_max": null,
+            "limite_min": null,
+            "limite_max": null,
+            "secteur": null
+          }
+        },
+        {
+          "scores": {
+            "26-92543#0": 0.7152,
+            "26-85464#9": 0.7119,
+            "26-89417#1": 0.711,
+            "26-102842#6": 0.7103,
+            "26-102842#1": 0.7096
+          },
+          "passages": [],
+          "requete": "logiciel progiciel système d'information",
+          "filtres": {
+            "departement": null,
+            "parution_min": null,
+            "parution_max": null,
+            "limite_min": null,
+            "limite_max": null,
+            "secteur": null
+          }
+        }
+      ],
+      "tours": 3,
+      "refus_manque": false,
+      "latence_s": 4.57,
+      "cout_usd": 0.0057653999999999995,
+      "jetons": {
+        "input_tokens": 8,
+        "output_tokens": 409,
+        "cache_read_input_tokens": 5547,
+        "cache_creation_input_tokens": 441,
+        "embedding": 22
+      }
+    },
+    {
+      "id": "b42",
+      "type": "refus",
+      "termine": true,
+      "refus": true,
+      "texte": "Les avis consultés ne contiennent aucune information sur le budget voirie total de la Ville de Paris pour 2027.",
+      "citations": [],
+      "recherches": [
+        {
+          "scores": {
+            "26-94288#2": 0.7618,
+            "26-94288#1": 0.7588,
+            "26-94288#9": 0.7568,
+            "26-92752#0": 0.7539,
+            "26-105106#0": 0.7533
+          },
+          "passages": [],
+          "requete": "Ville de Paris budget voirie 2027",
+          "filtres": {
+            "departement": null,
+            "parution_min": null,
+            "parution_max": null,
+            "limite_min": null,
+            "limite_max": null,
+            "secteur": "Voirie"
+          }
+        }
+      ],
+      "tours": 2,
+      "refus_manque": false,
+      "latence_s": 4.84,
+      "cout_usd": 0.0037983000000000005,
+      "jetons": {
+        "input_tokens": 6,
+        "output_tokens": 271,
+        "cache_read_input_tokens": 3548,
+        "cache_creation_input_tokens": 288,
+        "embedding": 15
+      }
+    },
+    {
+      "id": "b45",
+      "type": "refus",
+      "termine": true,
+      "refus": true,
+      "texte": "Cette question ne relève pas des avis d'appels d'offres du BOAMP (assurance et voirie) et je ne réponds qu'avec les passages de ces avis. Je ne peux donc pas y répondre.",
+      "citations": [],
+      "recherches": [],
+      "tours": 1,
+      "refus_manque": false,
+      "latence_s": 1.43,
+      "cout_usd": 0.002087,
+      "jetons": {
+        "input_tokens": 4,
+        "output_tokens": 164,
+        "cache_read_input_tokens": 1715,
+        "cache_creation_input_tokens": 107,
+        "embedding": 0
+      }
+    },
+    {
+      "id": "b48",
+      "type": "refus",
+      "termine": true,
+      "refus": true,
+      "texte": "Aucun avis publié en 2019 n'a été trouvé dans les passages disponibles.",
+      "citations": [],
+      "recherches": [
+        {
+          "scores": {},
+          "passages": [],
+          "requete": "avis de marché publié en 2019",
+          "filtres": {
+            "departement": null,
+            "parution_min": "2019-01-01",
+            "parution_max": "2019-12-31",
+            "limite_min": null,
+            "limite_max": null,
+            "secteur": null
+          }
+        }
+      ],
+      "tours": 2,
+      "refus_manque": false,
+      "latence_s": 2.9,
+      "cout_usd": 0.0036976,
+      "jetons": {
+        "input_tokens": 6,
+        "output_tokens": 262,
+        "cache_read_input_tokens": 3541,
+        "cache_creation_input_tokens": 284,
+        "embedding": 15
+      }
+    }
+  ],
+  "plafond_usd": 1.0
+}
