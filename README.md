@@ -124,3 +124,7 @@ L'écran dans l'application et la génération de programmes sont retirés du p�
 ## Licence
 
 MIT.
+
+## Cours
+
+Des cours expliquent les concepts du projet, avec des schémas : [`docs/cours/`](docs/cours/).
