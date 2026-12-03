@@ -140,3 +140,19 @@ def test_filtres_metadonnees(conn):
     rows = conn.execute("SELECT idweb FROM rag_passages WHERE departements @> ARRAY['01']")
     assert [r[0] for r in rows.fetchall()] == ["a-1"]
     assert count(conn, "date_parution = DATE '2026-10-16' AND date_limite IS NULL") == 2
+
+
+def test_coupure_en_cours_de_route_garde_les_lots_ecrits(conn):
+    its = items(*[avis(f"b-{i}", f"Avis numéro {i}. " * 60) for i in range(70)])
+    sync(conn, its)
+    emb = FakeEmbedder()
+
+    def coupe_au_second_lot(texts):
+        if emb.calls:
+            raise ConnectionError("coupure")
+        return emb(texts)
+
+    with pytest.raises(ConnectionError):
+        embed_missing(conn, its, coupe_au_second_lot)
+    assert count(conn, "embedding IS NOT NULL") == 64
+    assert embed_missing(conn, its, emb).embedded == len(its) - 64

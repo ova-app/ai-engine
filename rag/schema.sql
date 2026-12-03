@@ -16,7 +16,7 @@ CREATE TABLE IF NOT EXISTS rag_passages (
     url_avis       text NOT NULL,
     header         text NOT NULL,
     texte          text NOT NULL,
-    tokens_est     integer NOT NULL,         -- estimation (caractères / 4), pas le décompte facturé
+    tokens_est     integer NOT NULL,         -- estimation (caractères / 2,8), pas le décompte facturé
     content_hash   text NOT NULL,            -- SHA-256 du texte embeddé (en-tête + corps)
     -- Textes repliés (minuscules, sans accents), calculés par app.exercises.text.fold.
     objet_fold     text NOT NULL,

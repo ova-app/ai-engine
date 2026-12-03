@@ -20,8 +20,8 @@ def avis(sections, **over):
 
 def test_comptage_estime():
     assert count_tokens("") == 0
-    assert count_tokens("abcd") == 1
-    assert count_tokens("abcde") == 2
+    assert count_tokens("a" * 28) == 10
+    assert count_tokens("a" * 29) == 11
 
 
 def test_entete_contient_les_metadonnees():
@@ -67,9 +67,9 @@ def test_recouvrement_dans_une_section_coupee():
 
 def test_pas_de_recouvrement_entre_sections():
     def phrase(c):
-        return c * 99 + "."  # 100 caractères, 25 jetons
+        return c * 99 + "."  # 100 caractères, 36 jetons
 
-    target = count_tokens(make_header(avis([]))) + 1 + 60  # deux phrases tiennent, pas trois
+    target = count_tokens(make_header(avis([]))) + 1 + 90  # deux phrases tiennent, pas trois
     meme = chunk_avis(avis([phrase("a") + " " + phrase("b") + " " + phrase("c")]), target)
     assert meme[1].text.split("\n")[0] == phrase("b")  # même section : recouvrement
     deux = chunk_avis(avis([phrase("a") + " " + phrase("b"), phrase("c")]), target)

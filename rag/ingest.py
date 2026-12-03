@@ -23,7 +23,7 @@ from pathlib import Path
 
 import psycopg
 
-from app.exercises.embeddings import MODEL, Embedder, MistralEmbedder, to_pgvector
+from app.exercises.embeddings import BATCH, MODEL, Embedder, MistralEmbedder, to_pgvector
 from app.exercises.text import fold
 from rag.chunking import Passage, chunk_avis
 
@@ -166,16 +166,19 @@ def embed_missing(
             raise TokenCapExceeded(
                 f"estimation {report.est_tokens} jetons > plafond {max_tokens} : rien envoyé"
             )
-        if paid:
-            result = embedder([p.embed_text for p in paid])
-            report.api_tokens, report.model = result.tokens, result.model
-            for p, vec in zip(paid, result.vectors, strict=True):
+        # Un appel et une écriture par lot : une coupure réseau ne perd que le lot en cours.
+        for start in range(0, len(paid), BATCH):
+            batch = paid[start : start + BATCH]
+            result = embedder([p.embed_text for p in batch])
+            report.api_tokens += result.tokens
+            report.model = result.model
+            for p, vec in zip(batch, result.vectors, strict=True):
                 cur.execute(
                     "UPDATE rag_passages SET embedding = %s::vector, embedding_hash = %s,"
                     " embedding_model = %s WHERE passage_id = %s",
                     (to_pgvector(vec), content_hash(p), result.model, p.passage_id),
                 )
-            report.embedded = len(paid)
+            report.embedded += len(batch)
             conn.commit()
             if max_tokens is not None and report.api_tokens > max_tokens:
                 raise TokenCapExceeded(

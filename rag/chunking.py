@@ -1,6 +1,6 @@
 """Découpage des avis BOAMP en passages d'environ 400 jetons, avec en-tête de métadonnées.
 
-Comptage des jetons : estimation `ceil(caractères / 4)`, sans appel payant. C'est une
+Comptage des jetons : estimation `ceil(caractères / 2,8)`, sans appel payant. C'est une
 approximation de l'ordre de grandeur, pas le décompte facturé. Le décompte réel (champ `usage`
 de l'API Mistral) est mesuré à l'ingestion et comparé à cette estimation.
 
@@ -20,13 +20,15 @@ from dataclasses import dataclass
 
 TARGET_TOKENS = 400
 OVERLAP_MAX_TOKENS = 40  # on ne reprend qu'une phrase courte
-CHARS_PER_TOKEN = 4
+CHARS_PER_TOKEN = (
+    2.8  # mesuré sur un essai de 20 passages : 8 951 jetons facturés pour 25 284 caractères
+)
 
 _SENTENCE_END = re.compile(r"(?<=[.!?;])\s+|\n+")
 
 
 def count_tokens(text: str) -> int:
-    """Estimation : un jeton pour quatre caractères, arrondi au-dessus."""
+    """Estimation : un jeton pour 2,8 caractères (français, mesuré), arrondi au-dessus."""
     return math.ceil(len(text) / CHARS_PER_TOKEN)
 
 
