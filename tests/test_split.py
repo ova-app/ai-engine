@@ -64,3 +64,54 @@ def _committed_sets():
 @pytest.mark.parametrize("name", _committed_sets())
 def test_jeux_commites_integres(name):
     split.verify(name)
+
+
+def _toy_coach(tmp_path):
+    from eval.datasets import load_dev
+
+    items = load_dev("coach")[:10]
+    split.split_and_write("coach", items, seed=5, sets_dir=tmp_path)
+    return items
+
+
+def test_mesure_unique_ecrit_le_temoin_et_refuse_un_second_lancement(tmp_path):
+    from tests.test_coach_eval import absent_partout
+
+    _toy_coach(tmp_path)
+    out = split.mesure_unique(
+        "coach", absent_partout, 1.0, sets_dir=tmp_path, results_dir=tmp_path, day="2026-01-01"
+    )
+    result = json.loads(out.read_text(encoding="utf-8"))
+    assert result["mesures"]["global"]["n"] == 3  # 10 questions, 30 % mis de côté
+    assert result["jeu"].startswith("fermé")
+    assert (tmp_path / "coach" / "mesure_unique.json").exists()
+    with pytest.raises(RuntimeError, match="déjà mesuré"):
+        split.mesure_unique(
+            "coach", absent_partout, 1.0, sets_dir=tmp_path, results_dir=tmp_path, day="2026-01-02"
+        )
+
+
+def test_mesure_unique_temoin_ecrit_avant_l_appel_payant(tmp_path):
+    _toy_coach(tmp_path)
+
+    def panne(**request):
+        raise ConnectionError("réseau")
+
+    with pytest.raises(ConnectionError):
+        split.mesure_unique("coach", panne, 1.0, sets_dir=tmp_path, results_dir=tmp_path)
+    assert (tmp_path / "coach" / "mesure_unique.json").exists()
+    with pytest.raises(RuntimeError, match="déjà mesuré"):
+        split.mesure_unique("coach", panne, 1.0, sets_dir=tmp_path, results_dir=tmp_path)
+
+
+def test_mesure_unique_exige_plafond_jeu_prevu_et_integrite(tmp_path):
+    _toy_coach(tmp_path)
+    with pytest.raises(ValueError):
+        split.mesure_unique("coach", None, 0, sets_dir=tmp_path)
+    with pytest.raises(ValueError):
+        split.mesure_unique("exercise_search", None, 1.0, sets_dir=tmp_path)
+    with (tmp_path / "coach" / "dev.jsonl").open("a", encoding="utf-8") as f:
+        f.write("\n")
+    with pytest.raises(AssertionError):
+        split.mesure_unique("coach", None, 1.0, sets_dir=tmp_path)
+    assert not (tmp_path / "coach" / "mesure_unique.json").exists()

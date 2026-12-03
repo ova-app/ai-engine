@@ -136,6 +136,43 @@ def result_path(
     return RESULTS_DIR / f"{day}_{jeu}_{MODEL}{suffix}.json"
 
 
+def build_result(
+    day: str,
+    jeu: str,
+    label: str,
+    items: list[dict],
+    rows: list[dict],
+    budget_usd: float | None,
+    verify: bool = False,
+) -> dict:
+    """Fichier de résultats d'une mesure : réglages, tarifs, code mesuré, résumé, questions."""
+    stopped = f" (arrêté par le plafond : {len(rows)}/{len(items)} questions)"
+    return {
+        "date": day,
+        "fonction": jeu,
+        "jeu": label + (stopped if len(rows) < len(items) else ""),
+        "plafond_usd": budget_usd,
+        "code": {
+            "commit": _git("rev-parse", "HEAD"),
+            "modifie": bool(_git("status", "--porcelain")),
+        },
+        "modele_demande": MODEL,
+        "modeles_ayant_repondu": sorted({m for r in rows for m in r["modeles"]}),
+        "reglages": {
+            "effort": EFFORT,
+            "max_tokens": MAX_TOKENS,
+            "max_tours": MAX_TURNS,
+            "temperature": "non réglable (refusée par l'API sur ce modèle)",
+            "repli_serveur": AnthropicLLM.FALLBACK_BETA,
+            "date_du_jour_donnee": TODAY.isoformat(),
+            "verification_des_chiffres": verify,
+        },
+        "tarifs_usd_par_million": PRICES,
+        "mesures": summarize(rows),
+        "questions": rows,
+    }
+
+
 def main() -> None:
     parser = argparse.ArgumentParser(description=__doc__.splitlines()[0])
     parser.add_argument("--jeu", choices=JEUX, default="coach")
@@ -152,36 +189,8 @@ def main() -> None:
             parser.error(f"{path.name} existe déjà : choisir un autre --suffixe")
     items = load_dev(args.jeu)[: args.limit]
     rows = run(items, AnthropicLLM(), verify=args.verifier, budget_usd=args.budget_usd)
-    result = {
-        "date": day,
-        "fonction": args.jeu,
-        "jeu": "développement"
-        + (f" (essai, {len(items)} questions)" if args.limit else "")
-        + (
-            f" (arrêté par le plafond : {len(rows)}/{len(items)} questions)"
-            if len(rows) < len(items)
-            else ""
-        ),
-        "plafond_usd": args.budget_usd,
-        "code": {
-            "commit": _git("rev-parse", "HEAD"),
-            "modifie": bool(_git("status", "--porcelain")),
-        },
-        "modele_demande": MODEL,
-        "modeles_ayant_repondu": sorted({m for r in rows for m in r["modeles"]}),
-        "reglages": {
-            "effort": EFFORT,
-            "max_tokens": MAX_TOKENS,
-            "max_tours": MAX_TURNS,
-            "temperature": "non réglable (refusée par l'API sur ce modèle)",
-            "repli_serveur": AnthropicLLM.FALLBACK_BETA,
-            "date_du_jour_donnee": TODAY.isoformat(),
-            "verification_des_chiffres": args.verifier,
-        },
-        "tarifs_usd_par_million": PRICES,
-        "mesures": summarize(rows),
-        "questions": rows,
-    }
+    label = "développement" + (f" (essai, {len(items)} questions)" if args.limit else "")
+    result = build_result(day, args.jeu, label, items, rows, args.budget_usd, args.verifier)
     RESULTS_DIR.mkdir(exist_ok=True)
     partial = bool(args.limit) or len(rows) < len(items)
     path = result_path(day, args.jeu, args.verifier, args.suffixe, partial)
