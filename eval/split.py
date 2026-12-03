@@ -9,6 +9,7 @@ Le manifeste porte la graine, les ids de chaque partie et l'empreinte sha256 de 
 `verify` contrôle l'intégrité sans analyser le contenu du verrouillé (empreinte des octets).
 
 Usage : python -m eval.split <nom> <source.jsonl> --seed <graine>
+        python -m eval.split final <nom> --budget-usd X     (mesure unique, fin de phase)
 """
 
 from __future__ import annotations
@@ -98,12 +99,75 @@ def verify(name: str, sets_dir: Path = SETS_DIR) -> None:
         raise AssertionError(f"{name} : ids de dev.jsonl différents du manifeste")
 
 
+_ONCE = "mesure_unique.json"
+FINAL_SETS = ("coach", "coach_jambes")
+
+
+def mesure_unique(
+    name: str,
+    llm,
+    budget_usd: float,
+    sets_dir: Path = SETS_DIR,
+    results_dir: Path | None = None,
+    day: str | None = None,
+) -> Path:
+    """Mesure du coach sur la partie fermée d'un jeu, une seule fois (EVAL.md §2).
+
+    Contrôle d'intégrité, puis écriture du témoin `mesure_unique.json` AVANT toute lecture du
+    contenu et tout appel payant : un second lancement échoue, même après une panne. Le témoin
+    et le fichier de résultats se commitent. Aucune note, aucun réglage ne suit cette mesure.
+    """
+    from datetime import date
+
+    from eval import coach_eval  # import tardif : le module de mesure n'importe pas celui-ci
+
+    if name not in FINAL_SETS:
+        raise ValueError(f"mesure unique non prévue pour {name!r} (jeux : {FINAL_SETS})")
+    if budget_usd <= 0:
+        raise ValueError("un plafond de dépense strictement positif est obligatoire")
+    day = day or date.today().isoformat()
+    results_dir = results_dir or coach_eval.RESULTS_DIR
+    target = sets_dir / name
+    marker = target / _ONCE
+    if marker.exists():
+        raise RuntimeError(f"{name} : déjà mesuré (témoin {_ONCE}). Une seule mesure par jeu.")
+    out = results_dir / f"{day}_{name}_{coach_eval.MODEL}_final.json"
+    if out.exists():
+        raise RuntimeError(f"{out.name} existe déjà")
+    verify(name, sets_dir)
+    marker.write_text(
+        json.dumps({"date": day, "plafond_usd": budget_usd}, indent=2) + "\n", encoding="utf-8"
+    )
+    items = [
+        json.loads(line) for line in (target / _LOCKED).read_text(encoding="utf-8").splitlines()
+    ]
+    items = [it for it in items if it]
+    rows = coach_eval.run(items, llm, budget_usd=budget_usd)
+    result = coach_eval.build_result(day, name, "fermé, mesure unique", items, rows, budget_usd)
+    results_dir.mkdir(exist_ok=True)
+    out.write_text(json.dumps(result, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+    return out
+
+
 def _main(argv: Sequence[str] | None = None) -> None:
+    import sys
+
+    args_in = list(sys.argv[1:] if argv is None else argv)
+    if args_in and args_in[0] == "final":
+        parser = argparse.ArgumentParser(prog="eval.split final")
+        parser.add_argument("name")
+        parser.add_argument("--budget-usd", type=float, required=True)
+        opts = parser.parse_args(args_in[1:])
+        from app.coach.agent import AnthropicLLM
+
+        path = mesure_unique(opts.name, AnthropicLLM(), opts.budget_usd)
+        print(path)
+        return
     parser = argparse.ArgumentParser(description=__doc__.splitlines()[0])
     parser.add_argument("name")
     parser.add_argument("source", type=Path)
     parser.add_argument("--seed", type=int, required=True)
-    args = parser.parse_args(argv)
+    args = parser.parse_args(args_in)
     rows = [
         json.loads(line) for line in args.source.read_text(encoding="utf-8").splitlines() if line
     ]
