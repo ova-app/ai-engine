@@ -154,6 +154,68 @@ def test_mesure_unique_boamp_temoin_et_second_lancement(tmp_path):
         )
 
 
+def _toy_exercices(tmp_path, monkeypatch):
+    from eval import exercise_search
+
+    items = [
+        {"id": f"e{i:02d}", "category": "nom", "query": f"exercice {i}", "expected_codes": ["A"]}
+        for i in range(10)
+    ]
+    split.split_and_write("exercise_search", items, seed=5, sets_dir=tmp_path)
+    calls = []
+
+    def run(conn, items, embedder=None):
+        calls.append(embedder)
+        found = ["A"] if embedder else ["B", "A"]
+        return [
+            {"id": it["id"], "category": it["category"], "query": it["query"], "results": found,
+             "hit5": 1.0, "rr": 1.0 if embedder else 0.5, "latency_ms": 1.0,
+             "tokens": 3 if embedder else 0, "model": "fake" if embedder else None}
+            for it in items
+        ]  # fmt: skip
+
+    monkeypatch.setattr(exercise_search, "run", run)
+    return calls
+
+
+def test_mesure_unique_exercices_deux_variantes_et_second_lancement(tmp_path, monkeypatch):
+    calls = _toy_exercices(tmp_path, monkeypatch)
+    out = split.mesure_unique_exercices(
+        None, "embedder", 0.01, {"n": 1}, sets_dir=tmp_path, results_dir=tmp_path, day="2026-01-01"
+    )
+    result = json.loads(out.read_text(encoding="utf-8"))
+    assert calls == [None, "embedder"]
+    assert result["jeu"].startswith("fermé")
+    assert result["mesures"]["emb"]["global"]["n"] == 3
+    assert result["ecart_apparie_emb_moins_a1"]["MRR"]["valeur"] == 0.5
+    assert result["jetons_question_total"] == 9
+    with pytest.raises(RuntimeError, match="déjà mesuré"):
+        split.mesure_unique_exercices(
+            None, "embedder", 0.01, {}, sets_dir=tmp_path, results_dir=tmp_path, day="2026-01-02"
+        )
+
+
+def test_mesure_unique_exercices_plafond_et_integrite(tmp_path, monkeypatch):
+    calls = _toy_exercices(tmp_path, monkeypatch)
+    with pytest.raises(ValueError):
+        split.mesure_unique_exercices(None, None, 0, {}, sets_dir=tmp_path)
+    with (tmp_path / "exercise_search" / "dev.jsonl").open("a", encoding="utf-8") as f:
+        f.write("\n")
+    with pytest.raises(AssertionError):
+        split.mesure_unique_exercices(None, None, 1.0, {}, sets_dir=tmp_path, results_dir=tmp_path)
+    assert not (tmp_path / "exercise_search" / "mesure_unique.json").exists()
+    assert calls == []
+
+
+def test_mesure_unique_exercices_estimation_au_dessus_du_plafond(tmp_path, monkeypatch):
+    calls = _toy_exercices(tmp_path, monkeypatch)
+    with pytest.raises(RuntimeError, match="rien envoyé"):
+        split.mesure_unique_exercices(
+            None, None, 1e-12, {}, sets_dir=tmp_path, results_dir=tmp_path
+        )
+    assert calls == []
+
+
 def test_mesure_unique_boamp_plafond_et_integrite(tmp_path):
     _toy_boamp(tmp_path)
     with pytest.raises(ValueError):
