@@ -10,6 +10,7 @@ Le manifeste porte la graine, les ids de chaque partie et l'empreinte sha256 de 
 
 Usage : python -m eval.split <nom> <source.jsonl> --seed <graine>
         python -m eval.split final <nom> --budget-usd X     (mesure unique, fin de phase)
+        python -m eval.split final exercise_search --budget-usd X --base B.csv --textes T.csv
 """
 
 from __future__ import annotations
@@ -193,6 +194,87 @@ def mesure_unique_boamp(
     return out
 
 
+def mesure_unique_exercices(
+    conn,
+    embedder,
+    budget_usd: float,
+    catalogue: dict,
+    sets_dir: Path = SETS_DIR,
+    results_dir: Path | None = None,
+    day: str | None = None,
+) -> Path:
+    """Ablation A1 sur la partie fermée de la recherche d'exercices, une fois (EVAL.md §2, §7).
+
+    Les deux variantes du développement, sur les mêmes requêtes : plein texte et filtres (a1),
+    embeddings et filtres (emb). Même protocole : intégrité, témoin écrit AVANT toute lecture du
+    contenu et tout appel payant, plafond obligatoire. Ni note ni réglage ensuite.
+    """
+    import math
+    from datetime import date
+
+    from eval import exercise_search  # import tardif : le module de mesure n'importe pas celui-ci
+    from eval.boamp_rag import EMBED_USD_PER_MILLION
+    from eval.stats import paired_bootstrap_ci
+
+    name = "exercise_search"
+    if budget_usd <= 0:
+        raise ValueError("un plafond de dépense strictement positif est obligatoire")
+    day = day or date.today().isoformat()
+    results_dir = Path(results_dir or exercise_search.RESULTS_DIR)
+    target = sets_dir / name
+    marker = target / _ONCE
+    if marker.exists():
+        raise RuntimeError(f"{name} : déjà mesuré (témoin {_ONCE}). Une seule mesure par jeu.")
+    out = results_dir / f"{day}_exercise-search_final.json"
+    if out.exists():
+        raise RuntimeError(f"{out.name} existe déjà")
+    verify(name, sets_dir)
+    marker.write_text(
+        json.dumps({"date": day, "plafond_usd": budget_usd}, indent=2) + "\n", encoding="utf-8"
+    )
+    items = [
+        json.loads(line) for line in (target / _LOCKED).read_text(encoding="utf-8").splitlines()
+    ]
+    items = [it for it in items if it]
+    # Borne haute grossière (un jeton pour 2 caractères) : rien n'est envoyé au-delà du plafond.
+    estimate = sum(math.ceil(len(it["query"]) / 2) for it in items) * EMBED_USD_PER_MILLION / 1e6
+    if estimate > budget_usd:
+        raise RuntimeError(f"estimation {estimate:.6f} $ > plafond {budget_usd} $ : rien envoyé")
+    rows = {
+        "a1": exercise_search.run(conn, items),
+        "emb": exercise_search.run(conn, items, embedder),
+    }
+    tokens = sum(r["tokens"] for r in rows["emb"])
+    diff = {}
+    for key, label in (("hit5", "recall@5"), ("rr", "MRR")):
+        mean, low, high = paired_bootstrap_ci(
+            [r[key] for r in rows["emb"]], [r[key] for r in rows["a1"]]
+        )
+        diff[label] = {"valeur": round(mean, 4), "ic95": [round(low, 4), round(high, 4)]}
+    result = {
+        "date": day,
+        "fonction": "recherche d'exercices (ablation A1)",
+        "jeu": "fermé, mesure unique",
+        "plafond_usd": budget_usd,
+        "code": {
+            "commit": exercise_search._git("rev-parse", "HEAD"),
+            "modifie": bool(exercise_search._git("status", "--porcelain")),
+        },
+        "catalogue": catalogue,
+        "modele_embedding": sorted({r["model"] for r in rows["emb"]}),
+        "temperature": "sans objet (embeddings)",
+        "jetons_question_total": tokens,
+        "prix_usd_par_million_jetons": EMBED_USD_PER_MILLION,
+        "cout_usd_total": tokens * EMBED_USD_PER_MILLION / 1e6,
+        "mesures": {v: exercise_search.summarize(rs) for v, rs in rows.items()},
+        "ecart_apparie_emb_moins_a1": diff,
+        "questions": rows,
+    }
+    results_dir.mkdir(exist_ok=True)
+    out.write_text(json.dumps(result, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+    return out
+
+
 def _main(argv: Sequence[str] | None = None) -> None:
     import sys
 
@@ -201,7 +283,31 @@ def _main(argv: Sequence[str] | None = None) -> None:
         parser = argparse.ArgumentParser(prog="eval.split final")
         parser.add_argument("name")
         parser.add_argument("--budget-usd", type=float, required=True)
+        parser.add_argument("--base", type=Path, help="exercise_search : CSV du catalogue")
+        parser.add_argument("--textes", type=Path, help="exercise_search : CSV des textes")
         opts = parser.parse_args(args_in[1:])
+        if opts.name == "exercise_search":
+            import os
+
+            import psycopg
+
+            from app.exercises.embeddings import MistralEmbedder
+
+            if not (opts.base and opts.textes):
+                raise SystemExit("--base et --textes sont obligatoires pour exercise_search")
+            with psycopg.connect(os.environ["DATABASE_URL"]) as conn:
+                n, n_vec = conn.execute(
+                    "SELECT count(*), count(embedding) FROM exercises"
+                ).fetchone()
+                if n_vec != n:
+                    raise SystemExit(f"{n_vec}/{n} exercices ont un embedding : --embed")
+                catalogue = {
+                    "n": n,
+                    "sha256_base": hashlib.sha256(opts.base.read_bytes()).hexdigest(),
+                    "sha256_textes": hashlib.sha256(opts.textes.read_bytes()).hexdigest(),
+                }
+                print(mesure_unique_exercices(conn, MistralEmbedder(), opts.budget_usd, catalogue))
+            return
         from app.coach.agent import AnthropicLLM
 
         if opts.name == "boamp":
