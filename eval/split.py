@@ -149,6 +149,50 @@ def mesure_unique(
     return out
 
 
+def mesure_unique_boamp(
+    agent,
+    index: dict,
+    budget_usd: float,
+    sets_dir: Path = SETS_DIR,
+    results_dir: Path | None = None,
+    day: str | None = None,
+) -> Path:
+    """Mesure de l'agent RAG BOAMP sur la partie fermée, une seule fois (EVAL.md §2).
+
+    Même protocole que `mesure_unique` : intégrité, puis témoin écrit AVANT toute lecture du
+    contenu et tout appel payant, plafond de dépense obligatoire. Ni note ni réglage ensuite.
+    """
+    from datetime import date
+
+    from eval import boamp_rag  # import tardif : le module de mesure n'importe pas celui-ci
+
+    if budget_usd <= 0:
+        raise ValueError("un plafond de dépense strictement positif est obligatoire")
+    day = day or date.today().isoformat()
+    results_dir = results_dir or boamp_rag.RESULTS_DIR
+    target = sets_dir / "boamp"
+    marker = target / _ONCE
+    if marker.exists():
+        raise RuntimeError(f"boamp : déjà mesuré (témoin {_ONCE}). Une seule mesure par jeu.")
+    out = Path(results_dir) / f"{day}_boamp-rag_final.json"
+    if out.exists():
+        raise RuntimeError(f"{out.name} existe déjà")
+    verify("boamp", sets_dir)
+    marker.write_text(
+        json.dumps({"date": day, "plafond_usd": budget_usd}, indent=2) + "\n", encoding="utf-8"
+    )
+    items = [
+        json.loads(line) for line in (target / _LOCKED).read_text(encoding="utf-8").splitlines()
+    ]
+    items = [it for it in items if it]
+    rows, models = boamp_rag.run_questions(agent, items, budget_usd)
+    result = boamp_rag.build_result(
+        "fermé, mesure unique", items, rows, models, index, agent.seuil
+    ) | {"plafond_usd": budget_usd}
+    out.write_text(json.dumps(result, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+    return out
+
+
 def _main(argv: Sequence[str] | None = None) -> None:
     import sys
 
@@ -160,6 +204,25 @@ def _main(argv: Sequence[str] | None = None) -> None:
         opts = parser.parse_args(args_in[1:])
         from app.coach.agent import AnthropicLLM
 
+        if opts.name == "boamp":
+            import os
+
+            import psycopg
+
+            from app.exercises.embeddings import MistralEmbedder
+            from eval.boamp_rag import EMBED_USD_PER_MILLION, index_info
+            from rag.agent import RagAgent
+
+            with psycopg.connect(os.environ["RAG_DATABASE_URL"]) as conn:
+                agent = RagAgent(
+                    AnthropicLLM(),
+                    conn,
+                    MistralEmbedder(),
+                    max_cost_usd=0.10,
+                    embed_usd_per_million=EMBED_USD_PER_MILLION,
+                )
+                print(mesure_unique_boamp(agent, index_info(conn), opts.budget_usd))
+            return
         path = mesure_unique(opts.name, AnthropicLLM(), opts.budget_usd)
         print(path)
         return

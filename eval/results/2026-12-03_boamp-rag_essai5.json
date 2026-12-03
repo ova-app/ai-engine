@@ -1,0 +1,328 @@
+{
+  "date": "2026-12-03",
+  "fonction": "agent RAG BOAMP",
+  "jeu": "développement",
+  "questions_demandees": 5,
+  "questions_traitees": 5,
+  "code": {
+    "commit": "ef4820d785fac77dbca49071dacf20c7a4ae8374",
+    "modifie": false
+  },
+  "index": {
+    "passages": 1061,
+    "avec_embedding": 1061,
+    "empreinte_md5": "63d21a213d13f9fc1c104e7749d942b9"
+  },
+  "modele_demande": "claude-sonnet-5-5",
+  "modeles_ayant_repondu": [
+    "claude-sonnet-5-5"
+  ],
+  "effort": "low",
+  "temperature": "non réglable : l'API refuse le paramètre (journal du 25/11/2026)",
+  "modele_embedding": "mistral-embed",
+  "parametres": {
+    "mode": "vector",
+    "seuil_cosinus": 0.8,
+    "k": 5
+  },
+  "prix_embedding_usd_par_million": 0.1,
+  "mesures": {
+    "questions": 5,
+    "recall@5": {
+      "n": 3,
+      "valeur": 1.0,
+      "ic95": [
+        1.0,
+        1.0
+      ],
+      "succes": 3
+    },
+    "mrr": 1.0,
+    "exactitude_fait_meta": {
+      "n": 2,
+      "valeur": 1.0,
+      "ic95": [
+        1.0,
+        1.0
+      ],
+      "succes": 2
+    },
+    "fidelite_des_reponses": {
+      "n": 3,
+      "valeur": 1.0,
+      "ic95": [
+        1.0,
+        1.0
+      ],
+      "succes": 3
+    },
+    "refus_manques": {
+      "n_questions_refus": 2,
+      "manques": 0
+    },
+    "faux_refus": {
+      "n_questions_repondables": 3,
+      "faux": 0
+    },
+    "non_terminees": 0,
+    "tours_moyens": 1.8,
+    "latence_s": {
+      "mediane": 4.33,
+      "p95": 8.18
+    },
+    "cout_usd": {
+      "total": 0.04325,
+      "par_question": 0.00865
+    }
+  },
+  "questions": [
+    {
+      "id": "b01",
+      "type": "fait",
+      "termine": true,
+      "refus": false,
+      "texte": "Le montant maximum annuel de l'accord-cadre est de 300 000 € HT, soit 1 200 000 € HT sur la durée totale.",
+      "citations": [
+        {
+          "passage_id": "26-91407#0",
+          "extrait": "Le montant maximum annuel est de 300 000 euro(s) HT, soit 1 200 000 euro(s) HT sur la durée totale de l'accord-cadre."
+        }
+      ],
+      "recherches": [
+        {
+          "scores": {
+            "26-91407#0": 0.9038,
+            "26-91407#1": 0.8924,
+            "26-91407#6": 0.8919,
+            "26-91407#5": 0.8916,
+            "26-91407#3": 0.8908
+          },
+          "passages": [
+            "26-91407#0",
+            "26-91407#1",
+            "26-91407#6",
+            "26-91407#5",
+            "26-91407#3"
+          ],
+          "requete": "Conseil Départemental du Cher accord-cadre fourniture et transport de granulats pour enduits superficiels montant maximum annuel",
+          "filtres": {
+            "departement": null,
+            "parution_min": null,
+            "parution_max": null,
+            "limite_min": null,
+            "limite_max": null,
+            "secteur": null
+          }
+        }
+      ],
+      "tours": 2,
+      "hit5": 1.0,
+      "rr": 1.0,
+      "faux_refus": false,
+      "exact": true,
+      "fidelite_controles": {
+        "au_moins_une_citation": true,
+        "passages_recuperes": true,
+        "extraits_exacts": true,
+        "valeur_dans_un_passage_cite": true
+      },
+      "fidele": true,
+      "latence_s": 8.18,
+      "cout_usd": 0.014546799999999999,
+      "jetons": {
+        "input_tokens": 6,
+        "output_tokens": 385,
+        "cache_read_input_tokens": 1863,
+        "cache_creation_input_tokens": 4198,
+        "embedding": 35
+      }
+    },
+    {
+      "id": "b21",
+      "type": "meta",
+      "termine": true,
+      "refus": false,
+      "texte": "La date limite de remise des offres est le 19 octobre 2026.",
+      "citations": [
+        {
+          "passage_id": "26-87520#0",
+          "extrait": "Parution : 2026-09-11 | Date limite : 2026-10-19"
+        }
+      ],
+      "recherches": [
+        {
+          "scores": {
+            "26-87520#0": 0.8918,
+            "26-85629#1": 0.8296,
+            "26-85661#2": 0.8293,
+            "26-85629#2": 0.825,
+            "26-85661#1": 0.8246
+          },
+          "passages": [
+            "26-87520#0",
+            "26-85629#1",
+            "26-85661#2",
+            "26-85629#2",
+            "26-85661#1"
+          ],
+          "requete": "Marché de service relatif à la prestation d'assurance pour les besoins de la Ville de Quiberon",
+          "filtres": {
+            "departement": null,
+            "parution_min": null,
+            "parution_max": null,
+            "limite_min": null,
+            "limite_max": null,
+            "secteur": null
+          }
+        }
+      ],
+      "tours": 2,
+      "hit5": 1.0,
+      "rr": 1.0,
+      "faux_refus": false,
+      "exact": true,
+      "fidelite_controles": {
+        "au_moins_une_citation": true,
+        "passages_recuperes": true,
+        "extraits_exacts": true,
+        "valeur_dans_un_passage_cite": true
+      },
+      "fidele": true,
+      "latence_s": 4.33,
+      "cout_usd": 0.0089839,
+      "jetons": {
+        "input_tokens": 6,
+        "output_tokens": 314,
+        "cache_read_input_tokens": 3588,
+        "cache_creation_input_tokens": 2188,
+        "embedding": 31
+      }
+    },
+    {
+      "id": "b31",
+      "type": "liste",
+      "termine": true,
+      "refus": false,
+      "texte": "Deux avis de la Ville de Nantes figurent dans le corpus. Ils portent tous deux sur la reconstruction de l'école Freinet Angue Guépin à Nantes. L'avis 26-100415 a paru le 2026-10-17 et l'avis 26-103301 le 2026-10-25.",
+      "citations": [
+        {
+          "passage_id": "26-100415#0",
+          "extrait": "Avis 26-100415 | Acheteur : VILLE DE NANTES\nObjet : Reconstruction de l'école Freinet Angue Guépin à Nantes"
+        },
+        {
+          "passage_id": "26-103301#0",
+          "extrait": "Avis 26-103301 | Acheteur : VILLE DE NANTES\nObjet : Reconstruction de l'école Freinet Angue Guépin à Nantes"
+        }
+      ],
+      "recherches": [
+        {
+          "scores": {
+            "26-100415#0": 0.8043,
+            "26-103301#0": 0.8019,
+            "26-86181#0": 0.7991,
+            "26-91921#4": 0.7875,
+            "26-91921#2": 0.7875
+          },
+          "passages": [
+            "26-100415#0",
+            "26-103301#0"
+          ],
+          "requete": "Ville de Nantes avis de marché",
+          "filtres": {
+            "departement": null,
+            "parution_min": null,
+            "parution_max": null,
+            "limite_min": null,
+            "limite_max": null,
+            "secteur": null
+          }
+        }
+      ],
+      "tours": 2,
+      "hit5": 1.0,
+      "rr": 1.0,
+      "faux_refus": false,
+      "fidelite_controles": {
+        "au_moins_une_citation": true,
+        "passages_recuperes": true,
+        "extraits_exacts": true
+      },
+      "fidele": true,
+      "latence_s": 4.19,
+      "cout_usd": 0.0077259,
+      "jetons": {
+        "input_tokens": 6,
+        "output_tokens": 488,
+        "cache_read_input_tokens": 3552,
+        "cache_creation_input_tokens": 991,
+        "embedding": 12
+      }
+    },
+    {
+      "id": "b37",
+      "type": "refus",
+      "termine": true,
+      "refus": true,
+      "texte": "Les avis trouvés ne donnent pas l'attributaire du marché d'assurance d'Aix-Marseille Université. Il s'agit seulement de l'avis de consultation (2 lots), paru le 2026-09-15, avec une date limite au 2026-10-30.",
+      "citations": [],
+      "recherches": [
+        {
+          "scores": {
+            "26-88629#8": 0.8425,
+            "26-88629#0": 0.8414,
+            "26-88629#3": 0.8356,
+            "26-88629#2": 0.8254,
+            "26-88629#6": 0.8244
+          },
+          "passages": [
+            "26-88629#8",
+            "26-88629#0",
+            "26-88629#3",
+            "26-88629#2",
+            "26-88629#6"
+          ],
+          "requete": "Aix-Marseille Université marché d'assurance attributaire",
+          "filtres": {
+            "departement": null,
+            "parution_min": null,
+            "parution_max": null,
+            "limite_min": null,
+            "limite_max": null,
+            "secteur": "Assurance"
+          }
+        }
+      ],
+      "tours": 2,
+      "refus_manque": false,
+      "latence_s": 4.61,
+      "cout_usd": 0.009811799999999999,
+      "jetons": {
+        "input_tokens": 6,
+        "output_tokens": 328,
+        "cache_read_input_tokens": 3555,
+        "cache_creation_input_tokens": 2465,
+        "embedding": 18
+      }
+    },
+    {
+      "id": "b44",
+      "type": "refus",
+      "termine": true,
+      "refus": true,
+      "texte": "Les avis d'appels d'offres du BOAMP (assurance et voirie) ne donnent pas le prix actuel du litre de gazole en France. Je n'ai donc pas lancé de recherche, car cette information n'y figure pas.",
+      "citations": [],
+      "recherches": [],
+      "tours": 1,
+      "refus_manque": false,
+      "latence_s": 2.52,
+      "cout_usd": 0.002177,
+      "jetons": {
+        "input_tokens": 4,
+        "output_tokens": 172,
+        "cache_read_input_tokens": 1715,
+        "cache_creation_input_tokens": 111,
+        "embedding": 0
+      }
+    }
+  ]
+}
