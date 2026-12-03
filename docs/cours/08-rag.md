@@ -1,6 +1,6 @@
 # Cours 8 : le RAG, et celui de la phase 2
 
-> Ce cours décrit la **conception** de la phase 2, écrite au journal d'`EVAL.md` le 03/12/2026. Rien n'est encore construit ni mesuré. Les chiffres de coût sont des estimations, signalées comme telles.
+> Les sections 1 à 12 décrivent la **conception** de la phase 2, écrite au journal d'`EVAL.md` le 03/12/2026. La phase a ensuite été construite et mesurée le même jour. La section 14 dit ce qui a changé en route, et donne les résultats mesurés.
 
 ## 1. Le problème que résout un RAG
 
@@ -217,6 +217,8 @@ Savoir dire ce qu'on n'a pas fait, et pourquoi, fait partie du travail.
 
 Les tours de l'agent ajoutent des appels : la mesure sur 5 questions dira le vrai chiffre avant de lancer le jeu entier.
 
+**Mesuré ensuite** : embeddings du corpus 0,0369 $ ; essai de 5 questions 0,00865 $ par question ; jeu de développement 0,00825 $ par question (0,2805 $ au total) ; verrouillé 0,00805 $ par question. L'estimation de 0,008 $ était juste.
+
 ## 12. Les pièges classiques d'un RAG
 
 | Piège | Ce qui se passe | Parade dans ce projet |
@@ -229,9 +231,9 @@ Les tours de l'agent ajoutent des appels : la mesure sur 5 questions dira le vra
 
 ## 13. Ce que tu pourras dire en entretien
 
-Une fois la phase 2 mesurée :
+Après la mesure :
 
-> J'ai construit un RAG hybride (plein texte Postgres et pgvector, fusion RRF) sur des avis de marchés publics, avec un agent de recherche qui transforme les contraintes de la question en filtres typés. Les réponses citent leurs passages, et un contrôle déterministe vérifie chaque citation et chaque extrait. Le système refuse quand rien ne correspond. Je l'ai évalué sur un jeu verrouillé, étage par étage : recall@5 pour la recherche, exactitude, fidélité et refus pour la génération, avec trois ablations déclarées à l'avance.
+> J'ai construit un RAG sur des avis de marchés publics, avec un agent de recherche qui transforme les contraintes de la question en filtres typés. J'avais prévu une recherche hybride, mais la mesure (ablation B1) a montré que les vecteurs seuls faisaient aussi bien : j'ai suivi la mesure. Les réponses citent leurs passages, et un contrôle déterministe vérifie chaque citation et chaque extrait. Le système refuse quand rien ne correspond. Je l'ai évalué étage par étage, avec trois ablations déclarées à l'avance, puis une seule fois sur un jeu verrouillé : tous les seuils fixés avant sont atteints.
 
 Les questions qu'on te posera, et où trouver la réponse :
 
@@ -242,7 +244,26 @@ Les questions qu'on te posera, et où trouver la réponse :
 | Comment mesures-tu les hallucinations ? | 8 |
 | Comment sais-tu que ton test n'est pas biaisé ? | 10, 12, et le cours 4 |
 | Pourquoi pas de reranker ? | 10 |
-| Combien coûte une question ? | 11, puis la mesure réelle |
+| Combien coûte une question ? | 11 et 14 |
+
+## 14. Construit et mesuré : les écarts avec la conception
+
+| Prévu | Fait | Pourquoi |
+| --- | --- | --- |
+| Recherche hybride (RRF) | Vecteurs seuls | B1 : vecteurs recall@5 1,000, hybride 0,962, plein texte 0,846. L'hybride n'a pas fait mieux. |
+| Filtre par code CPV | Filtre par secteur | Le corpus récupéré n'a pas le champ CPV |
+| Environ 50 questions (35 / 15) | 48 questions (34 / 14) | Effectif réel du jeu écrit |
+| Passages d'environ 400 jetons | 400 jetons au plus, 1 061 passages | La première estimation sous-estimait de 42 % ; recalibrée sur un essai de 20 passages |
+
+**Les ablations, sur le développement (34 questions) :**
+
+- **B1** (plein texte, vecteurs, hybride) : le gain des vecteurs sur le plein texte est établi. L'hybride n'est pas meilleur que les vecteurs seuls.
+- **B2** (sans agent : une recherche avec la question brute, un seul appel) : même exactitude (21/21) et même fidélité (26/26) que l'agent, plus rapide (2,84 s contre 4,46 s) et un peu moins cher (0,00783 $ contre 0,00825 $). Sur ce jeu, l'agent n'apporte rien de mesurable.
+- **B3** (avec ou sans seuil de refus) : mêmes résultats. Le modèle refuse lui-même les 8 questions sans réponse. Les scores cosinus des refus (0,765 à 0,850) recouvrent ceux des questions répondables (0,811 à 0,896) : un seuil ne peut pas les séparer.
+
+**Le verrouillé (14 questions), mesuré une fois** : recall@5 1,000, exactitude 9 sur 9, fidélité 10 sur 10, 0 refus manqué sur 4, 0 faux refus sur 10, 0,00805 $ par question. La relecture à la main de 10 réponses donne 10 sur 10.
+
+**La leçon** : le jeu de développement est au plafond, il ne départage pas les variantes. Les questions citent l'acheteur et l'objet, et ont été écrites corpus en vue. Pour aller plus loin, il faudrait des questions plus difficiles, écrites par quelqu'un qui n'a pas lu le corpus.
 
 ## Pour vérifier
 
