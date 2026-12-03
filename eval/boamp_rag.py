@@ -1,7 +1,7 @@
 """Mesure de l'agent RAG BOAMP sur le jeu de développement (EVAL.md §3, §5, journal du 03/12/2026).
 
 Usage :
-    python -m eval.boamp_rag [--ids b01 b02 …] [--sans-seuil] [--suffixe S]
+    python -m eval.boamp_rag [--ids b01 b02 …] [--sans-seuil] [--sans-agent] [--suffixe S]
                              [--plafond-total-usd P] [--plafond-question-usd P]
 
 Bases : RAG_DATABASE_URL. Clés : ANTHROPIC_API_KEY, MISTRAL_API_KEY (environnement seulement).
@@ -175,10 +175,71 @@ def summarize(rows: list[dict]) -> dict:
     return out
 
 
+def index_info(conn) -> dict:
+    n, n_vec, digest = conn.execute(
+        "SELECT count(*), count(embedding),"
+        " md5(string_agg(content_hash, '' ORDER BY passage_id)) FROM rag_passages"
+    ).fetchone()
+    if n_vec != n:
+        raise SystemExit(f"{n_vec}/{n} passages ont un embedding : python -m rag.ingest --embed")
+    return {"passages": n, "avec_embedding": n_vec, "empreinte_md5": digest}
+
+
+def run_questions(
+    agent: RagAgent, items: list[dict], plafond_total_usd: float, direct: bool = False
+) -> tuple[list[dict], set[str]]:
+    """Une réponse par question ; arrêt avant une question si le plafond est atteint."""
+    rows, spent, models = [], 0.0, set()
+    for item in items:
+        if spent >= plafond_total_usd:
+            print(f"plafond total {plafond_total_usd} $ atteint : arrêt avant {item['id']}")
+            break
+        start = time.perf_counter()
+        ask = agent.ask_direct if direct else agent.ask
+        answer = ask(item["question"], date.today())
+        row = score_question(item, answer)
+        row["latence_s"] = round(time.perf_counter() - start, 2)
+        row["cout_usd"] = answer.cost_usd(EMBED_USD_PER_MILLION)
+        row["jetons"] = vars(answer.usage) | {"embedding": answer.embed_tokens}
+        models |= set(answer.models)
+        spent += row["cout_usd"] if isinstance(row["cout_usd"], float) else 0.0
+        rows.append(row)
+        print(item["id"], "refus" if answer.refus else "réponse", row["cout_usd"], flush=True)
+    return rows, models
+
+
+def build_result(
+    jeu: str, items: list[dict], rows: list[dict], models: set[str], index: dict,
+    seuil: float | None, direct: bool = False,
+) -> dict:  # fmt: skip
+    return {
+        "date": date.today().isoformat(),
+        "fonction": "RAG BOAMP sans agent (B2)" if direct else "agent RAG BOAMP",
+        "jeu": jeu,
+        "questions_demandees": len(items),
+        "questions_traitees": len(rows),
+        "code": {
+            "commit": _git("rev-parse", "HEAD"),
+            "modifie": bool(_git("status", "--porcelain")),
+        },
+        "index": index,
+        "modele_demande": MODEL,
+        "modeles_ayant_repondu": sorted(models),
+        "effort": EFFORT,
+        "temperature": "non réglable : l'API refuse le paramètre (journal du 25/11/2026)",
+        "modele_embedding": "mistral-embed",
+        "parametres": {"mode": MODE, "seuil_cosinus": seuil, "k": K, "sans_agent": direct},
+        "prix_embedding_usd_par_million": EMBED_USD_PER_MILLION,
+        "mesures": summarize(rows),
+        "questions": rows,
+    }
+
+
 def main() -> None:
     parser = argparse.ArgumentParser(description=__doc__.splitlines()[0])
     parser.add_argument("--ids", nargs="+", help="seulement ces questions (essai de coût)")
     parser.add_argument("--sans-seuil", action="store_true", help="B3 : pas de seuil de refus")
+    parser.add_argument("--sans-agent", action="store_true", help="B2 : une recherche, un appel")
     parser.add_argument("--suffixe", default="", help="ajouté au nom du fichier de résultats")
     parser.add_argument("--plafond-total-usd", type=float, default=1.0)
     parser.add_argument("--plafond-question-usd", type=float, default=0.10)
@@ -192,58 +253,14 @@ def main() -> None:
     if path.exists():
         raise SystemExit(f"{path} existe : choisir un autre --suffixe")
 
-    rows, spent, models = [], 0.0, set()
     with psycopg.connect(os.environ["RAG_DATABASE_URL"]) as conn:
-        n, n_vec, digest = conn.execute(
-            "SELECT count(*), count(embedding),"
-            " md5(string_agg(content_hash, '' ORDER BY passage_id)) FROM rag_passages"
-        ).fetchone()
-        if n_vec != n:
-            raise SystemExit(
-                f"{n_vec}/{n} passages ont un embedding : python -m rag.ingest --embed"
-            )
+        index = index_info(conn)
         agent = RagAgent(
             AnthropicLLM(), conn, MistralEmbedder(), seuil=seuil,
             max_cost_usd=args.plafond_question_usd, embed_usd_per_million=EMBED_USD_PER_MILLION,
         )  # fmt: skip
-        for item in items:
-            if spent >= args.plafond_total_usd:
-                print(
-                    f"plafond total {args.plafond_total_usd} $ atteint : arrêt avant {item['id']}"
-                )
-                break
-            start = time.perf_counter()
-            answer = agent.ask(item["question"], date.today())
-            row = score_question(item, answer)
-            row["latence_s"] = round(time.perf_counter() - start, 2)
-            row["cout_usd"] = answer.cost_usd(EMBED_USD_PER_MILLION)
-            row["jetons"] = vars(answer.usage) | {"embedding": answer.embed_tokens}
-            models |= set(answer.models)
-            spent += row["cout_usd"] if isinstance(row["cout_usd"], float) else 0.0
-            rows.append(row)
-            print(item["id"], "refus" if answer.refus else "réponse", row["cout_usd"], flush=True)
-
-    result = {
-        "date": date.today().isoformat(),
-        "fonction": "agent RAG BOAMP",
-        "jeu": "développement",
-        "questions_demandees": len(items),
-        "questions_traitees": len(rows),
-        "code": {
-            "commit": _git("rev-parse", "HEAD"),
-            "modifie": bool(_git("status", "--porcelain")),
-        },
-        "index": {"passages": n, "avec_embedding": n_vec, "empreinte_md5": digest},
-        "modele_demande": MODEL,
-        "modeles_ayant_repondu": sorted(models),
-        "effort": EFFORT,
-        "temperature": "non réglable : l'API refuse le paramètre (journal du 25/11/2026)",
-        "modele_embedding": "mistral-embed",
-        "parametres": {"mode": MODE, "seuil_cosinus": seuil, "k": K},
-        "prix_embedding_usd_par_million": EMBED_USD_PER_MILLION,
-        "mesures": summarize(rows),
-        "questions": rows,
-    }
+        rows, models = run_questions(agent, items, args.plafond_total_usd, args.sans_agent)
+    result = build_result("développement", items, rows, models, index, seuil, args.sans_agent)
     print(json.dumps(result["mesures"], ensure_ascii=False, indent=1))
     path.write_text(json.dumps(result, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     print(path)

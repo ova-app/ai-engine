@@ -164,3 +164,23 @@ def test_arret_sans_repondre():
     llm = Scripted(message(NS(type="text", text="Bonjour."), stop="end_turn"))
     answer = RagAgent(llm, None, FakeEmbedder()).ask("q", TODAY)
     assert answer.texte == "Bonjour." and not answer.finished
+
+
+def test_sans_agent_une_recherche_un_appel(conn):
+    llm = Scripted(message(final("300 000 euros.", False, [("t-1#0", "300 000 euros")])))
+    agent = RagAgent(llm, conn, FakeEmbedder())
+    answer = agent.ask_direct("q0", TODAY)
+    assert answer.finished and answer.turns == 1 and len(llm.requests) == 1
+    request = llm.requests[0]
+    assert [t["name"] for t in request["tools"]] == ["repondre"]
+    assert request["tool_choice"] == {"type": "tool", "name": "repondre"}
+    assert "t-1#0" in request["messages"][0]["content"]
+    assert "chercher_avis" not in request["system"][0]["text"]
+    assert answer.embed_tokens == 7 and answer.searches[0]["arguments"]["filtres"] is None
+
+
+def test_sans_agent_seuil_sans_passage(conn):
+    llm = Scripted(message(final("Rien.", True)))
+    answer = RagAgent(llm, conn, FakeEmbedder()).ask_direct("q5", TODAY)
+    assert "Aucun passage assez pertinent" in llm.requests[0]["messages"][0]["content"]
+    assert answer.retrieved == {} and answer.refus

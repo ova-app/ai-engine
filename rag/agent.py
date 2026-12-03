@@ -123,6 +123,14 @@ L'extrait est recopié mot pour mot du passage, sans reformulation, assez court 
 (une phrase ou une valeur avec son contexte). Termine toujours en appelant repondre une \
 seule fois."""
 
+# B2 (sans agent) : mêmes règles de réponse, mais une seule recherche faite d'avance.
+SYSTEM_DIRECT = SYSTEM.replace(
+    "passages que chercher_avis te renvoie.", "passages fournis avec la question."
+).replace(
+    SYSTEM[SYSTEM.index("- Appelle chercher_avis") : SYSTEM.index("- Chaque passage commence")],
+    "",
+)
+
 
 @dataclass
 class Citation:
@@ -180,6 +188,49 @@ class RagAgent:
             "cache_control": {"type": "ephemeral"},
             "messages": messages,
         }
+
+    def ask_direct(self, question: str, today: date) -> RagAnswer:
+        """B2, sans agent : une recherche avec la question telle quelle, sans filtre, puis un seul
+        appel au modèle, qui doit répondre. Même seuil, même modèle, mêmes règles de réponse."""
+        answer = RagAnswer()
+        call: dict = {"arguments": {"requete": question, "filtres": None}}
+        answer.searches.append(call)
+        counter = _CountingEmbedder(self.embedder)
+        hits = search(self.conn, question, self.mode, None, K, counter)
+        answer.embed_tokens += counter.tokens
+        call["scores"] = {h.passage_id: round(h.score, 4) for h in hits}
+        kept = [h for h in hits if self.seuil is None or h.score >= self.seuil]
+        call["passages"] = [h.passage_id for h in kept]
+        for h in kept:
+            answer.retrieved[h.passage_id] = f"{h.header}\n\n{h.text}"
+        passages = [{"passage_id": k, "texte": v} for k, v in answer.retrieved.items()]
+        found = (
+            json.dumps({"passages": passages}, ensure_ascii=False)
+            if passages
+            else "Aucun passage assez pertinent."
+        )
+        prompt = f"Aujourd'hui : {today.isoformat()}.\n\n{question}\n\nPassages :\n{found}"
+        request = self.request([{"role": "user", "content": prompt}]) | {
+            "system": [
+                {"type": "text", "text": SYSTEM_DIRECT, "cache_control": {"type": "ephemeral"}}
+            ],
+            "tools": [{**ANSWER_TOOL, "strict": True}],
+            "tool_choice": {"type": "tool", "name": "repondre"},
+        }
+        response = self.llm(**request)
+        answer.turns = 1
+        answer.usage.add(response.usage)
+        answer.models.append(response.model)
+        final = next((b for b in response.content if b.type == "tool_use"), None)
+        if final is not None:
+            args = final.input
+            answer.texte = args.get("texte", "")
+            answer.refus = bool(args.get("refus"))
+            answer.citations = [
+                Citation(c["passage_id"], c["extrait"]) for c in args.get("citations") or []
+            ]
+            answer.finished = True
+        return answer
 
     def ask(self, question: str, today: date) -> RagAnswer:
         messages: list = [
