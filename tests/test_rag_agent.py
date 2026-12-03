@@ -173,7 +173,7 @@ def test_sans_agent_une_recherche_un_appel(conn):
     assert answer.finished and answer.turns == 1 and len(llm.requests) == 1
     request = llm.requests[0]
     assert [t["name"] for t in request["tools"]] == ["repondre"]
-    assert request["tool_choice"] == {"type": "tool", "name": "repondre"}
+    assert "tool_choice" not in request  # ce modèle n'accepte pas de choix d'outil forcé
     assert "t-1#0" in request["messages"][0]["content"]
     assert "chercher_avis" not in request["system"][0]["text"]
     assert answer.embed_tokens == 7 and answer.searches[0]["arguments"]["filtres"] is None

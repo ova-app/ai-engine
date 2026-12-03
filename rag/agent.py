@@ -215,7 +215,6 @@ class RagAgent:
                 {"type": "text", "text": SYSTEM_DIRECT, "cache_control": {"type": "ephemeral"}}
             ],
             "tools": [{**ANSWER_TOOL, "strict": True}],
-            "tool_choice": {"type": "tool", "name": "repondre"},
         }
         response = self.llm(**request)
         answer.turns = 1
