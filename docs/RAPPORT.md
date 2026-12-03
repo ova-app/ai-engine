@@ -219,6 +219,20 @@ Lecture :
 - **Agent (B2)** : sur ce jeu, il n'apporte rien de mesurable. La qualité est la même, et il est plus lent et un peu plus cher. Son seul raté de recall (b19) vient d'un filtre de département sans résultat au premier appel ; l'agent a relancé sans filtre et répondu juste. Le jeu de développement est au plafond, il ne départage pas les variantes.
 - **Configuration du verrouillé** : fixée et journalisée avant ces mesures, donc l'agent avec seuil.
 
+### 6.5 bis Décision ouverte : agent ou recherche directe
+
+Deux architectures répondent aux questions sur les appels d'offres :
+
+| | Agent (retenu pour le verrouillé) | Recherche directe (B2) |
+|---|---|---|
+| Fonctionnement | Le modèle appelle des outils, peut relancer une recherche, puis rédige | Une recherche de passages, puis une seule génération |
+| Qualité sur le développement | Identique | Identique |
+| Latence médiane | 4,46 s | 2,84 s |
+| Coût par question | 0,00825 $ | 0,00783 $ |
+| Avantage | Relance sans filtre si le premier appel ne trouve rien (cas b19) | Plus simple, plus rapide, moins cher |
+
+**Pas de décision prise.** Le jeu de développement est au plafond : il ne départage pas les deux. Le verrouillé n'a été mesuré qu'avec l'agent, donc aucune comparaison sur jeu fermé. Le choix n'est pas nécessaire pour ce projet. Il le deviendrait pour un usage réel : l'agent coûte un peu plus et prend plus de temps, la recherche directe perd la relance automatique. Pour trancher, il faudrait des questions plus difficiles, écrites par quelqu'un qui n'a pas vu le corpus.
+
 ### 6.6 Mesure unique du verrouillé
 
 14 questions : 10 avec sources, 4 sans réponse. Une seule exécution, plafond de 1 $.
@@ -276,7 +290,7 @@ Le coût mesuré est optimiste pour un vrai utilisateur : les questions des jeux
 
 ## 10. Suite possible
 
-1. Choisir entre agent et recherche directe pour le RAG. Sur le développement, la recherche directe fait aussi bien, plus vite.
+1. Choisir entre agent et recherche directe pour le RAG (voir 6.5 bis). Sur le développement, la recherche directe fait aussi bien, plus vite.
 2. Pour un vrai client B : une route `POST /rag/question`, une base distante et un jeu de questions écrit par quelqu'un qui n'a pas vu le corpus.
 
 ## 11. Chronologie
