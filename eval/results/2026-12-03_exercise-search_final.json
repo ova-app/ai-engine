@@ -1,0 +1,898 @@
+{
+  "date": "2026-12-03",
+  "fonction": "recherche d'exercices (ablation A1)",
+  "jeu": "fermé, mesure unique",
+  "plafond_usd": 0.01,
+  "code": {
+    "commit": "482a2ea3606a61e40a97c32841030fe05c262409",
+    "modifie": true
+  },
+  "catalogue": {
+    "n": 276,
+    "sha256_base": "05c71c4842c9125befe349d7e2ca6ff381e4fe2d793f7f60bc4dc6fcda6b86fe",
+    "sha256_textes": "4c63a61a7988667b4551c4434cf70eb4df20e665d66d9b333c8266586548c869"
+  },
+  "modele_embedding": [
+    "mistral-embed"
+  ],
+  "temperature": "sans objet (embeddings)",
+  "jetons_question_total": 113,
+  "prix_usd_par_million_jetons": 0.1,
+  "cout_usd_total": 1.13e-05,
+  "mesures": {
+    "a1": {
+      "global": {
+        "n": 15,
+        "recall@5": {
+          "valeur": 1.0,
+          "ic95": [
+            1.0,
+            1.0
+          ]
+        },
+        "MRR": {
+          "valeur": 0.8056,
+          "ic95": [
+            0.6556,
+            0.9333
+          ]
+        }
+      },
+      "par_categorie": {
+        "description": {
+          "n": 1,
+          "recall@5": {
+            "valeur": 1.0,
+            "ic95": [
+              1.0,
+              1.0
+            ]
+          },
+          "MRR": {
+            "valeur": 0.25,
+            "ic95": [
+              0.25,
+              0.25
+            ]
+          }
+        },
+        "faute": {
+          "n": 2,
+          "recall@5": {
+            "valeur": 1.0,
+            "ic95": [
+              1.0,
+              1.0
+            ]
+          },
+          "MRR": {
+            "valeur": 1.0,
+            "ic95": [
+              1.0,
+              1.0
+            ]
+          }
+        },
+        "filtre": {
+          "n": 3,
+          "recall@5": {
+            "valeur": 1.0,
+            "ic95": [
+              1.0,
+              1.0
+            ]
+          },
+          "MRR": {
+            "valeur": 1.0,
+            "ic95": [
+              1.0,
+              1.0
+            ]
+          }
+        },
+        "nom_exact": {
+          "n": 4,
+          "recall@5": {
+            "valeur": 1.0,
+            "ic95": [
+              1.0,
+              1.0
+            ]
+          },
+          "MRR": {
+            "valeur": 0.75,
+            "ic95": [
+              0.5,
+              1.0
+            ]
+          }
+        },
+        "synonyme": {
+          "n": 5,
+          "recall@5": {
+            "valeur": 1.0,
+            "ic95": [
+              1.0,
+              1.0
+            ]
+          },
+          "MRR": {
+            "valeur": 0.7667,
+            "ic95": [
+              0.5,
+              1.0
+            ]
+          }
+        }
+      },
+      "latence_ms": {
+        "mediane": 19.52,
+        "p95": 28.67
+      }
+    },
+    "emb": {
+      "global": {
+        "n": 15,
+        "recall@5": {
+          "valeur": 1.0,
+          "ic95": [
+            1.0,
+            1.0
+          ]
+        },
+        "MRR": {
+          "valeur": 0.9222,
+          "ic95": [
+            0.8111,
+            1.0
+          ]
+        }
+      },
+      "par_categorie": {
+        "description": {
+          "n": 1,
+          "recall@5": {
+            "valeur": 1.0,
+            "ic95": [
+              1.0,
+              1.0
+            ]
+          },
+          "MRR": {
+            "valeur": 0.3333,
+            "ic95": [
+              0.3333,
+              0.3333
+            ]
+          }
+        },
+        "faute": {
+          "n": 2,
+          "recall@5": {
+            "valeur": 1.0,
+            "ic95": [
+              1.0,
+              1.0
+            ]
+          },
+          "MRR": {
+            "valeur": 1.0,
+            "ic95": [
+              1.0,
+              1.0
+            ]
+          }
+        },
+        "filtre": {
+          "n": 3,
+          "recall@5": {
+            "valeur": 1.0,
+            "ic95": [
+              1.0,
+              1.0
+            ]
+          },
+          "MRR": {
+            "valeur": 1.0,
+            "ic95": [
+              1.0,
+              1.0
+            ]
+          }
+        },
+        "nom_exact": {
+          "n": 4,
+          "recall@5": {
+            "valeur": 1.0,
+            "ic95": [
+              1.0,
+              1.0
+            ]
+          },
+          "MRR": {
+            "valeur": 1.0,
+            "ic95": [
+              1.0,
+              1.0
+            ]
+          }
+        },
+        "synonyme": {
+          "n": 5,
+          "recall@5": {
+            "valeur": 1.0,
+            "ic95": [
+              1.0,
+              1.0
+            ]
+          },
+          "MRR": {
+            "valeur": 0.9,
+            "ic95": [
+              0.7,
+              1.0
+            ]
+          }
+        }
+      },
+      "latence_ms": {
+        "mediane": 309.11,
+        "p95": 635.07
+      }
+    }
+  },
+  "ecart_apparie_emb_moins_a1": {
+    "recall@5": {
+      "valeur": 0.0,
+      "ic95": [
+        0.0,
+        0.0
+      ]
+    },
+    "MRR": {
+      "valeur": 0.1167,
+      "ic95": [
+        0.0167,
+        0.2444
+      ]
+    }
+  },
+  "questions": {
+    "a1": [
+      {
+        "id": "ex01",
+        "category": "nom_exact",
+        "query": "Développé couché barre",
+        "results": [
+          "barbell-close-grip-bench-press",
+          "barbell-bench-press",
+          "barbell-high-incline-bench-press",
+          "dumbbell-bench-press",
+          "barbell-incline-bench-press",
+          "barbell-overhead-press",
+          "decline-barbell-bench-press",
+          "cable-bench-press",
+          "smith-machine-bench-press",
+          "smith-machine-close-grip-bench-press"
+        ],
+        "hit5": 1.0,
+        "rr": 0.5,
+        "latency_ms": 32.10030007176101,
+        "tokens": 0,
+        "model": null
+      },
+      {
+        "id": "ex02",
+        "category": "nom_exact",
+        "query": "Rowing T-bar landmine",
+        "results": [
+          "landmine-t-bar-rows",
+          "machine-plate-loaded-t-bar-row",
+          "cable-row-bar-standing-row",
+          "band-row",
+          "dumbbell-single-arm-row",
+          "kettlebell-single-arm-row",
+          "machine-seated-cable-row",
+          "machine-underhand-row",
+          "dumbbell-row-bilateral",
+          "hammer-strength-row"
+        ],
+        "hit5": 1.0,
+        "rr": 1.0,
+        "latency_ms": 20.000499906018376,
+        "tokens": 0,
+        "model": null
+      },
+      {
+        "id": "ex03",
+        "category": "nom_exact",
+        "query": "Face pull corde à la poulie",
+        "results": [
+          "cable-rope-kneeling-face-pull",
+          "machine-face-pulls",
+          "cable-seated-rope-face-pull",
+          "cable-bar-face-pull",
+          "band-high-face-pull",
+          "cable-single-arm-underhand-grip-row",
+          "cable-single-arm-neutral-grip-row",
+          "cable-single-arm-rope-pushdown",
+          "cable-bar-pushdown",
+          "cable-decline-bench-press"
+        ],
+        "hit5": 1.0,
+        "rr": 0.5,
+        "latency_ms": 28.6655998788774,
+        "tokens": 0,
+        "model": null
+      },
+      {
+        "id": "ex05",
+        "category": "nom_exact",
+        "query": "Curl marteau haltères",
+        "results": [
+          "dumbbell-hammer-curl",
+          "dumbbell-standing-single-arm-hammer-curl",
+          "dumbbell-incline-hammer-curl",
+          "dumbbell-leg-curl",
+          "dumbbell-curl",
+          "alternating-dumbbell-curl",
+          "dumbbell-spinal-jefferson-curl",
+          "dumbbell-standing-single-arm-curl",
+          "dumbbell-concentration-curl",
+          "dumbbell-wrist-curl"
+        ],
+        "hit5": 1.0,
+        "rr": 1.0,
+        "latency_ms": 19.51720006763935,
+        "tokens": 0,
+        "model": null
+      },
+      {
+        "id": "ex11",
+        "category": "synonyme",
+        "query": "tractions",
+        "results": [
+          "neutral-grip-pull-up",
+          "chin-ups",
+          "pull-ups",
+          "cable-supinating-row",
+          "band-hip-abduction",
+          "band-kneeling-pulldown",
+          "band-seated-pulldown",
+          "bodyweight-hip-abduction",
+          "hip-abduction-machine",
+          "machine-pulldown"
+        ],
+        "hit5": 1.0,
+        "rr": 1.0,
+        "latency_ms": 19.392099929973483,
+        "tokens": 0,
+        "model": null
+      },
+      {
+        "id": "ex14",
+        "category": "synonyme",
+        "query": "SDT roumain",
+        "results": [
+          "smith-machine-sumo-romanian-deadlift",
+          "band-romanian-deadlift",
+          "dumbbell-cross-body-romanian-deadlift",
+          "kettlebell-romanian-deadlift",
+          "romanian-deadlift",
+          "single-legged-romanian-deadlifts",
+          "ab-wheel-rollout",
+          "kettlebell-row-single",
+          "machine-underhand-row",
+          "band-row"
+        ],
+        "hit5": 1.0,
+        "rr": 0.5,
+        "latency_ms": 25.022299960255623,
+        "tokens": 0,
+        "model": null
+      },
+      {
+        "id": "ex15",
+        "category": "synonyme",
+        "query": "OHP",
+        "results": [
+          "abdominals-stretch-variation-one",
+          "barbell-bent-over-row",
+          "barbell-overhead-press",
+          "cable-overhead-press",
+          "cable-reverse-fly",
+          "calf-press-on-leg-press",
+          "dumbbell-pullover",
+          "dumbbell-seated-overhead-press",
+          "dumbbell-seated-overhead-tricep-extension",
+          "kettlebell-seated-overhead-press"
+        ],
+        "hit5": 1.0,
+        "rr": 0.3333333333333333,
+        "latency_ms": 13.709800085052848,
+        "tokens": 0,
+        "model": null
+      },
+      {
+        "id": "ex21",
+        "category": "synonyme",
+        "query": "la chaise contre le mur",
+        "results": [
+          "wall-sit",
+          "dumbbell-concentration-curl",
+          "dumbbell-side-bend",
+          "dumbbell-preacher-curl",
+          "plate-forward-lunge",
+          "goblet-squat",
+          "handstand-push-up",
+          "lateral-raise-machine",
+          "machine-face-pulls",
+          "cable-overhead-press"
+        ],
+        "hit5": 1.0,
+        "rr": 1.0,
+        "latency_ms": 22.474499884992838,
+        "tokens": 0,
+        "model": null
+      },
+      {
+        "id": "ex22",
+        "category": "synonyme",
+        "query": "rear delt",
+        "results": [
+          "dumbbell-rear-delt-fly",
+          "dumbbell-seated-rear-delt-fly",
+          "ez-bar-reverse-preacher-curl",
+          "dumbbell-situp",
+          "hanging-knee-raises",
+          "hanging-leg-raise",
+          "sit-up",
+          "arnold-press",
+          "band-hip-abduction",
+          "band-romanian-deadlift"
+        ],
+        "hit5": 1.0,
+        "rr": 1.0,
+        "latency_ms": 17.066200030967593,
+        "tokens": 0,
+        "model": null
+      },
+      {
+        "id": "ex25",
+        "category": "faute",
+        "query": "tirage vertikal",
+        "results": [
+          "narrow-pulldown",
+          "band-kneeling-pulldown",
+          "band-seated-pulldown",
+          "machine-pulldown",
+          "behind-the-neck-pulldown",
+          "single-arm-cable-pulldown",
+          "seated-cable-row",
+          "wide-cable-row",
+          "barbell-upright-row",
+          "dumbbell-upright-row"
+        ],
+        "hit5": 1.0,
+        "rr": 1.0,
+        "latency_ms": 16.809399938210845,
+        "tokens": 0,
+        "model": null
+      },
+      {
+        "id": "ex28",
+        "category": "faute",
+        "query": "split squatt bulgar",
+        "results": [
+          "kettlebell-assisted-bulgarian-split-squat",
+          "bulgarian-split-squat",
+          "dumbbell-bulgarian-split-squat",
+          "dumbbell-goblet-bulgarian-split-squat",
+          "barbell-split-squat",
+          "dumbbell-goblet-split-squat",
+          "barbell-squat",
+          "bodyweight-box-squat",
+          "barbell-banded-back-squat",
+          "bodyweight-squat"
+        ],
+        "hit5": 1.0,
+        "rr": 1.0,
+        "latency_ms": 19.744799938052893,
+        "tokens": 0,
+        "model": null
+      },
+      {
+        "id": "ex32",
+        "category": "description",
+        "query": "un exercice pour le dos sans barre",
+        "results": [
+          "barbell-bent-over-row",
+          "barbell-deadlift",
+          "barbell-behind-the-back-30-degree-shrug",
+          "cable-row-bar-standing-row",
+          "barbell-rack-pull",
+          "barbell-pullover",
+          "barbell-spinal-jefferson-curl",
+          "landmine-t-bar-rows",
+          "barbell-muscle-snatch",
+          "hip-thrust"
+        ],
+        "hit5": 1.0,
+        "rr": 0.25,
+        "latency_ms": 25.12070001102984,
+        "tokens": 0,
+        "model": null
+      },
+      {
+        "id": "ex42",
+        "category": "filtre",
+        "query": "pectoraux à la poulie",
+        "results": [
+          "cable-pec-fly",
+          "cable-chest-press",
+          "cable-standing-single-arm-chest-press",
+          "cable-incline-bench-press",
+          "cable-decline-bench-press",
+          "cable-bench-press",
+          "cable-bench-chest-fly",
+          "cable-crossover-high",
+          "cable-crossover-low"
+        ],
+        "hit5": 1.0,
+        "rr": 1.0,
+        "latency_ms": 6.353900069370866,
+        "tokens": 0,
+        "model": null
+      },
+      {
+        "id": "ex44",
+        "category": "filtre",
+        "query": "mollets machine",
+        "results": [
+          "standing-calf-raise-machine",
+          "seated-calf-raise-machine",
+          "calf-press-on-leg-press"
+        ],
+        "hit5": 1.0,
+        "rr": 1.0,
+        "latency_ms": 7.583700120449066,
+        "tokens": 0,
+        "model": null
+      },
+      {
+        "id": "ex49",
+        "category": "filtre",
+        "query": "moyen fessier",
+        "results": [
+          "band-hip-abduction",
+          "bodyweight-hip-abduction",
+          "hip-abduction-machine",
+          "lateral-lunge"
+        ],
+        "hit5": 1.0,
+        "rr": 1.0,
+        "latency_ms": 5.093100015074015,
+        "tokens": 0,
+        "model": null
+      }
+    ],
+    "emb": [
+      {
+        "id": "ex01",
+        "category": "nom_exact",
+        "query": "Développé couché barre",
+        "results": [
+          "barbell-bench-press",
+          "dumbbell-bench-press",
+          "decline-barbell-bench-press",
+          "barbell-close-grip-bench-press",
+          "barbell-incline-bench-press",
+          "cable-bench-press",
+          "smith-machine-bench-press",
+          "barbell-high-incline-bench-press",
+          "barbell-bent-over-row",
+          "barbell-overhead-press"
+        ],
+        "hit5": 1.0,
+        "rr": 1.0,
+        "latency_ms": 635.0716000888497,
+        "tokens": 10,
+        "model": "mistral-embed"
+      },
+      {
+        "id": "ex02",
+        "category": "nom_exact",
+        "query": "Rowing T-bar landmine",
+        "results": [
+          "landmine-t-bar-rows",
+          "machine-plate-loaded-t-bar-row",
+          "barbell-upright-row",
+          "barbell-bent-over-row",
+          "cable-row-bar-standing-row",
+          "kettlebell-row-single",
+          "dumbbell-row-bilateral",
+          "hammer-strength-row",
+          "wide-cable-row",
+          "dumbbell-single-arm-row"
+        ],
+        "hit5": 1.0,
+        "rr": 1.0,
+        "latency_ms": 511.4106999244541,
+        "tokens": 9,
+        "model": "mistral-embed"
+      },
+      {
+        "id": "ex03",
+        "category": "nom_exact",
+        "query": "Face pull corde à la poulie",
+        "results": [
+          "machine-face-pulls",
+          "cable-seated-rope-face-pull",
+          "cable-bar-face-pull",
+          "cable-rope-kneeling-face-pull",
+          "band-high-face-pull",
+          "single-arm-cable-pulldown",
+          "cable-crunch",
+          "cable-row-bar-standing-row",
+          "wide-cable-row",
+          "cable-bar-curl"
+        ],
+        "hit5": 1.0,
+        "rr": 1.0,
+        "latency_ms": 461.5475998725742,
+        "tokens": 11,
+        "model": "mistral-embed"
+      },
+      {
+        "id": "ex05",
+        "category": "nom_exact",
+        "query": "Curl marteau haltères",
+        "results": [
+          "dumbbell-hammer-curl",
+          "cable-hammer-curl",
+          "dumbbell-incline-hammer-curl",
+          "dumbbell-standing-single-arm-hammer-curl",
+          "dumbbell-curl",
+          "dumbbell-wrist-curl",
+          "alternating-dumbbell-curl",
+          "barbell-curl",
+          "dumbbell-concentration-curl",
+          "dumbbell-preacher-curl"
+        ],
+        "hit5": 1.0,
+        "rr": 1.0,
+        "latency_ms": 252.51860008575022,
+        "tokens": 9,
+        "model": "mistral-embed"
+      },
+      {
+        "id": "ex11",
+        "category": "synonyme",
+        "query": "tractions",
+        "results": [
+          "pull-ups",
+          "chin-ups",
+          "neutral-grip-pull-up",
+          "dumbbell-thruster",
+          "dumbbell-figure-four-heels-elevated-hip-thrust",
+          "dumbbell-heels-elevated-hip-thrust",
+          "abdominals-stretch-variation-three",
+          "abdominals-stretch-variation-four",
+          "inverted-row",
+          "machine-pulldown"
+        ],
+        "hit5": 1.0,
+        "rr": 1.0,
+        "latency_ms": 429.64029987342656,
+        "tokens": 4,
+        "model": "mistral-embed"
+      },
+      {
+        "id": "ex14",
+        "category": "synonyme",
+        "query": "SDT roumain",
+        "results": [
+          "single-legged-romanian-deadlifts",
+          "dumbbell-cross-body-romanian-deadlift",
+          "smith-machine-sumo-romanian-deadlift",
+          "romanian-deadlift",
+          "band-romanian-deadlift",
+          "kettlebell-romanian-deadlift",
+          "bodyweight-russian-twist",
+          "dumbbell-russian-twist",
+          "dumbbell-seated-rear-delt-fly",
+          "landmine-t-bar-rows"
+        ],
+        "hit5": 1.0,
+        "rr": 0.5,
+        "latency_ms": 829.2410001158714,
+        "tokens": 6,
+        "model": "mistral-embed"
+      },
+      {
+        "id": "ex15",
+        "category": "synonyme",
+        "query": "OHP",
+        "results": [
+          "barbell-overhead-press",
+          "cable-overhead-press",
+          "dumbbell-seated-overhead-press",
+          "handstand-push-up",
+          "kettlebell-seated-overhead-press",
+          "barbell-bench-press",
+          "overhead-triceps-extension",
+          "dumbbell-single-arm-chest-press",
+          "machine-front-military-press",
+          "barbell-high-incline-bench-press"
+        ],
+        "hit5": 1.0,
+        "rr": 1.0,
+        "latency_ms": 298.17200009711087,
+        "tokens": 4,
+        "model": "mistral-embed"
+      },
+      {
+        "id": "ex21",
+        "category": "synonyme",
+        "query": "la chaise contre le mur",
+        "results": [
+          "wall-sit",
+          "cable-bench-chest-fly",
+          "bodyweight-deadlift",
+          "dumbbell-cross-body-romanian-deadlift",
+          "cable-bench-straight-leg-kickback",
+          "cable-seated-rope-face-pull",
+          "seated-cable-row",
+          "machine-crunch",
+          "barbell-deadlift",
+          "wide-cable-row"
+        ],
+        "hit5": 1.0,
+        "rr": 1.0,
+        "latency_ms": 304.92260004393756,
+        "tokens": 8,
+        "model": "mistral-embed"
+      },
+      {
+        "id": "ex22",
+        "category": "synonyme",
+        "query": "rear delt",
+        "results": [
+          "dumbbell-seated-rear-delt-fly",
+          "dumbbell-rear-delt-fly",
+          "reverse-fly",
+          "dumbbell-laying-reverse-fly",
+          "dumbbell-seated-overhead-press",
+          "dumbbell-incline-front-raise",
+          "cable-reverse-fly",
+          "machine-front-military-press",
+          "dumbbell-lateral-raise",
+          "dumbbell-upright-row"
+        ],
+        "hit5": 1.0,
+        "rr": 1.0,
+        "latency_ms": 236.43999989144504,
+        "tokens": 5,
+        "model": "mistral-embed"
+      },
+      {
+        "id": "ex25",
+        "category": "faute",
+        "query": "tirage vertikal",
+        "results": [
+          "machine-pulldown",
+          "narrow-pulldown",
+          "band-seated-pulldown",
+          "band-kneeling-pulldown",
+          "single-arm-cable-pulldown",
+          "behind-the-neck-pulldown",
+          "dumbbell-upright-row",
+          "barbell-upright-row",
+          "seated-cable-row",
+          "chin-ups"
+        ],
+        "hit5": 1.0,
+        "rr": 1.0,
+        "latency_ms": 211.54279983602464,
+        "tokens": 7,
+        "model": "mistral-embed"
+      },
+      {
+        "id": "ex28",
+        "category": "faute",
+        "query": "split squatt bulgar",
+        "results": [
+          "kettlebell-assisted-bulgarian-split-squat",
+          "bulgarian-split-squat",
+          "dumbbell-bulgarian-split-squat",
+          "dumbbell-goblet-bulgarian-split-squat",
+          "barbell-split-squat",
+          "dumbbell-goblet-split-squat",
+          "bodyweight-box-squat",
+          "barbell-squat",
+          "goblet-squat",
+          "bodyweight-squat"
+        ],
+        "hit5": 1.0,
+        "rr": 1.0,
+        "latency_ms": 273.4379998873919,
+        "tokens": 7,
+        "model": "mistral-embed"
+      },
+      {
+        "id": "ex32",
+        "category": "description",
+        "query": "un exercice pour le dos sans barre",
+        "results": [
+          "barbell-deadlift",
+          "good-morning",
+          "machine-plate-loaded-t-bar-row",
+          "hip-thrust",
+          "bodyweight-deadlift",
+          "barbell-bent-over-row",
+          "barbell-pullover",
+          "barbell-rack-pull",
+          "supermans",
+          "barbell-spinal-jefferson-curl"
+        ],
+        "hit5": 1.0,
+        "rr": 0.3333333333333333,
+        "latency_ms": 309.1119001619518,
+        "tokens": 11,
+        "model": "mistral-embed"
+      },
+      {
+        "id": "ex42",
+        "category": "filtre",
+        "query": "pectoraux à la poulie",
+        "results": [
+          "cable-pec-fly",
+          "cable-bench-chest-fly",
+          "cable-bench-press",
+          "cable-chest-press",
+          "cable-crossover-high",
+          "cable-crossover-low",
+          "cable-incline-bench-press",
+          "cable-standing-single-arm-chest-press",
+          "cable-decline-bench-press"
+        ],
+        "hit5": 1.0,
+        "rr": 1.0,
+        "latency_ms": 191.25890010036528,
+        "tokens": 10,
+        "model": "mistral-embed"
+      },
+      {
+        "id": "ex44",
+        "category": "filtre",
+        "query": "mollets machine",
+        "results": [
+          "seated-calf-raise-machine",
+          "standing-calf-raise-machine",
+          "calf-press-on-leg-press"
+        ],
+        "hit5": 1.0,
+        "rr": 1.0,
+        "latency_ms": 314.70640003681183,
+        "tokens": 5,
+        "model": "mistral-embed"
+      },
+      {
+        "id": "ex49",
+        "category": "filtre",
+        "query": "moyen fessier",
+        "results": [
+          "hip-abduction-machine",
+          "bodyweight-hip-abduction",
+          "lateral-lunge",
+          "band-hip-abduction"
+        ],
+        "hit5": 1.0,
+        "rr": 1.0,
+        "latency_ms": 409.1513000894338,
+        "tokens": 7,
+        "model": "mistral-embed"
+      }
+    ]
+  }
+}
