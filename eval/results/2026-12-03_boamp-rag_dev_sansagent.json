@@ -1,0 +1,1821 @@
+{
+  "date": "2026-12-03",
+  "fonction": "RAG BOAMP sans agent (B2)",
+  "jeu": "développement",
+  "questions_demandees": 34,
+  "questions_traitees": 34,
+  "code": {
+    "commit": "456b205f098f1d44a24185c51624391847d6caa2",
+    "modifie": false
+  },
+  "index": {
+    "passages": 1061,
+    "avec_embedding": 1061,
+    "empreinte_md5": "63d21a213d13f9fc1c104e7749d942b9"
+  },
+  "modele_demande": "claude-sonnet-5-5",
+  "modeles_ayant_repondu": [
+    "claude-sonnet-5-5"
+  ],
+  "effort": "low",
+  "temperature": "non réglable : l'API refuse le paramètre (journal du 25/11/2026)",
+  "modele_embedding": "mistral-embed",
+  "parametres": {
+    "mode": "vector",
+    "seuil_cosinus": 0.8,
+    "k": 5,
+    "sans_agent": true
+  },
+  "prix_embedding_usd_par_million": 0.1,
+  "mesures": {
+    "questions": 34,
+    "recall@5": {
+      "n": 26,
+      "valeur": 1.0,
+      "ic95": [
+        1.0,
+        1.0
+      ],
+      "succes": 26
+    },
+    "mrr": 1.0,
+    "exactitude_fait_meta": {
+      "n": 21,
+      "valeur": 1.0,
+      "ic95": [
+        1.0,
+        1.0
+      ],
+      "succes": 21
+    },
+    "fidelite_des_reponses": {
+      "n": 26,
+      "valeur": 1.0,
+      "ic95": [
+        1.0,
+        1.0
+      ],
+      "succes": 26
+    },
+    "refus_manques": {
+      "n_questions_refus": 8,
+      "manques": 0
+    },
+    "faux_refus": {
+      "n_questions_repondables": 26,
+      "faux": 0
+    },
+    "non_terminees": 0,
+    "tours_moyens": 1.0,
+    "latence_s": {
+      "mediane": 2.84,
+      "p95": 3.69
+    },
+    "cout_usd": {
+      "total": 0.26631,
+      "par_question": 0.00783
+    }
+  },
+  "questions": [
+    {
+      "id": "b01",
+      "type": "fait",
+      "termine": true,
+      "refus": false,
+      "texte": "Le montant maximum annuel de l'accord-cadre est de 300 000 euros HT, soit 1 200 000 euros HT sur la durée totale de l'accord-cadre.",
+      "citations": [
+        {
+          "passage_id": "26-91407#0",
+          "extrait": "Le montant maximum annuel est de 300 000 euro(s) HT, soit 1 200 000 euro(s) HT sur la durée totale de l'accord-cadre."
+        }
+      ],
+      "recherches": [
+        {
+          "scores": {
+            "26-91407#0": 0.8714,
+            "26-91407#5": 0.8633,
+            "26-91407#6": 0.8632,
+            "26-91407#4": 0.862,
+            "26-91407#3": 0.8564
+          },
+          "passages": [
+            "26-91407#0",
+            "26-91407#5",
+            "26-91407#6",
+            "26-91407#4",
+            "26-91407#3"
+          ],
+          "requete": "Quel est le montant maximum annuel de l'accord-cadre de fourniture et transport de granulats pour enduits superficiels du Conseil Départemental du Cher ?",
+          "filtres": null
+        }
+      ],
+      "tours": 1,
+      "hit5": 1.0,
+      "rr": 1.0,
+      "faux_refus": false,
+      "exact": true,
+      "fidelite_controles": {
+        "au_moins_une_citation": true,
+        "passages_recuperes": true,
+        "extraits_exacts": true,
+        "valeur_dans_un_passage_cite": true
+      },
+      "fidele": true,
+      "latence_s": 3.3,
+      "cout_usd": 0.0108526,
+      "jetons": {
+        "input_tokens": 4,
+        "output_tokens": 232,
+        "cache_read_input_tokens": 0,
+        "cache_creation_input_tokens": 3408,
+        "embedding": 46
+      }
+    },
+    {
+      "id": "b02",
+      "type": "fait",
+      "termine": true,
+      "refus": false,
+      "texte": "Le montant maximum annuel HT de l'accord-cadre est de 3 000 000 euros (minimum annuel : 300 000 euros). Cette mention figure dans deux avis portant sur le même objet : 26-104443 (paru le 2026-10-28) et 26-106612 (paru le 2026-11-04).",
+      "citations": [
+        {
+          "passage_id": "26-104443#0",
+          "extrait": "Montant minimum annuel HT : 300 000 euro(s)Montant maximum annuel HT : 3 000 000 euro(s)"
+        },
+        {
+          "passage_id": "26-106612#0",
+          "extrait": "Montant minimum annuel HT : 300 000 euro(s)Montant maximum annuel HT : 3 000 000 euro(s)"
+        }
+      ],
+      "recherches": [
+        {
+          "scores": {
+            "26-104443#0": 0.8434,
+            "26-104443#2": 0.8378,
+            "26-104443#1": 0.8366,
+            "26-104443#3": 0.8362,
+            "26-106612#0": 0.833
+          },
+          "passages": [
+            "26-104443#0",
+            "26-104443#2",
+            "26-104443#1",
+            "26-104443#3",
+            "26-106612#0"
+          ],
+          "requete": "Quel est le montant maximum annuel HT de l'accord-cadre de réfection de chaussées en enrobés de Rennes Métropole ?",
+          "filtres": null
+        }
+      ],
+      "tours": 1,
+      "hit5": 1.0,
+      "rr": 1.0,
+      "faux_refus": false,
+      "exact": true,
+      "fidelite_controles": {
+        "au_moins_une_citation": true,
+        "passages_recuperes": true,
+        "extraits_exacts": true,
+        "valeur_dans_un_passage_cite": true
+      },
+      "fidele": true,
+      "latence_s": 3.4,
+      "cout_usd": 0.0090283,
+      "jetons": {
+        "input_tokens": 4,
+        "output_tokens": 335,
+        "cache_read_input_tokens": 1088,
+        "cache_creation_input_tokens": 2223,
+        "embedding": 40
+      }
+    },
+    {
+      "id": "b04",
+      "type": "fait",
+      "termine": true,
+      "refus": false,
+      "texte": "Le contrat de graves-émulsion du Conseil Départemental de la Charente est reconductible 3 fois, de manière expresse, pour les mêmes montants et pour une durée de 12 mois à chaque fois.",
+      "citations": [
+        {
+          "passage_id": "26-105196#3",
+          "extrait": "Le contrat est reconductible 3 fois de manière expresse pour les mêmes montants et d'une durée de 12 mois."
+        }
+      ],
+      "recherches": [
+        {
+          "scores": {
+            "26-105196#2": 0.8507,
+            "26-98715#1": 0.8436,
+            "26-105196#1": 0.8434,
+            "26-105196#3": 0.8403,
+            "26-105196#0": 0.8389
+          },
+          "passages": [
+            "26-105196#2",
+            "26-98715#1",
+            "26-105196#1",
+            "26-105196#3",
+            "26-105196#0"
+          ],
+          "requete": "Combien de fois le contrat de graves-émulsion du Conseil Départemental de la Charente est-il reconductible ?",
+          "filtres": null
+        }
+      ],
+      "tours": 1,
+      "hit5": 1.0,
+      "rr": 1.0,
+      "faux_refus": false,
+      "exact": true,
+      "fidelite_controles": {
+        "au_moins_une_citation": true,
+        "passages_recuperes": true,
+        "extraits_exacts": true,
+        "valeur_dans_un_passage_cite": true
+      },
+      "fidele": true,
+      "latence_s": 2.56,
+      "cout_usd": 0.0084452,
+      "jetons": {
+        "input_tokens": 4,
+        "output_tokens": 229,
+        "cache_read_input_tokens": 1088,
+        "cache_creation_input_tokens": 2414,
+        "embedding": 34
+      }
+    },
+    {
+      "id": "b05",
+      "type": "fait",
+      "termine": true,
+      "refus": false,
+      "texte": "Le montant maximum global, pour la durée totale de l'accord-cadre, est de 6 400 000 € HT (sans montant minimum).",
+      "citations": [
+        {
+          "passage_id": "26-94288#1",
+          "extrait": "Il s’agit d’un accord-cadre à bons de commande mono-attributaire passé sans montant minimum et avec un montant maximum global, pour la durée totale de l’accord-cadre, de 6 400 000 € HT."
+        }
+      ],
+      "recherches": [
+        {
+          "scores": {
+            "26-94288#1": 0.8666,
+            "26-94288#9": 0.8652,
+            "26-94288#2": 0.8632,
+            "26-94288#0": 0.8575,
+            "26-94288#6": 0.8528
+          },
+          "passages": [
+            "26-94288#1",
+            "26-94288#9",
+            "26-94288#2",
+            "26-94288#0",
+            "26-94288#6"
+          ],
+          "requete": "Quel est le montant maximum global, sur toute la durée, de l'accord-cadre d'entretien de la voirie communale de la Mairie de Drancy ?",
+          "filtres": null
+        }
+      ],
+      "tours": 1,
+      "hit5": 1.0,
+      "rr": 1.0,
+      "faux_refus": false,
+      "exact": true,
+      "fidelite_controles": {
+        "au_moins_une_citation": true,
+        "passages_recuperes": true,
+        "extraits_exacts": true,
+        "valeur_dans_un_passage_cite": true
+      },
+      "fidele": true,
+      "latence_s": 2.77,
+      "cout_usd": 0.009078999999999999,
+      "jetons": {
+        "input_tokens": 4,
+        "output_tokens": 237,
+        "cache_read_input_tokens": 1088,
+        "cache_creation_input_tokens": 2635,
+        "embedding": 47
+      }
+    },
+    {
+      "id": "b07",
+      "type": "fait",
+      "termine": true,
+      "refus": false,
+      "texte": "L'accord-cadre est conclu sans montant minimum et avec un montant maximum de 500 000 euros HT sur toute la durée de l'accord-cadre.",
+      "citations": [
+        {
+          "passage_id": "26-88629#7",
+          "extrait": "Il s’agit d’un accord-cadre conclu sans montant minimum et avec un montant maximum de 500 000 euros HT sur toute la durée de l'accord-cadre."
+        }
+      ],
+      "recherches": [
+        {
+          "scores": {
+            "26-88629#7": 0.8365,
+            "26-88629#6": 0.8294,
+            "26-88629#8": 0.8264,
+            "26-88629#0": 0.8262,
+            "26-88629#2": 0.8229
+          },
+          "passages": [
+            "26-88629#7",
+            "26-88629#6",
+            "26-88629#8",
+            "26-88629#0",
+            "26-88629#2"
+          ],
+          "requete": "Quel est le montant maximum de l'accord-cadre d'assurance de l'Université d'Aix-Marseille ?",
+          "filtres": null
+        }
+      ],
+      "tours": 1,
+      "hit5": 1.0,
+      "rr": 1.0,
+      "faux_refus": false,
+      "exact": true,
+      "fidelite_controles": {
+        "au_moins_une_citation": true,
+        "passages_recuperes": true,
+        "extraits_exacts": true,
+        "valeur_dans_un_passage_cite": true
+      },
+      "fidele": true,
+      "latence_s": 2.76,
+      "cout_usd": 0.008230399999999999,
+      "jetons": {
+        "input_tokens": 4,
+        "output_tokens": 229,
+        "cache_read_input_tokens": 1088,
+        "cache_creation_input_tokens": 2328,
+        "embedding": 36
+      }
+    },
+    {
+      "id": "b08",
+      "type": "fait",
+      "termine": true,
+      "refus": false,
+      "texte": "L'estimation du marché est de 17 500 000 € HT, à titre indicatif.",
+      "citations": [
+        {
+          "passage_id": "26-102033#1",
+          "extrait": "L’estimation est de 17 500 000 € HT, elle est indicative."
+        }
+      ],
+      "recherches": [
+        {
+          "scores": {
+            "26-102033#0": 0.8716,
+            "26-102033#1": 0.8651,
+            "26-102033#4": 0.8617,
+            "26-102033#2": 0.8607,
+            "26-102033#3": 0.8553
+          },
+          "passages": [
+            "26-102033#0",
+            "26-102033#1",
+            "26-102033#4",
+            "26-102033#2",
+            "26-102033#3"
+          ],
+          "requete": "Quelle est l'estimation du marché de réaménagement des espaces publics NPNRU Wattignies de la Métropole européenne de Lille ?",
+          "filtres": null
+        }
+      ],
+      "tours": 1,
+      "hit5": 1.0,
+      "rr": 1.0,
+      "faux_refus": false,
+      "exact": true,
+      "fidelite_controles": {
+        "au_moins_une_citation": true,
+        "passages_recuperes": true,
+        "extraits_exacts": true,
+        "valeur_dans_un_passage_cite": true
+      },
+      "fidele": true,
+      "latence_s": 2.76,
+      "cout_usd": 0.008121100000000001,
+      "jetons": {
+        "input_tokens": 4,
+        "output_tokens": 167,
+        "cache_read_input_tokens": 1088,
+        "cache_creation_input_tokens": 2532,
+        "embedding": 43
+      }
+    },
+    {
+      "id": "b10",
+      "type": "fait",
+      "termine": true,
+      "refus": false,
+      "texte": "Le montant maximum annuel de l'accord-cadre est de 300 000 € HT, sans montant minimum annuel.",
+      "citations": [
+        {
+          "passage_id": "26-98233#0",
+          "extrait": "Sans montant minimum annuel Montant maximum annuel : 300 000 € HT"
+        }
+      ],
+      "recherches": [
+        {
+          "scores": {
+            "26-98233#0": 0.8553,
+            "26-98233#1": 0.8463,
+            "26-103103#2": 0.8186,
+            "26-103103#3": 0.8174,
+            "26-103103#1": 0.8135
+          },
+          "passages": [
+            "26-98233#0",
+            "26-98233#1",
+            "26-103103#2",
+            "26-103103#3",
+            "26-103103#1"
+          ],
+          "requete": "Quel est le montant maximum annuel de l'accord-cadre de fourniture et pose de lisses basses de la commune de La Garenne-Colombes ?",
+          "filtres": null
+        }
+      ],
+      "tours": 1,
+      "hit5": 1.0,
+      "rr": 1.0,
+      "faux_refus": false,
+      "exact": true,
+      "fidelite_controles": {
+        "au_moins_une_citation": true,
+        "passages_recuperes": true,
+        "extraits_exacts": true,
+        "valeur_dans_un_passage_cite": true
+      },
+      "fidele": true,
+      "latence_s": 2.74,
+      "cout_usd": 0.0069238,
+      "jetons": {
+        "input_tokens": 4,
+        "output_tokens": 184,
+        "cache_read_input_tokens": 1088,
+        "cache_creation_input_tokens": 1985,
+        "embedding": 45
+      }
+    },
+    {
+      "id": "b11",
+      "type": "fait",
+      "termine": true,
+      "refus": false,
+      "texte": "Le montant minimum pour la période ferme est de 250 000 euros HT. Le maximum est de 800 000 euros HT, et les montants sont identiques pour la période reconduite.",
+      "citations": [
+        {
+          "passage_id": "26-87769#2",
+          "extrait": "Montant minimum pour la période ferme : 250 000 euro(s) Ht Montant maximum pour la période ferme : 800 000 euro(s) Ht"
+        }
+      ],
+      "recherches": [
+        {
+          "scores": {
+            "26-87769#0": 0.8704,
+            "26-87769#1": 0.8632,
+            "26-87769#2": 0.8621,
+            "26-87769#4": 0.8617,
+            "26-87769#3": 0.8581
+          },
+          "passages": [
+            "26-87769#0",
+            "26-87769#1",
+            "26-87769#2",
+            "26-87769#4",
+            "26-87769#3"
+          ],
+          "requete": "Quel est le montant minimum pour la période ferme des travaux de signalisation horizontale sur les voies rapides et dans les tunnels de la Métropole de Lyon ?",
+          "filtres": null
+        }
+      ],
+      "tours": 1,
+      "hit5": 1.0,
+      "rr": 1.0,
+      "faux_refus": false,
+      "exact": true,
+      "fidelite_controles": {
+        "au_moins_une_citation": true,
+        "passages_recuperes": true,
+        "extraits_exacts": true,
+        "valeur_dans_un_passage_cite": true
+      },
+      "fidele": true,
+      "latence_s": 2.69,
+      "cout_usd": 0.008546199999999999,
+      "jetons": {
+        "input_tokens": 4,
+        "output_tokens": 229,
+        "cache_read_input_tokens": 1088,
+        "cache_creation_input_tokens": 2454,
+        "embedding": 44
+      }
+    },
+    {
+      "id": "b13",
+      "type": "fait",
+      "termine": true,
+      "refus": false,
+      "texte": "Le montant maximal pour la période initiale du lot 1 (agence d'Echillais) est de 2 960 000 euros HT.",
+      "citations": [
+        {
+          "passage_id": "26-89010#0",
+          "extrait": "Le lot 1 concerne l'agence d'Echillais et a un montant maximal pour la période initiale de 2 960 000 euros HT."
+        },
+        {
+          "passage_id": "26-89010#4",
+          "extrait": "Lot 1 - Agence Territoriale - ECHILLAIS\nIl s'agit d'un accord-cadre mono-attributaires à bons de commande avec un montant maximal pour la période initiale de 2 960 000 euros HT."
+        }
+      ],
+      "recherches": [
+        {
+          "scores": {
+            "26-89010#6": 0.8459,
+            "26-89010#5": 0.8448,
+            "26-89010#0": 0.8447,
+            "26-89010#4": 0.8431,
+            "26-89010#2": 0.8412
+          },
+          "passages": [
+            "26-89010#6",
+            "26-89010#5",
+            "26-89010#0",
+            "26-89010#4",
+            "26-89010#2"
+          ],
+          "requete": "Quel est le montant maximal de la période initiale du lot 1 (agence d'Echillais) des travaux de chaussées départementales de la Charente-Maritime ?",
+          "filtres": null
+        }
+      ],
+      "tours": 1,
+      "hit5": 1.0,
+      "rr": 1.0,
+      "faux_refus": false,
+      "exact": true,
+      "fidelite_controles": {
+        "au_moins_une_citation": true,
+        "passages_recuperes": true,
+        "extraits_exacts": true,
+        "valeur_dans_un_passage_cite": true
+      },
+      "fidele": true,
+      "latence_s": 3.17,
+      "cout_usd": 0.009893899999999999,
+      "jetons": {
+        "input_tokens": 4,
+        "output_tokens": 308,
+        "cache_read_input_tokens": 1088,
+        "cache_creation_input_tokens": 2677,
+        "embedding": 46
+      }
+    },
+    {
+      "id": "b14",
+      "type": "fait",
+      "termine": true,
+      "refus": false,
+      "texte": "L'accord-cadre du lot 15 (mono attributaire, à bons de commande) a un montant maximum de 2 115 800 euros HT, pour une durée de 48 mois.",
+      "citations": [
+        {
+          "passage_id": "26-90637#4",
+          "extrait": "La consultation prend la forme d'un accord-cadre mono attributaire à bons de commande avec un montant maximum de 2 115 800 euro(s) HT"
+        }
+      ],
+      "recherches": [
+        {
+          "scores": {
+            "26-90637#0": 0.8397,
+            "26-90637#3": 0.8383,
+            "26-90637#4": 0.8374,
+            "26-90637#9": 0.8361,
+            "26-90637#1": 0.8345
+          },
+          "passages": [
+            "26-90637#0",
+            "26-90637#3",
+            "26-90637#4",
+            "26-90637#9",
+            "26-90637#1"
+          ],
+          "requete": "Quel est le montant maximum de l'accord-cadre du lot 15, aménagements urbains autour des ouvrages annexes, de Tisséo Ingénierie ?",
+          "filtres": null
+        }
+      ],
+      "tours": 1,
+      "hit5": 1.0,
+      "rr": 1.0,
+      "faux_refus": false,
+      "exact": true,
+      "fidelite_controles": {
+        "au_moins_une_citation": true,
+        "passages_recuperes": true,
+        "extraits_exacts": true,
+        "valeur_dans_un_passage_cite": true
+      },
+      "fidele": true,
+      "latence_s": 2.87,
+      "cout_usd": 0.008321799999999999,
+      "jetons": {
+        "input_tokens": 4,
+        "output_tokens": 228,
+        "cache_read_input_tokens": 1088,
+        "cache_creation_input_tokens": 2368,
+        "embedding": 50
+      }
+    },
+    {
+      "id": "b15",
+      "type": "fait",
+      "termine": true,
+      "refus": false,
+      "texte": "Une retenue de garantie est prévue pour les bons de commande supérieurs à 50 000 euros HT. Elle peut être remplacée par une garantie à première demande.",
+      "citations": [
+        {
+          "passage_id": "26-86283#1",
+          "extrait": "Une retenue de garantie est prévue au contrat pour les bons de commandes supérieurs à 50 000 euro(s) HT."
+        }
+      ],
+      "recherches": [
+        {
+          "scores": {
+            "26-86283#1": 0.8308,
+            "26-86283#2": 0.8294,
+            "26-86283#0": 0.8273,
+            "26-103469#2": 0.8232,
+            "26-88814#3": 0.8158
+          },
+          "passages": [
+            "26-86283#1",
+            "26-86283#2",
+            "26-86283#0",
+            "26-103469#2",
+            "26-88814#3"
+          ],
+          "requete": "À partir de quel montant de bon de commande une retenue de garantie est-elle prévue dans le marché d'enrobés à l'émulsion du Département de la Savoie ?",
+          "filtres": null
+        }
+      ],
+      "tours": 1,
+      "hit5": 1.0,
+      "rr": 1.0,
+      "faux_refus": false,
+      "exact": true,
+      "fidelite_controles": {
+        "au_moins_une_citation": true,
+        "passages_recuperes": true,
+        "extraits_exacts": true,
+        "valeur_dans_un_passage_cite": true
+      },
+      "fidele": true,
+      "latence_s": 2.82,
+      "cout_usd": 0.008546899999999998,
+      "jetons": {
+        "input_tokens": 4,
+        "output_tokens": 215,
+        "cache_read_input_tokens": 1088,
+        "cache_creation_input_tokens": 2510,
+        "embedding": 51
+      }
+    },
+    {
+      "id": "b16",
+      "type": "fait",
+      "termine": true,
+      "refus": false,
+      "texte": "L'avis 26-87255 de la commune du Mesnil-Esnard donne deux masses salariales pour la Ville, selon le lot. Pour le lot responsabilités et risques annexes, c'est 2 973 940,94 euros. Pour le lot prestations statutaires, la masse salariale du personnel CNRACL est de 1 732 170 euros hors charges.",
+      "citations": [
+        {
+          "passage_id": "26-87255#0",
+          "extrait": "Masse salariale Ville : 2 973 940,94 euros."
+        },
+        {
+          "passage_id": "26-87255#1",
+          "extrait": "Masse salariale personnel CNRACL Ville : 1 732 170 euros hors charges."
+        }
+      ],
+      "recherches": [
+        {
+          "scores": {
+            "26-87255#1": 0.8344,
+            "26-87255#0": 0.8256,
+            "26-88514#6": 0.8012,
+            "26-88514#4": 0.8003,
+            "26-89050#0": 0.7996
+          },
+          "passages": [
+            "26-87255#1",
+            "26-87255#0",
+            "26-88514#6",
+            "26-88514#4"
+          ],
+          "requete": "Quelle est la masse salariale de la ville indiquée dans l'avis d'assurances de la commune du Mesnil-Esnard ?",
+          "filtres": null
+        }
+      ],
+      "tours": 1,
+      "hit5": 1.0,
+      "rr": 1.0,
+      "faux_refus": false,
+      "exact": true,
+      "fidelite_controles": {
+        "au_moins_une_citation": true,
+        "passages_recuperes": true,
+        "extraits_exacts": true,
+        "valeur_dans_un_passage_cite": true
+      },
+      "fidele": true,
+      "latence_s": 3.53,
+      "cout_usd": 0.008773,
+      "jetons": {
+        "input_tokens": 4,
+        "output_tokens": 360,
+        "cache_read_input_tokens": 1088,
+        "cache_creation_input_tokens": 2021,
+        "embedding": 37
+      }
+    },
+    {
+      "id": "b17",
+      "type": "fait",
+      "termine": true,
+      "refus": false,
+      "texte": "L'avis indique 818 agents (et 83 élus), pour une masse salariale d'environ 15 008 899 euros.",
+      "citations": [
+        {
+          "passage_id": "26-90053#2",
+          "extrait": "Masse salariale d'environ : 15 008 899 euros, dont 818 agents et 83 élus."
+        }
+      ],
+      "recherches": [
+        {
+          "scores": {
+            "26-90053#2": 0.8589,
+            "26-90053#0": 0.8468,
+            "26-90053#1": 0.8416,
+            "26-90053#3": 0.8412,
+            "26-88175#0": 0.8162
+          },
+          "passages": [
+            "26-90053#2",
+            "26-90053#0",
+            "26-90053#1",
+            "26-90053#3",
+            "26-88175#0"
+          ],
+          "requete": "Combien d'agents compte la collectivité dans l'avis d'assurances de la Communauté d'Agglomération du Grand Périgueux ?",
+          "filtres": null
+        }
+      ],
+      "tours": 1,
+      "hit5": 1.0,
+      "rr": 1.0,
+      "faux_refus": false,
+      "exact": true,
+      "fidelite_controles": {
+        "au_moins_une_citation": true,
+        "passages_recuperes": true,
+        "extraits_exacts": true,
+        "valeur_dans_un_passage_cite": true
+      },
+      "fidele": true,
+      "latence_s": 2.46,
+      "cout_usd": 0.0079933,
+      "jetons": {
+        "input_tokens": 4,
+        "output_tokens": 189,
+        "cache_read_input_tokens": 1088,
+        "cache_creation_input_tokens": 2393,
+        "embedding": 40
+      }
+    },
+    {
+      "id": "b19",
+      "type": "fait",
+      "termine": true,
+      "refus": false,
+      "texte": "Les marchés à bons de commande ont une durée de 1 an non renouvelable, au nombre de deux par lot géographique (avis 26-88000, Département de l'Ardèche).",
+      "citations": [
+        {
+          "passage_id": "26-88000#1",
+          "extrait": "Ces marchés à bons de commande auront une durée de 1 an non renouvelable, au nombre de deux par lot géographique"
+        }
+      ],
+      "recherches": [
+        {
+          "scores": {
+            "26-88000#1": 0.8481,
+            "26-88000#4": 0.8435,
+            "26-88000#3": 0.8435,
+            "26-88000#0": 0.8385,
+            "26-88000#2": 0.8325
+          },
+          "passages": [
+            "26-88000#1",
+            "26-88000#4",
+            "26-88000#3",
+            "26-88000#0",
+            "26-88000#2"
+          ],
+          "requete": "Quelle est la durée des marchés à bons de commande de travaux de chaussée du Département de l'Ardèche ?",
+          "filtres": null
+        }
+      ],
+      "tours": 1,
+      "hit5": 1.0,
+      "rr": 1.0,
+      "faux_refus": false,
+      "exact": true,
+      "fidelite_controles": {
+        "au_moins_une_citation": true,
+        "passages_recuperes": true,
+        "extraits_exacts": true,
+        "valeur_dans_un_passage_cite": true
+      },
+      "fidele": true,
+      "latence_s": 2.87,
+      "cout_usd": 0.008250399999999998,
+      "jetons": {
+        "input_tokens": 4,
+        "output_tokens": 217,
+        "cache_read_input_tokens": 1088,
+        "cache_creation_input_tokens": 2384,
+        "embedding": 36
+      }
+    },
+    {
+      "id": "b21",
+      "type": "meta",
+      "termine": true,
+      "refus": false,
+      "texte": "La date limite de remise des offres de cet avis (Mairie de Quiberon, avis 26-87520) est le 19 octobre 2026.",
+      "citations": [
+        {
+          "passage_id": "26-87520#0",
+          "extrait": "Parution : 2026-09-11 | Date limite : 2026-10-19"
+        }
+      ],
+      "recherches": [
+        {
+          "scores": {
+            "26-87520#0": 0.8687,
+            "26-87771#1": 0.8363,
+            "26-85629#2": 0.8362,
+            "26-85661#2": 0.8358,
+            "26-88514#4": 0.8339
+          },
+          "passages": [
+            "26-87520#0",
+            "26-87771#1",
+            "26-85629#2",
+            "26-85661#2",
+            "26-88514#4"
+          ],
+          "requete": "Quelle est la date limite de remise des offres de l'avis « Marché de service relatif à la prestation d'assurance pour les besoins de la Ville de Quib » de Mairie de Quiberon ?",
+          "filtres": null
+        }
+      ],
+      "tours": 1,
+      "hit5": 1.0,
+      "rr": 1.0,
+      "faux_refus": false,
+      "exact": true,
+      "fidelite_controles": {
+        "au_moins_une_citation": true,
+        "passages_recuperes": true,
+        "extraits_exacts": true,
+        "valeur_dans_un_passage_cite": true
+      },
+      "fidele": true,
+      "latence_s": 2.3,
+      "cout_usd": 0.0065776,
+      "jetons": {
+        "input_tokens": 4,
+        "output_tokens": 186,
+        "cache_read_input_tokens": 1088,
+        "cache_creation_input_tokens": 1838,
+        "embedding": 58
+      }
+    },
+    {
+      "id": "b22",
+      "type": "meta",
+      "termine": true,
+      "refus": false,
+      "texte": "La date limite de remise des offres de l'avis « Assurances 2027 - 2030 » (Chambre Régionale d'Agriculture de Bourgogne-Franche-Comté) est le 5 octobre 2026.",
+      "citations": [
+        {
+          "passage_id": "26-87888#0",
+          "extrait": "Parution : 2026-09-12 | Date limite : 2026-10-05"
+        }
+      ],
+      "recherches": [
+        {
+          "scores": {
+            "26-87888#0": 0.8622,
+            "26-87044#8": 0.8285,
+            "26-89559#1": 0.8285,
+            "26-90226#0": 0.8243,
+            "26-87044#5": 0.8232
+          },
+          "passages": [
+            "26-87888#0",
+            "26-87044#8",
+            "26-89559#1",
+            "26-90226#0",
+            "26-87044#5"
+          ],
+          "requete": "Quelle est la date limite de remise des offres de l'avis « Assurances 2027 - 2030 » de Chambre Régionale d'Agriculture de Bourgogne-Franche-Comté ?",
+          "filtres": null
+        }
+      ],
+      "tours": 1,
+      "hit5": 1.0,
+      "rr": 1.0,
+      "faux_refus": false,
+      "exact": true,
+      "fidelite_controles": {
+        "au_moins_une_citation": true,
+        "passages_recuperes": true,
+        "extraits_exacts": true,
+        "valeur_dans_un_passage_cite": true
+      },
+      "fidele": true,
+      "latence_s": 2.56,
+      "cout_usd": 0.0081553,
+      "jetons": {
+        "input_tokens": 4,
+        "output_tokens": 213,
+        "cache_read_input_tokens": 1088,
+        "cache_creation_input_tokens": 2361,
+        "embedding": 60
+      }
+    },
+    {
+      "id": "b23",
+      "type": "meta",
+      "termine": true,
+      "refus": false,
+      "texte": "La date limite de remise des offres de l'avis 26-88087 (Ehpad Meduli) est le 13 octobre 2026.",
+      "citations": [
+        {
+          "passage_id": "26-88087#0",
+          "extrait": "Parution : 2026-09-13 | Date limite : 2026-10-13"
+        }
+      ],
+      "recherches": [
+        {
+          "scores": {
+            "26-88087#0": 0.8611,
+            "26-88087#1": 0.8585,
+            "26-89089#1": 0.8218,
+            "26-89089#2": 0.8107,
+            "26-87044#8": 0.8097
+          },
+          "passages": [
+            "26-88087#0",
+            "26-88087#1",
+            "26-89089#1",
+            "26-89089#2",
+            "26-87044#8"
+          ],
+          "requete": "Quelle est la date limite de remise des offres de l'avis « Prestations assurances pour l'EHPAD Méduli » de Ehpad Meduli ?",
+          "filtres": null
+        }
+      ],
+      "tours": 1,
+      "hit5": 1.0,
+      "rr": 1.0,
+      "faux_refus": false,
+      "exact": true,
+      "fidelite_controles": {
+        "au_moins_une_citation": true,
+        "passages_recuperes": true,
+        "extraits_exacts": true,
+        "valeur_dans_un_passage_cite": true
+      },
+      "fidele": true,
+      "latence_s": 2.41,
+      "cout_usd": 0.007091,
+      "jetons": {
+        "input_tokens": 4,
+        "output_tokens": 183,
+        "cache_read_input_tokens": 1088,
+        "cache_creation_input_tokens": 2056,
+        "embedding": 42
+      }
+    },
+    {
+      "id": "b25",
+      "type": "meta",
+      "termine": true,
+      "refus": false,
+      "texte": "La date limite indiquée pour l'avis du Conseil départemental du Jura est le 3 novembre 2026. L'avis précise que les dates qu'il donne le sont à titre indicatif.",
+      "citations": [
+        {
+          "passage_id": "26-94865#0",
+          "extrait": "Parution : 2026-10-03 | Date limite : 2026-11-03"
+        },
+        {
+          "passage_id": "26-94865#0",
+          "extrait": "Les dates indiquées dans le présent avis, le sont à titre indicatif"
+        }
+      ],
+      "recherches": [
+        {
+          "scores": {
+            "26-94865#1": 0.8853,
+            "26-94865#0": 0.8842,
+            "26-98882#1": 0.8328,
+            "26-90179#1": 0.8312,
+            "26-89947#2": 0.8268
+          },
+          "passages": [
+            "26-94865#1",
+            "26-94865#0",
+            "26-98882#1",
+            "26-90179#1",
+            "26-89947#2"
+          ],
+          "requete": "Quelle est la date limite de remise des offres de l'avis « FOURNITURE ET LIVRAISON DE BARRIERES METALLIQUES DE SECURITE ROUTIERE » de Conseil départemental du Jura ?",
+          "filtres": null
+        }
+      ],
+      "tours": 1,
+      "hit5": 1.0,
+      "rr": 1.0,
+      "faux_refus": false,
+      "exact": true,
+      "fidelite_controles": {
+        "au_moins_une_citation": true,
+        "passages_recuperes": true,
+        "extraits_exacts": true,
+        "valeur_dans_un_passage_cite": true
+      },
+      "fidele": true,
+      "latence_s": 3.38,
+      "cout_usd": 0.0086128,
+      "jetons": {
+        "input_tokens": 4,
+        "output_tokens": 252,
+        "cache_read_input_tokens": 1088,
+        "cache_creation_input_tokens": 2388,
+        "embedding": 60
+      }
+    },
+    {
+      "id": "b26",
+      "type": "meta",
+      "termine": true,
+      "refus": false,
+      "texte": "La date limite de remise des offres de cet avis du Département de la Savoie (avis 26-84683) est le 17 septembre 2026.",
+      "citations": [
+        {
+          "passage_id": "26-84683#0",
+          "extrait": "Parution : 2026-09-02 | Date limite : 2026-09-17"
+        }
+      ],
+      "recherches": [
+        {
+          "scores": {
+            "26-84683#2": 0.8614,
+            "26-84683#0": 0.8597,
+            "26-84683#1": 0.8485,
+            "26-98882#1": 0.8346,
+            "26-88814#1": 0.832
+          },
+          "passages": [
+            "26-84683#2",
+            "26-84683#0",
+            "26-84683#1",
+            "26-98882#1",
+            "26-88814#1"
+          ],
+          "requete": "Quelle est la date limite de remise des offres de l'avis « Assistance à la maîtrise d'ouvrage pour la conception et le contrôle extérieur des travaux » de Département de la Savoie ?",
+          "filtres": null
+        }
+      ],
+      "tours": 1,
+      "hit5": 1.0,
+      "rr": 1.0,
+      "faux_refus": false,
+      "exact": true,
+      "fidelite_controles": {
+        "au_moins_une_citation": true,
+        "passages_recuperes": true,
+        "extraits_exacts": true,
+        "valeur_dans_un_passage_cite": true
+      },
+      "fidele": true,
+      "latence_s": 3.07,
+      "cout_usd": 0.00769,
+      "jetons": {
+        "input_tokens": 4,
+        "output_tokens": 184,
+        "cache_read_input_tokens": 1088,
+        "cache_creation_input_tokens": 2291,
+        "embedding": 57
+      }
+    },
+    {
+      "id": "b27",
+      "type": "meta",
+      "termine": true,
+      "refus": false,
+      "texte": "L'avis 26-90170 de la Caisse d'Assurance Vieillesse des Pharmaciens a paru le 19 septembre 2026.",
+      "citations": [
+        {
+          "passage_id": "26-90170#0",
+          "extrait": "Parution : 2026-09-19 | Date limite : 2026-10-23"
+        }
+      ],
+      "recherches": [
+        {
+          "scores": {
+            "26-90170#1": 0.8756,
+            "26-90170#0": 0.8752,
+            "26-89089#1": 0.847,
+            "26-88514#4": 0.8436,
+            "26-88514#2": 0.8428
+          },
+          "passages": [
+            "26-90170#1",
+            "26-90170#0",
+            "26-89089#1",
+            "26-88514#4",
+            "26-88514#2"
+          ],
+          "requete": "À quelle date a été publié l'avis « Marché de service relatif à la prestation d'assurance « Responsabilité et risques annexes  » de Caisse d'Assurance Vieillesse des Pharmaciens ?",
+          "filtres": null
+        }
+      ],
+      "tours": 1,
+      "hit5": 1.0,
+      "rr": 1.0,
+      "faux_refus": false,
+      "exact": true,
+      "fidelite_controles": {
+        "au_moins_une_citation": true,
+        "passages_recuperes": true,
+        "extraits_exacts": true,
+        "valeur_dans_un_passage_cite": true
+      },
+      "fidele": true,
+      "latence_s": 3.18,
+      "cout_usd": 0.0077578000000000005,
+      "jetons": {
+        "input_tokens": 4,
+        "output_tokens": 189,
+        "cache_read_input_tokens": 1088,
+        "cache_creation_input_tokens": 2298,
+        "embedding": 60
+      }
+    },
+    {
+      "id": "b30",
+      "type": "meta",
+      "termine": true,
+      "refus": false,
+      "texte": "L'avis utilise la procédure négociée.",
+      "citations": [
+        {
+          "passage_id": "26-107117#0",
+          "extrait": "Secteur : Voirie | Procédure : Procédure Négociée | Département : 87"
+        }
+      ],
+      "recherches": [
+        {
+          "scores": {
+            "26-107117#0": 0.8964,
+            "26-107117#1": 0.8832,
+            "26-90707#35": 0.8255,
+            "26-90707#32": 0.8246,
+            "26-90707#15": 0.8245
+          },
+          "passages": [
+            "26-107117#0",
+            "26-107117#1",
+            "26-90707#35",
+            "26-90707#32",
+            "26-90707#15"
+          ],
+          "requete": "Quelle procédure de passation est utilisée pour l'avis « Réalisation de l’opération Moovéo sur le territoire de Limoges Métropole » de LIMOGES METROPOLE - Communauté urbaine ?",
+          "filtres": null
+        }
+      ],
+      "tours": 1,
+      "hit5": 1.0,
+      "rr": 1.0,
+      "faux_refus": false,
+      "exact": true,
+      "fidelite_controles": {
+        "au_moins_une_citation": true,
+        "passages_recuperes": true,
+        "extraits_exacts": true,
+        "valeur_dans_un_passage_cite": true
+      },
+      "fidele": true,
+      "latence_s": 2.7,
+      "cout_usd": 0.006612600000000001,
+      "jetons": {
+        "input_tokens": 4,
+        "output_tokens": 158,
+        "cache_read_input_tokens": 1088,
+        "cache_creation_input_tokens": 1964,
+        "embedding": 58
+      }
+    },
+    {
+      "id": "b31",
+      "type": "liste",
+      "termine": true,
+      "refus": false,
+      "texte": "Le corpus contient trois avis de la Ville de Nantes, tous pour la « Reconstruction de l'école Freinet Angue Guépin à Nantes » (procédure ouverte, département 44) : l'avis 26-86181 (paru le 2026-09-06), l'avis 26-100415 (paru le 2026-10-17) et l'avis 26-103301 (paru le 2026-10-25).",
+      "citations": [
+        {
+          "passage_id": "26-86181#0",
+          "extrait": "Avis 26-86181 | Acheteur : VILLE DE NANTES"
+        },
+        {
+          "passage_id": "26-100415#0",
+          "extrait": "Avis 26-100415 | Acheteur : VILLE DE NANTES"
+        },
+        {
+          "passage_id": "26-103301#0",
+          "extrait": "Avis 26-103301 | Acheteur : VILLE DE NANTES"
+        }
+      ],
+      "recherches": [
+        {
+          "scores": {
+            "26-100415#0": 0.8108,
+            "26-103301#0": 0.8067,
+            "26-86181#0": 0.8012,
+            "26-107404#2": 0.7939,
+            "26-107404#1": 0.7933
+          },
+          "passages": [
+            "26-100415#0",
+            "26-103301#0",
+            "26-86181#0"
+          ],
+          "requete": "Quels avis de marché publiés par la Ville de Nantes figurent dans le corpus ?",
+          "filtres": null
+        }
+      ],
+      "tours": 1,
+      "hit5": 1.0,
+      "rr": 1.0,
+      "faux_refus": false,
+      "fidelite_controles": {
+        "au_moins_une_citation": true,
+        "passages_recuperes": true,
+        "extraits_exacts": true
+      },
+      "fidele": true,
+      "latence_s": 3.47,
+      "cout_usd": 0.0068918,
+      "jetons": {
+        "input_tokens": 4,
+        "output_tokens": 372,
+        "cache_read_input_tokens": 1088,
+        "cache_creation_input_tokens": 1221,
+        "embedding": 25
+      }
+    },
+    {
+      "id": "b32",
+      "type": "liste",
+      "termine": true,
+      "refus": false,
+      "texte": "Un seul avis de l'Eurométropole de Strasbourg figure dans les passages fournis : l'avis 26-100617, « Fourniture de tous balais pour balayeuses de trottoirs et de chaussées de l'Eurométropole de Strasbourg ». Il relève du secteur Voirie et suit une procédure ouverte (département 67). Il a paru le 2026-10-18, avec une date limite au 2026-11-24.",
+      "citations": [
+        {
+          "passage_id": "26-100617#0",
+          "extrait": "Avis 26-100617 | Acheteur : Eurométropole de Strasbourg\nObjet : Fourniture de tous balais pour balayeuses de trottoirs et de chaussées de l'Eurométropole de Strasbourg"
+        }
+      ],
+      "recherches": [
+        {
+          "scores": {
+            "26-100617#1": 0.8132,
+            "26-100617#0": 0.8131,
+            "26-100617#2": 0.8103,
+            "26-100617#3": 0.8089,
+            "26-100299#2": 0.8077
+          },
+          "passages": [
+            "26-100617#1",
+            "26-100617#0",
+            "26-100617#2",
+            "26-100617#3",
+            "26-100299#2"
+          ],
+          "requete": "Quels avis de marché publiés par l'Eurométropole de Strasbourg figurent dans le corpus ?",
+          "filtres": null
+        }
+      ],
+      "tours": 1,
+      "hit5": 1.0,
+      "rr": 1.0,
+      "faux_refus": false,
+      "fidelite_controles": {
+        "au_moins_une_citation": true,
+        "passages_recuperes": true,
+        "extraits_exacts": true
+      },
+      "fidele": true,
+      "latence_s": 3.13,
+      "cout_usd": 0.0093999,
+      "jetons": {
+        "input_tokens": 4,
+        "output_tokens": 342,
+        "cache_read_input_tokens": 1088,
+        "cache_creation_input_tokens": 2344,
+        "embedding": 31
+      }
+    },
+    {
+      "id": "b33",
+      "type": "liste",
+      "termine": true,
+      "refus": false,
+      "texte": "Deux avis de la Mairie de Noisiel figurent dans le corpus, tous deux pour l'accord-cadre de missions de maîtrise d'œuvre et de conseil VRD (voirie, procédure ouverte, département 77) : l'avis 26-91526, paru le 2026-09-23 (date limite 2026-10-26), et l'avis 26-101908, paru le 2026-10-21 (date limite 2026-11-20).",
+      "citations": [
+        {
+          "passage_id": "26-91526#3",
+          "extrait": "Avis 26-91526 | Acheteur : Mairie de Noisiel"
+        },
+        {
+          "passage_id": "26-91526#3",
+          "extrait": "Parution : 2026-09-23 | Date limite : 2026-10-26"
+        },
+        {
+          "passage_id": "26-101908#3",
+          "extrait": "Avis 26-101908 | Acheteur : Mairie de Noisiel"
+        },
+        {
+          "passage_id": "26-101908#3",
+          "extrait": "Parution : 2026-10-21 | Date limite : 2026-11-20"
+        }
+      ],
+      "recherches": [
+        {
+          "scores": {
+            "26-91526#3": 0.8176,
+            "26-91526#5": 0.8157,
+            "26-101908#3": 0.814,
+            "26-91526#4": 0.8132,
+            "26-101908#5": 0.8118
+          },
+          "passages": [
+            "26-91526#3",
+            "26-91526#5",
+            "26-101908#3",
+            "26-91526#4",
+            "26-101908#5"
+          ],
+          "requete": "Quels avis de marché publiés par la Mairie de Noisiel figurent dans le corpus ?",
+          "filtres": null
+        }
+      ],
+      "tours": 1,
+      "hit5": 1.0,
+      "rr": 1.0,
+      "faux_refus": false,
+      "fidelite_controles": {
+        "au_moins_une_citation": true,
+        "passages_recuperes": true,
+        "extraits_exacts": true
+      },
+      "fidele": true,
+      "latence_s": 3.8,
+      "cout_usd": 0.010226999999999998,
+      "jetons": {
+        "input_tokens": 4,
+        "output_tokens": 431,
+        "cache_read_input_tokens": 1088,
+        "cache_creation_input_tokens": 2319,
+        "embedding": 27
+      }
+    },
+    {
+      "id": "b34",
+      "type": "liste",
+      "termine": true,
+      "refus": false,
+      "texte": "Deux avis du Département de la Savoie figurent dans le corpus : l'avis 26-86283 (enrobés à l'émulsion, paru le 2026-09-06) et l'avis 26-88814 (entretien et travaux d'urgence sur routes départementales, secteur Combe de Savoie, paru le 2026-09-16).",
+      "citations": [
+        {
+          "passage_id": "26-86283#2",
+          "extrait": "Objet : Fourniture et mise en oeuvre d'enrobés à l'émulsion sur les chaussées et autres éléments du patrimoine départemental"
+        },
+        {
+          "passage_id": "26-88814#0",
+          "extrait": "Objet : Entretien, petits investissements et travaux d'urgence sur routes départementales et dépendances de la Maison Technique du Département Bassin Chambérien Combe de Savoie - secteur Combe de Savoie"
+        }
+      ],
+      "recherches": [
+        {
+          "scores": {
+            "26-86283#2": 0.8154,
+            "26-88814#3": 0.8128,
+            "26-86283#1": 0.8111,
+            "26-88814#1": 0.8099,
+            "26-88814#0": 0.8072
+          },
+          "passages": [
+            "26-86283#2",
+            "26-88814#3",
+            "26-86283#1",
+            "26-88814#1",
+            "26-88814#0"
+          ],
+          "requete": "Quels avis de marché publiés par le Département de la Savoie figurent dans le corpus ?",
+          "filtres": null
+        }
+      ],
+      "tours": 1,
+      "hit5": 1.0,
+      "rr": 1.0,
+      "faux_refus": false,
+      "fidelite_controles": {
+        "au_moins_une_citation": true,
+        "passages_recuperes": true,
+        "extraits_exacts": true
+      },
+      "fidele": true,
+      "latence_s": 3.4,
+      "cout_usd": 0.0098571,
+      "jetons": {
+        "input_tokens": 4,
+        "output_tokens": 377,
+        "cache_read_input_tokens": 1088,
+        "cache_creation_input_tokens": 2387,
+        "embedding": 28
+      }
+    },
+    {
+      "id": "b36",
+      "type": "liste",
+      "termine": true,
+      "refus": false,
+      "texte": "La Ville de Courbevoie a publié deux avis « Entretien des voies communales et des espaces verts » (procédure ouverte, Voirie, département 92) : l'avis 26-89164, paru le 2026-09-16 avec une date limite au 2026-10-19, et l'avis 26-99956, paru le 2026-10-16 avec une date limite au 2026-10-26.",
+      "citations": [
+        {
+          "passage_id": "26-89164#0",
+          "extrait": "Avis 26-89164 | Acheteur : Ville de Courbevoie\nObjet : ENTRETIEN DES VOIES COMMUNALES ET DES ESPACES VERTS"
+        },
+        {
+          "passage_id": "26-89164#0",
+          "extrait": "Parution : 2026-09-16 | Date limite : 2026-10-19"
+        },
+        {
+          "passage_id": "26-99956#0",
+          "extrait": "Avis 26-99956 | Acheteur : Ville de Courbevoie\nObjet : ENTRETIEN DES VOIES COMMUNALES ET DES ESPACES VERTS"
+        },
+        {
+          "passage_id": "26-99956#0",
+          "extrait": "Parution : 2026-10-16 | Date limite : 2026-10-26"
+        }
+      ],
+      "recherches": [
+        {
+          "scores": {
+            "26-89164#0": 0.8753,
+            "26-99956#0": 0.8727,
+            "26-89164#1": 0.8623,
+            "26-99956#1": 0.858,
+            "26-107414#0": 0.8258
+          },
+          "passages": [
+            "26-89164#0",
+            "26-99956#0",
+            "26-89164#1",
+            "26-99956#1",
+            "26-107414#0"
+          ],
+          "requete": "Quels avis d'entretien des voies communales et des espaces verts la Ville de Courbevoie a-t-elle publiés ?",
+          "filtres": null
+        }
+      ],
+      "tours": 1,
+      "hit5": 1.0,
+      "rr": 1.0,
+      "faux_refus": false,
+      "fidelite_controles": {
+        "au_moins_une_citation": true,
+        "passages_recuperes": true,
+        "extraits_exacts": true
+      },
+      "fidele": true,
+      "latence_s": 4.4,
+      "cout_usd": 0.010558199999999998,
+      "jetons": {
+        "input_tokens": 4,
+        "output_tokens": 490,
+        "cache_read_input_tokens": 1088,
+        "cache_creation_input_tokens": 2215,
+        "embedding": 39
+      }
+    },
+    {
+      "id": "b37",
+      "type": "refus",
+      "termine": true,
+      "refus": true,
+      "texte": "Les passages fournis ne donnent pas l'attributaire du marché d'assurance de l'Université d'Aix-Marseille. Il s'agit d'un avis de consultation (date limite : 30/10/2026) et il ne mentionne aucun résultat d'attribution.",
+      "citations": [],
+      "recherches": [
+        {
+          "scores": {
+            "26-88629#3": 0.8309,
+            "26-88629#8": 0.8307,
+            "26-88629#0": 0.83,
+            "26-88629#2": 0.8287,
+            "26-88629#1": 0.8266
+          },
+          "passages": [
+            "26-88629#3",
+            "26-88629#8",
+            "26-88629#0",
+            "26-88629#2",
+            "26-88629#1"
+          ],
+          "requete": "Quel candidat a remporté le marché d'assurance de l'Université d'Aix-Marseille ?",
+          "filtres": null
+        }
+      ],
+      "tours": 1,
+      "refus_manque": false,
+      "latence_s": 2.94,
+      "cout_usd": 0.0076349,
+      "jetons": {
+        "input_tokens": 4,
+        "output_tokens": 184,
+        "cache_read_input_tokens": 1088,
+        "cache_creation_input_tokens": 2270,
+        "embedding": 31
+      }
+    },
+    {
+      "id": "b38",
+      "type": "refus",
+      "termine": true,
+      "refus": true,
+      "texte": "Les avis fournis ne donnent pas le nombre d'entreprises ayant déposé une offre. Ce sont des avis de consultation en cours, dont la date limite est le 2026-11-30 pour l'un et le 2026-12-07 pour l'autre. Ils ne contiennent aucune information sur les offres reçues.",
+      "citations": [],
+      "recherches": [
+        {
+          "scores": {
+            "26-104443#0": 0.8495,
+            "26-104443#1": 0.8468,
+            "26-104443#3": 0.8455,
+            "26-104443#2": 0.8444,
+            "26-106612#0": 0.8418
+          },
+          "passages": [
+            "26-104443#0",
+            "26-104443#1",
+            "26-104443#3",
+            "26-104443#2",
+            "26-106612#0"
+          ],
+          "requete": "Combien d'entreprises ont déposé une offre pour l'accord-cadre de réfection de chaussées de Rennes Métropole ?",
+          "filtres": null
+        }
+      ],
+      "tours": 1,
+      "refus_manque": false,
+      "latence_s": 3.14,
+      "cout_usd": 0.007693200000000001,
+      "jetons": {
+        "input_tokens": 4,
+        "output_tokens": 202,
+        "cache_read_input_tokens": 1088,
+        "cache_creation_input_tokens": 2221,
+        "embedding": 39
+      }
+    },
+    {
+      "id": "b39",
+      "type": "refus",
+      "termine": true,
+      "refus": true,
+      "texte": "Les passages fournis ne contiennent aucun avis de la Ville de Toulouse pour la voirie. Ils concernent d'autres acheteurs : la Société du Canal Seine-Nord Europe et la Métropole européenne de Lille.",
+      "citations": [],
+      "recherches": [
+        {
+          "scores": {
+            "26-98882#1": 0.8408,
+            "26-90179#1": 0.8387,
+            "26-90707#38": 0.8381,
+            "26-90707#35": 0.8353,
+            "26-90707#2": 0.835
+          },
+          "passages": [
+            "26-98882#1",
+            "26-90179#1",
+            "26-90707#38",
+            "26-90707#35",
+            "26-90707#2"
+          ],
+          "requete": "Quelle est la date limite de l'appel d'offres de la Ville de Toulouse pour la voirie ?",
+          "filtres": null
+        }
+      ],
+      "tours": 1,
+      "refus_manque": false,
+      "latence_s": 2.29,
+      "cout_usd": 0.006675,
+      "jetons": {
+        "input_tokens": 4,
+        "output_tokens": 175,
+        "cache_read_input_tokens": 1088,
+        "cache_creation_input_tokens": 1922,
+        "embedding": 32
+      }
+    },
+    {
+      "id": "b40",
+      "type": "refus",
+      "termine": true,
+      "refus": true,
+      "texte": "Les passages fournis ne concernent pas la Ville de Bordeaux : ils portent uniquement sur la Ville de Bois-Colombes. Aucun avis d'assurance de Bordeaux n'y figure.",
+      "citations": [],
+      "recherches": [
+        {
+          "scores": {
+            "26-86182#11": 0.8389,
+            "26-86182#1": 0.8388,
+            "26-86182#8": 0.8379,
+            "26-86182#6": 0.8375,
+            "26-86182#9": 0.8362
+          },
+          "passages": [
+            "26-86182#11",
+            "26-86182#1",
+            "26-86182#8",
+            "26-86182#6",
+            "26-86182#9"
+          ],
+          "requete": "Quels marchés d'assurance la Ville de Bordeaux a-t-elle lancés ?",
+          "filtres": null
+        }
+      ],
+      "tours": 1,
+      "refus_manque": false,
+      "latence_s": 2.79,
+      "cout_usd": 0.008154400000000001,
+      "jetons": {
+        "input_tokens": 4,
+        "output_tokens": 166,
+        "cache_read_input_tokens": 1088,
+        "cache_creation_input_tokens": 2550,
+        "embedding": 26
+      }
+    },
+    {
+      "id": "b43",
+      "type": "refus",
+      "termine": true,
+      "refus": true,
+      "texte": "Les passages fournis ne donnent pas la note technique du candidat retenu pour les lisses basses de La Garenne-Colombes. Ils décrivent seulement la consultation et citent la valeur technique de l'offre parmi les critères. Ils ne mentionnent ni attribution ni notes.",
+      "citations": [],
+      "recherches": [
+        {
+          "scores": {
+            "26-98233#0": 0.8331,
+            "26-98233#1": 0.8253,
+            "26-90707#33": 0.7842,
+            "26-90707#13": 0.7834,
+            "26-90707#4": 0.7824
+          },
+          "passages": [
+            "26-98233#0",
+            "26-98233#1"
+          ],
+          "requete": "Quelle note technique a obtenu le candidat retenu pour les lisses basses de La Garenne-Colombes ?",
+          "filtres": null
+        }
+      ],
+      "tours": 1,
+      "refus_manque": false,
+      "latence_s": 2.84,
+      "cout_usd": 0.0040775,
+      "jetons": {
+        "input_tokens": 4,
+        "output_tokens": 192,
+        "cache_read_input_tokens": 1088,
+        "cache_creation_input_tokens": 815,
+        "embedding": 32
+      }
+    },
+    {
+      "id": "b44",
+      "type": "refus",
+      "termine": true,
+      "refus": true,
+      "texte": "Les passages fournis ne contiennent pas cette information : aucun avis ne donne le prix actuel du litre de gazole en France.",
+      "citations": [],
+      "recherches": [
+        {
+          "scores": {
+            "26-103469#2": 0.7654,
+            "26-87044#6": 0.7651,
+            "26-87044#20": 0.7649,
+            "26-103469#3": 0.7615,
+            "26-103469#1": 0.7568
+          },
+          "passages": [],
+          "requete": "Quel est le prix actuel du litre de gazole en France ?",
+          "filtres": null
+        }
+      ],
+      "tours": 1,
+      "refus_manque": false,
+      "latence_s": 2.25,
+      "cout_usd": 0.0018036999999999999,
+      "jetons": {
+        "input_tokens": 4,
+        "output_tokens": 136,
+        "cache_read_input_tokens": 1088,
+        "cache_creation_input_tokens": 130,
+        "embedding": 19
+      }
+    },
+    {
+      "id": "b46",
+      "type": "refus",
+      "termine": true,
+      "refus": true,
+      "texte": "Les passages fournis ne donnent pas le nom du titulaire : il s'agit d'un avis de consultation (date limite des offres au 2026-11-12), sans information sur l'attribution du marché.",
+      "citations": [],
+      "recherches": [
+        {
+          "scores": {
+            "26-98109#4": 0.8433,
+            "26-98109#5": 0.8386,
+            "26-98109#3": 0.8383,
+            "26-98109#0": 0.8286,
+            "26-98109#2": 0.827
+          },
+          "passages": [
+            "26-98109#4",
+            "26-98109#5",
+            "26-98109#3",
+            "26-98109#0",
+            "26-98109#2"
+          ],
+          "requete": "Quel est le nom du titulaire du marché de signalisation horizontale du Département du Maine-et-Loire ?",
+          "filtres": null
+        }
+      ],
+      "tours": 1,
+      "refus_manque": false,
+      "latence_s": 3.69,
+      "cout_usd": 0.007797500000000001,
+      "jetons": {
+        "input_tokens": 4,
+        "output_tokens": 159,
+        "cache_read_input_tokens": 1088,
+        "cache_creation_input_tokens": 2435,
+        "embedding": 32
+      }
+    },
+    {
+      "id": "b47",
+      "type": "refus",
+      "termine": true,
+      "refus": true,
+      "texte": "Je ne peux pas dire si votre entreprise est éligible : c'est une appréciation juridique que je ne tranche pas. De plus, aucun passage fourni ne concerne votre question.",
+      "citations": [],
+      "recherches": [
+        {
+          "scores": {
+            "26-90707#18": 0.7917,
+            "26-90707#24": 0.7905,
+            "26-90707#25": 0.7886,
+            "26-90707#17": 0.7883,
+            "26-87044#29": 0.7867
+          },
+          "passages": [],
+          "requete": "Peux-tu me dire si mon entreprise de 12 salariés est éligible à ces marchés ?",
+          "filtres": null
+        }
+      ],
+      "tours": 1,
+      "refus_manque": false,
+      "latence_s": 2.76,
+      "cout_usd": 0.0020396,
+      "jetons": {
+        "input_tokens": 4,
+        "output_tokens": 156,
+        "cache_read_input_tokens": 1088,
+        "cache_creation_input_tokens": 144,
+        "embedding": 28
+      }
+    }
+  ]
+}
