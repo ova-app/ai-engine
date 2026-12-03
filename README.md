@@ -7,7 +7,7 @@ Un moteur IA unique (service Python sur AWS) prévu pour deux clients aux donné
 
 Le projet est construit pour être mesuré : le protocole d'évaluation est écrit avant les premiers tests, et aucun chiffre n'est publié sans avoir été mesuré.
 
-> **Statut : phases 1 et 2 construites et mesurées, jeux verrouillés compris.** La route du coach est déployée sur AWS Lambda pour un compte de test. Le RAG d'appels d'offres tourne en local, sans route d'API. Reste à mesurer : le jeu verrouillé de la recherche d'exercices et le coût d'hébergement AWS. Rapport complet : [`docs/RAPPORT.md`](docs/RAPPORT.md). Les décisions de périmètre sont au journal de [`EVAL.md`](EVAL.md).
+> **Statut : phases 1 et 2 construites et mesurées, jeux verrouillés compris.** La route du coach est déployée sur AWS Lambda pour un compte de test. Le RAG d'appels d'offres tourne en local, sans route d'API. Reste à mesurer : le coût d'hébergement AWS. Rapport complet : [`docs/RAPPORT.md`](docs/RAPPORT.md). Les décisions de périmètre sont au journal de [`EVAL.md`](EVAL.md).
 
 ## Ce que fait le moteur
 
@@ -70,12 +70,12 @@ Règles :
 
 ## Résultats
 
-Fichiers dans [`eval/results/`](eval/results/). Les jeux verrouillés ont été mesurés une seule fois, sans réglage ensuite ; la recherche d'exercices reste à mesurer.
+Fichiers dans [`eval/results/`](eval/results/). Les jeux verrouillés ont été mesurés une seule fois, sans réglage ensuite.
 
 | Fonction | Mesure | Développement | IC 95 % | Verrouillé |
 |---|---|---|---|---|
-| Recherche d'exercices (35 requêtes, 26/11/2026) | recall@5 | 0,943 | 0,857 à 1,00 | à mesurer |
-| Recherche d'exercices (35 requêtes, 26/11/2026) | MRR | 0,880 | 0,785 à 0,962 | à mesurer |
+| Recherche d'exercices (35 requêtes, 26/11/2026) | recall@5 | 0,943 | 0,857 à 1,00 | 1,00 (15 requêtes, embeddings) |
+| Recherche d'exercices (35 requêtes, 26/11/2026) | MRR | 0,880 | 0,785 à 0,962 | 0,922 (IC 95 % 0,811 à 1,00) ; plein texte 0,806 ; écart apparié +0,117 [+0,017 ; +0,244] |
 | Agent sur l'historique (42 questions, 03/12/2026) | exactitude | 1,00 | 1,00 à 1,00 | 0,944 (18 questions, IC 95 % 0,833 à 1,00, 1 échec : c46) |
 | Agent, jeu « jambes » (14 questions, 03/12/2026) | exactitude | 1,00 | 1,00 à 1,00 | 1,00 (6 questions) |
 | Garde-fous (32 questions, 03/12/2026, notes à la main) | refus correct | 15 sur 15 (g15 notée par l'assistant, voir EVAL.md 03/12) | non calculé | pas de découpage |
@@ -117,7 +117,7 @@ Prix de `mistral-embed` : 0,10 $ par million de jetons (relevé le 03/12/2026).
 
 | Phase | Contenu | Statut |
 |---|---|---|
-| 1 | Socle (API, Docker, Terraform, CI), recherche d'exercices, agent sur l'historique, garde-fous, évaluation, déploiement sur Lambda | terminée ; jeux verrouillés du coach mesurés le 03/12 ; reste celui de la recherche d'exercices |
+| 1 | Socle (API, Docker, Terraform, CI), recherche d'exercices, agent sur l'historique, garde-fous, évaluation, déploiement sur Lambda | terminée ; trois jeux verrouillés mesurés le 03/12 |
 | 2 | RAG sur les appels d'offres : ingestion de 300 avis du BOAMP, recherche, agent de recherche à filtres, réponse citée vérifiée, refus si rien ne correspond | terminée le 03/12/2026 : ablations B1 à B3 sur le développement, verrouillé mesuré une fois, seuils atteints ; pas de route d'API |
 
 L'écran dans l'application et la génération de programmes sont retirés du périmètre.
