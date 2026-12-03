@@ -44,10 +44,10 @@ Compte des livrables prévus par le README et `EVAL.md`. C'est un décompte, pas
 | Agent RAG cité, refus, ablations B2 et B3 | fait |
 | Mesure unique du verrouillé RAG et relecture à la main | fait |
 | Documentation et cours | fait |
-| Coût mensuel de l'hébergement AWS | à mesurer (lecture de la facture) |
+| Coût mensuel de l'hébergement AWS | fait : 0,00 $ facturé |
 | Mesure unique du verrouillé de la recherche d'exercices (15 requêtes) | fait |
 
-**13 livrables sur 14, soit environ 93 %.** Le reste est la lecture de la facture AWS. Hors plan, pour un vrai client B, il manquerait aussi une route d'API pour le RAG et une base distante. Aujourd'hui, le RAG tourne en local.
+**14 livrables sur 14.** Il ne reste plus de mesure prévue. Hors plan, pour un vrai client B, il manquerait aussi une route d'API pour le RAG et une base distante. Aujourd'hui, le RAG tourne en local.
 
 ## 3. Méthode d'évaluation
 
@@ -248,7 +248,7 @@ Lecture :
 | Ingestion du corpus (1 061 passages) | 0,0369 $ | 368 952 jetons facturés |
 | Mesures de la phase 2, Anthropic | 0,99 $ | essai, dev, B3, B2, verrouillé |
 | Mesures de la phase 2, Mistral | 0,0374 $ (373 686 jetons) | ingestion, B1, requêtes |
-| Hébergement AWS par mois | à mesurer | facture AWS |
+| Hébergement AWS | 0,00 $ facturé (01/11 au 03/12/2026, trafic de test ; 01 au 03/12 estimé) | Cost Explorer |
 
 Tarifs utilisés : `claude-sonnet-5-5` à 2 $ par million de jetons en entrée et 10 $ en sortie (cache : 0,10 $ en lecture, 2,50 $ en écriture) ; `mistral-embed` à 0,10 $ par million de jetons.
 
@@ -276,9 +276,8 @@ Le coût mesuré est optimiste pour un vrai utilisateur : les questions des jeux
 
 ## 10. Suite possible
 
-1. Relever le coût mensuel AWS sur la facture.
-2. Choisir entre agent et recherche directe pour le RAG. Sur le développement, la recherche directe fait aussi bien, plus vite.
-3. Pour un vrai client B : une route `POST /rag/question`, une base distante et un jeu de questions écrit par quelqu'un qui n'a pas vu le corpus.
+1. Choisir entre agent et recherche directe pour le RAG. Sur le développement, la recherche directe fait aussi bien, plus vite.
+2. Pour un vrai client B : une route `POST /rag/question`, une base distante et un jeu de questions écrit par quelqu'un qui n'a pas vu le corpus.
 
 ## 11. Chronologie
 

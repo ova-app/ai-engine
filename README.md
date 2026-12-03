@@ -7,7 +7,7 @@ Un moteur IA unique (service Python sur AWS) prévu pour deux clients aux donné
 
 Le projet est construit pour être mesuré : le protocole d'évaluation est écrit avant les premiers tests, et aucun chiffre n'est publié sans avoir été mesuré.
 
-> **Statut : phases 1 et 2 construites et mesurées, jeux verrouillés compris.** La route du coach est déployée sur AWS Lambda pour un compte de test. Le RAG d'appels d'offres tourne en local, sans route d'API. Reste à mesurer : le coût d'hébergement AWS. Rapport complet : [`docs/RAPPORT.md`](docs/RAPPORT.md). Les décisions de périmètre sont au journal de [`EVAL.md`](EVAL.md).
+> **Statut : phases 1 et 2 construites et mesurées, jeux verrouillés compris.** La route du coach est déployée sur AWS Lambda pour un compte de test. Le RAG d'appels d'offres tourne en local, sans route d'API. Le coût d'hébergement AWS relevé est nul. Rapport complet : [`docs/RAPPORT.md`](docs/RAPPORT.md). Les décisions de périmètre sont au journal de [`EVAL.md`](EVAL.md).
 
 ## Ce que fait le moteur
 
@@ -109,7 +109,7 @@ Modèle du coach : `claude-sonnet-5-5`, effort `low`, avec un point de cache sur
 | Agent RAG, latence médiane / 95e centile (même mesure) | 4,56 s / 5,70 s |
 | RAG sans agent, par question (développement, 34 questions) | 0,00783 $ |
 | Embedding du corpus BOAMP (1 061 passages, 368 952 jetons) | 0,0369 $ |
-| Hébergement AWS | à mesurer |
+| Hébergement AWS (Cost Explorer, 01/11 au 03/12/2026) | 0,00 $ facturé (usage de test) |
 
 Prix de `mistral-embed` : 0,10 $ par million de jetons (relevé le 03/12/2026).
 
