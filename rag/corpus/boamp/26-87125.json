@@ -1,0 +1,53 @@
+{
+ "code_departement": [
+  "35"
+ ],
+ "datelimitereponse": "2026-10-15T14:00:00+00:00",
+ "dateparution": "2026-09-10",
+ "descripteur_libelle": [
+  "Assurance"
+ ],
+ "idweb": "26-87125",
+ "nomacheteur": "COMMUNAUTE DE COMMUNES VAL D&#039;ILLE-AUBIGNE",
+ "objet": "PRESTRATIONS DE SERVICES D'ASSURANCE COMMUNAUTE DE COMMUNES VAL D'ILLE-AUBIGNE",
+ "procedure_libelle": "Procédure Ouverte",
+ "secteur": "Assurance",
+ "sections": [
+  {
+   "section": "Objet du marché",
+   "texte": "PRESTRATIONS DE SERVICES D'ASSURANCE COMMUNAUTE DE COMMUNES VAL D'ILLE-AUBIGNE"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Le marché concerne la souscription et la gestion de contrats d'assurances couvrant les risques spécifiés ci-après, par la voie d'une procédure d'appel d'offres en application des articles R2161-1 à R2161-5 du code de la commande publique : - LOT n°1 -DOMMAGES AUX BIENS (CPV n° 66515200-5) - LOT n°2 - RESPONSABILITE CIVILE (CPV n° 66516000-0) - LOT n°3 - PARC AUTOMOBILE (CPV n° 66514110-0)"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "voir documents de la consultation"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "LOT 1 - DOMMAGES AUX BIENS"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Prestations de services d'assurances à destination de la communautés de communes Val d'Ille-Aubigné"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "RESPONSABILITE CIVILE"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Prestations de services d'assurances à destination de la communauté de communes Val d'Ille-Aubigné"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "ASSURANCE PARC AUTOMOBILE"
+  }
+ ],
+ "type_marche": [
+  "SERVICES"
+ ],
+ "url_avis": "https://www.boamp.fr/pages/avis/?q=idweb:26-87125"
+}

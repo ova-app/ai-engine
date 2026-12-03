@@ -1,0 +1,53 @@
+{
+ "code_departement": [
+  "94"
+ ],
+ "datelimitereponse": "2026-10-07T10:00:00+00:00",
+ "dateparution": "2026-09-04",
+ "descripteur_libelle": [
+  "Assurance"
+ ],
+ "idweb": "26-85427",
+ "nomacheteur": "GCSMS - LES EHPAD PUBLICS DU VAL DE MARNE",
+ "objet": "Marché de services d'assurance",
+ "procedure_libelle": "Procédure Ouverte",
+ "secteur": "Assurance",
+ "sections": [
+  {
+   "section": "Objet du marché",
+   "texte": "Marché de services d'assurance"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Souscription des contrats d'assurance du GCSMS EHPAD PUBLIC DU VAL DE MARNE et de ses Etablissements membres"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Lot 1 : Assurances Responsabilité Civile"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Lot 2 : Défense Pénale des agents et Protection Juridique de l'Etablissement"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Lot 3 : Assurance Dommages Aux Biens"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Lot 4 : Assurance Automobile et auto-mission Collaborateurs"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Lot 5 : Risques statutaires du Personnel CNRACL"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Lot 6 : Cyber Risques"
+  }
+ ],
+ "type_marche": [
+  "SERVICES"
+ ],
+ "url_avis": "https://www.boamp.fr/pages/avis/?q=idweb:26-85427"
+}

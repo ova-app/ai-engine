@@ -1,0 +1,54 @@
+{
+ "code_departement": [
+  "82"
+ ],
+ "datelimitereponse": "2026-11-10T11:00:00+00:00",
+ "dateparution": "2026-10-07",
+ "descripteur_libelle": [
+  "Voirie",
+  "Voirie et réseaux divers"
+ ],
+ "idweb": "26-96418",
+ "nomacheteur": "COMMUNAUTE DE COMMUNES GRAND SUD TARN-ET-GARONNE",
+ "objet": "Fourniture de matériaux pour l'entretien des voies de la compétence de la Communauté de communes Grand Sud Tarn et Garonne",
+ "procedure_libelle": "Procédure Ouverte",
+ "secteur": "Voirie",
+ "sections": [
+  {
+   "section": "Objet du marché",
+   "texte": "Fourniture de matériaux pour l'entretien des voies de la compétence de la Communauté de communes Grand Sud Tarn et Garonne"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Accord cadre à bons de commande composé de 4 lots avec quantités maximum annuelles"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Accord cadre à bons de commande avec quantités maximum annuelles"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "&quot;cf. Le Greffe du TA à l'adresse ci-dessus&quot;"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Fourniture d'émulsion de bitume"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Fourniture et transport de graviers de Garonne concassés lavés 2/6, 4/6, 6/10 et 0/20"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Fourniture de grave émulsion de reprofilage"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Fourniture d'enrobés coulés à froid"
+  }
+ ],
+ "type_marche": [
+  "FOURNITURES"
+ ],
+ "url_avis": "https://www.boamp.fr/pages/avis/?q=idweb:26-96418"
+}

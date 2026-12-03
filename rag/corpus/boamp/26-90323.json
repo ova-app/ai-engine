@@ -1,0 +1,65 @@
+{
+ "code_departement": [
+  "95"
+ ],
+ "datelimitereponse": "2026-10-19T10:00:00+00:00",
+ "dateparution": "2026-09-19",
+ "descripteur_libelle": [
+  "Assurance"
+ ],
+ "idweb": "26-90323",
+ "nomacheteur": "Ville de Saint Leu la Forêt",
+ "objet": "Marché de services d'assurances pour la commune de Saint-Leu-la-Forêt et son CCAS",
+ "procedure_libelle": "Procédure Ouverte",
+ "secteur": "Assurance",
+ "sections": [
+  {
+   "section": "Objet du marché",
+   "texte": "Marché de services d'assurances pour la commune de Saint-Leu-la-Forêt et son CCAS"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Marché d'appel d'offres ouvert, passé en application des articles L.2124-1, L.2124-2 et R.2124-1, R.2124-2, R.2161-2 à R.2161-5 et L.2113-6 à L. 2113-8 du Code de la Commande Publique. Le marché fait l'objet d'un allotissement selon les modalités des articles L.2113-10, L.2113.-11 et R.2113-1 à R.2113.3 du Code de la Commande Publique. L'adjonction de variantes libres n'est pas autorisée. Néanmoins, les réserves, observations, exclusions éventuelles du candidat seront acceptées et notées conformément aux critères de notation définis à l'article 8 du présent règlement de consultation"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "L'ensemble des renseignements complémentaires se trouve dans le règlement de la consultation"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Pour obtenir des renseignements relatifs à l'introduction des recours, les candidats devront s'adresser à : Direction des Affaires Juridiques - Cellule des marchés publics 52 Rue du Général Leclerc 95320 SAINT LEU LA FORET Auprès de la direction des affaires juridiques Téléphone : 01.30.40.22.00 Courriel : commandepublique@saint-leu-la-foret.fr"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Assurance de dommages aux biens et des risques annexes"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Classification CPV : Objet principal : 66515000-03"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Marché d'assurance - Dommages aux Biens L'ensemble du territoire saint loupien est concerné Toutes les infrastructures et bâtiments sont visés dans cet appel d'offres"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Assurance des responsabilités et des risques annexes"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Classification CPV : Objet principal : 66516000-0"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Assurance de la protection juridique de la collectivité et des agents élus"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Classification CPV : Objet principal : 66513100-0"
+  }
+ ],
+ "type_marche": [
+  "SERVICES"
+ ],
+ "url_avis": "https://www.boamp.fr/pages/avis/?q=idweb:26-90323"
+}

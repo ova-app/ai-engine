@@ -1,0 +1,70 @@
+{
+ "code_departement": [
+  "68",
+  "67"
+ ],
+ "datelimitereponse": "2026-10-26T09:00:00+00:00",
+ "dateparution": "2026-09-18",
+ "descripteur_libelle": [
+  "Assurance"
+ ],
+ "idweb": "26-89863",
+ "nomacheteur": "Cté Cnes de Ribeauvillé",
+ "objet": "Souscription de différents contrats d'assurances au profit de la COMMUNAUTÉ DE COMMUNES PAYS DE RIBEAUVILLÉ",
+ "procedure_libelle": "Procédure Ouverte",
+ "secteur": "Assurance",
+ "sections": [
+  {
+   "section": "Objet du marché",
+   "texte": "Souscription de différents contrats d'assurances au profit de la COMMUNAUTÉ DE COMMUNES PAYS DE RIBEAUVILLÉ"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Description des prestations : - Lot nº1 Dommages aux biens - Lot nº2 Responsabilité civile - Lot nº3 Véhicules à moteur - Lot nº4 Protection juridique - Lot nº5 Protection fonctionnelle - Lot nº6 Risques statutaires"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "La prestation est réservée à une profession déterminée. Référence des dispositions législatives, réglementaires ou administratives applicables : Le marché est réservé aux entreprises d'assurances et personnes habilitées à présenter des opérations d'assurance en vertu des articles L.310-1 et suivants, L.500, L.500-1 et L.511-1 et suivants du Code des assurances ou équivalent pour les candidats européens."
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "assurance des dommages aux biens et des risques annexes"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Responsabilité civile"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "assurance des responsabilités et des risques annexes"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "assurance des véhicules à moteur et des risques annexes"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Protection juridique"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "assurance de la protection juridique de la collectivité"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Protection fonctionnelle"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "assurance de la protection fonctionnelle des agents et des élus"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "assurance des prestations statutaires"
+  }
+ ],
+ "type_marche": [
+  "SERVICES"
+ ],
+ "url_avis": "https://www.boamp.fr/pages/avis/?q=idweb:26-89863"
+}

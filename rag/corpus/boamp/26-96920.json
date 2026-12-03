@@ -1,0 +1,45 @@
+{
+ "code_departement": [
+  "29"
+ ],
+ "datelimitereponse": "2026-11-12T10:00:00+00:00",
+ "dateparution": "2026-10-08",
+ "descripteur_libelle": [
+  "Voirie"
+ ],
+ "idweb": "26-96920",
+ "nomacheteur": "Département du Finistère",
+ "objet": "Accord-cadre de travaux d'enrobés à l'Emulsion",
+ "procedure_libelle": "Procédure Ouverte",
+ "secteur": "Voirie",
+ "sections": [
+  {
+   "section": "Objet du marché",
+   "texte": "Accord-cadre de travaux d'enrobés à l'Emulsion"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Cette consultation concerne les travaux d'entretien relevant du programme annuel de renouvellement ou de renforcement de chaussées des voiries départementales à l'exception de techniques innovantes ou matériels ne pouvant être exécutés dans le cadre de ce contrat."
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Valeur technique - Sous-critères: \"pertinence de l'équipe dédiée au marché\" valant pour 10% de la note finale - \"capacité de production des enrobés à l'émulsion\" valant pour 10% de la note finale - \"pertinence de la méthodologie sur un chantier type\" valant pour 20% de la note finale"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Performances en matière de protection de l'environnement - Sous-critères: \"indicateur \"tonne kilomètre\"\" valant pour 10% de la note finale - \"indicateur \"émission des GES\"\" valant pour 10% de la note finale - \"indicateur d'agrégats d'enrobé (% AE)\" valant pour 10% de la note finale"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "voir documents de la consultation"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "D'autre part le nombre maximal de participants a été saisi à titre informatif, car il n'y a pas de nombre limité dans notre accord-cadre"
+  }
+ ],
+ "type_marche": [
+  "TRAVAUX"
+ ],
+ "url_avis": "https://www.boamp.fr/pages/avis/?q=idweb:26-96920"
+}

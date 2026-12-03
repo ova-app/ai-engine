@@ -1,0 +1,45 @@
+{
+ "code_departement": [
+  "74"
+ ],
+ "datelimitereponse": "2026-10-23T15:00:00+00:00",
+ "dateparution": "2026-09-06",
+ "descripteur_libelle": [
+  "Assurance"
+ ],
+ "idweb": "26-86094",
+ "nomacheteur": "Commune d'ARACHES LA FRASSE",
+ "objet": "Prestations de services d'assurances  - prestations complémentaires santé",
+ "procedure_libelle": "Procédure Ouverte",
+ "secteur": "Assurance",
+ "sections": [
+  {
+   "section": "Objet du marché",
+   "texte": "Prestations de services d'assurances - prestations complémentaires santé"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "La présente consultation est organisée en vue de choisir le (ou les) intermédiaires (s) d'assurance et le (ou les) assureurs, dans le cadre de l'application des dispositions du code de la Commande Publique et pour ce qui concerne les prestations d'assurance du secteur public. Le présent marché comporte 2 lots : 1er lot : Protection sociale complémentaire - Prévoyance - CPV : 66512000-2 (Services d'assurances accidents et maladie) 2ème lot : Protection sociale complémentaire - Santé - CPV : 66512000-4 (Service d'assurance maladie)"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Mairie d'Araches-la-Frasse"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Services d'assurances accidents et maladie"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Les garanties optionnelles ne font pas partie de l'offre de base. Leur chiffrage est demandé au candidat à titre optionnel ou complémentaire selon les modalités précisées à l'Acte d'Engagement, afin d'offrir une couverture étendue aux agents qui le souhaitent"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Service d'assurance maladie"
+  }
+ ],
+ "type_marche": [
+  "SERVICES"
+ ],
+ "url_avis": "https://www.boamp.fr/pages/avis/?q=idweb:26-86094"
+}

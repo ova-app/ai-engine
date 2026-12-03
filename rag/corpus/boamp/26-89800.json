@@ -1,0 +1,53 @@
+{
+ "code_departement": [
+  "65"
+ ],
+ "datelimitereponse": "2026-09-25T10:00:00+00:00",
+ "dateparution": "2026-09-18",
+ "descripteur_libelle": [
+  "Assurance"
+ ],
+ "idweb": "26-89800",
+ "nomacheteur": "Mairie de Tarbes",
+ "objet": "PRESTATION DE SERVICE D'ASSURANCE",
+ "procedure_libelle": "Procédure Ouverte",
+ "secteur": "Assurance",
+ "sections": [
+  {
+   "section": "Objet du marché",
+   "texte": "PRESTATION DE SERVICE D'ASSURANCE"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Consultation lancée par un groupement de commandes. Chaque lot fera l'objet d'une attribution séparée. Les prestations sont réglées par des prix forfaitaires"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Cf. le greffe du Tribunal administratif à l'adresse ci-dessus"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Responsabilité civile générale"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Protection juridique et défense pénale des élus et des agents"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Flotte automobiles et auto-missions"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Tous risques expositions"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Garantie des accidents corporels"
+  }
+ ],
+ "type_marche": [
+  "SERVICES"
+ ],
+ "url_avis": "https://www.boamp.fr/pages/avis/?q=idweb:26-89800"
+}

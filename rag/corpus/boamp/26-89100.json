@@ -1,0 +1,77 @@
+{
+ "code_departement": [
+  "10"
+ ],
+ "datelimitereponse": "2026-10-22T11:00:00+00:00",
+ "dateparution": "2026-09-16",
+ "descripteur_libelle": [
+  "Assurance"
+ ],
+ "idweb": "26-89100",
+ "nomacheteur": "Communauté de Communes Forêts, Lacs, Terres en Champagne",
+ "objet": "Prestation de services d'assurance-.",
+ "procedure_libelle": "Procédure Ouverte",
+ "secteur": "Assurance",
+ "sections": [
+  {
+   "section": "Objet du marché",
+   "texte": "Prestation de services d'assurance-."
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Consultation pour la souscription des contrats d'assurances"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Tout document justifiant de la capacité économique et financière ainsi que des capacités techniques et professionnelles"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Se reporter au règlement de la consultation"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Responsabilité civile"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Assurance responsabilité civile"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Protection fonctionnelle"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Assurance protection fonctionnelle"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Protection juridique"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Assurance protection juridique"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Assurance automobile"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Assurance dommages aux biens"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Assurance risques statutaires"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Assurance cyber-risques"
+  }
+ ],
+ "type_marche": [
+  "SERVICES"
+ ],
+ "url_avis": "https://www.boamp.fr/pages/avis/?q=idweb:26-89100"
+}

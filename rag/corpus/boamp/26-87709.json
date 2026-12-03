@@ -1,0 +1,61 @@
+{
+ "code_departement": [
+  "82"
+ ],
+ "datelimitereponse": "2026-10-16T10:00:00+00:00",
+ "dateparution": "2026-09-11",
+ "descripteur_libelle": [
+  "Assurance"
+ ],
+ "idweb": "26-87709",
+ "nomacheteur": "Commune de Moissac",
+ "objet": "SERVICES D'ASSURANCES POUR LA COMMUNE ET LE CCAS DE MOISSAC",
+ "procedure_libelle": "Procédure Ouverte",
+ "secteur": "Assurance",
+ "sections": [
+  {
+   "section": "Objet du marché",
+   "texte": "SERVICES D'ASSURANCES POUR LA COMMUNE ET LE CCAS DE MOISSAC"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Chaque lot fera l'objet d'une attribution séparée. Les prestations sont réglées par des prix forfaitaires"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "L'exécution des prestations débute à compter de la date fixée par le contrat.<br/>Aucune clause de garantie financière prévue.<br/>Aucune avance prévue.<br/>Les prix sont révisables.<br/>Le paiement des prestations se fera dans le respect du délai global de paiement applicable à l'acheteur.<br/>"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "assurance des dommages aux biens et des risques annexes"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "mairie 82200 Moissac"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "assurance des responsabilités et des risques annexes"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "assurance des véhicules à moteur et des risques annexes"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "assurance de la protection juridique de la collectivité"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "assurance des prestations statutaires"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "assurance tous risques expositions - musée"
+  }
+ ],
+ "type_marche": [
+  "SERVICES"
+ ],
+ "url_avis": "https://www.boamp.fr/pages/avis/?q=idweb:26-87709"
+}

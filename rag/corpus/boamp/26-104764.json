@@ -1,0 +1,42 @@
+{
+ "code_departement": [
+  "972"
+ ],
+ "datelimitereponse": "2026-11-27T16:00:00+00:00",
+ "dateparution": "2026-10-29",
+ "descripteur_libelle": [
+  "Maîtrise d'oeuvre",
+  "Voirie"
+ ],
+ "idweb": "26-104764",
+ "nomacheteur": "Commune de Basse - Pointe",
+ "objet": "Mission de maîtrise d'oeuvre pour la réalisation de la voirie du groupe scolaire et des exploitations agricoles limitrophes",
+ "procedure_libelle": "Procédure Ouverte",
+ "secteur": "Voirie",
+ "sections": [
+  {
+   "section": "Objet du marché",
+   "texte": "Mission de maîtrise d'oeuvre pour la réalisation de la voirie du groupe scolaire et des exploitations agricoles limitrophes"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "La mission de maîtrise d'oeuvre comprendra : le PRO/DCE, l'ACT, l'EXE, le VISA, la DET, l'AOR et le DOE."
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Le maître d'ouvrage communique au maître d'oeuvre toutes les informations et pièces dont il est destinataire et dont la connaissance est utile au maître d'oeuvre pour l'exécution de sont marché. Le maître d'oeuvre est tenu au secret professionnel et doit fournir les comptes-rendus dans les 03 jours qui suivent la réunion."
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Un délai de 11 jours entre la date d'envoi de la notification au candidat non retenu et la date de signature du marché doit être respecté. Ce délai est de 16 jours si l'information a été transmise par courrier papier."
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Le maître d'oeuvre devra accomplir les missions de PRO/DCE, d'ACT, d'EXE, VISA, de DET, d'AOR et du DOE"
+  }
+ ],
+ "type_marche": [
+  "SERVICES"
+ ],
+ "url_avis": "https://www.boamp.fr/pages/avis/?q=idweb:26-104764"
+}

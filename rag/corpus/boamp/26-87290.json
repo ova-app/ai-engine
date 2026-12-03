@@ -1,0 +1,77 @@
+{
+ "code_departement": [
+  "31"
+ ],
+ "datelimitereponse": "2026-10-23T10:00:00+00:00",
+ "dateparution": "2026-09-10",
+ "descripteur_libelle": [
+  "Assurance"
+ ],
+ "idweb": "26-87290",
+ "nomacheteur": "Mairie de Saint Alban",
+ "objet": "Souscription des marchés d'assurance",
+ "procedure_libelle": "Procédure Ouverte",
+ "secteur": "Assurance",
+ "sections": [
+  {
+   "section": "Objet du marché",
+   "texte": "Souscription des marchés d'assurance"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "La présente consultation a pour objet la souscription des marchés d'assurance. Celle-ci est divisé en 4 lots distincts : - Lot 1 : Risques Automobiles ; - Lot 2 : Risques de Dommages aux Biens ; - Lot 3 : Risques de Responsabilités ; - Lot 4 : Protection Juridique et Protection Fonctionnelle."
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Ce critère est apprécié en considérant que le candidat le moins disant se voit attribuer la note maximale. Le reste de la notation se fait sur la base d'une règle de 3 avec pour référence le tarif le moins élevé : note = (offre du moins disant/offre du candidat) X 100. Ce critère noté sur 100 points est pondéré à 40%. Soit un nombre de points égal à : (note sur 100) x 40 / 100."
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Lots 1 et 4 : 50% La note maximale est attribuée au candidat qui aura repris le C.C.T.P. dans son intégralité. Si le candidat a émis des réserves, ce critère sera apprécié en fonction du nombre de réserves émises par le candidat et de l'importance des réserves par rapport aux besoins du pouvoir adjudicateur. Les offres les plus éloignées des dispositions du C.C.T.P. auront les notes les plus basses. Ce critère noté sur 100 points est pondéré à 50%. Soit un nombre de points égal à : (note sur 100) x 50 / 100."
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Conditions d'exécution"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Ce critère sera apprécié au regard des informations transmises par le candidat sur la gestion du contrat ou des sinistres (délais, accompagnement de l'assuré, etc.). Ce critère noté sur 100 points est pondéré à 5%. Soit un nombre de points égal à : (note sur 100) x 5 / 100."
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Ce critère sera apprécié au regard des informations transmises par le candidat sur le questionnaire Critère environnemental en annexe du règlement de consultation Ce critère est évalué selon la pertinence de la réponse eu égard aux questions posées. La note maximale est sur 100 points répartie à proportion égale entre les différents membres du groupement, le cas échéant. Ce critère noté sur 100 points est pondéré à 5%. Soit un nombre de points égal à : (note sur 100) x 5 / 100."
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Mairie de Saint-Alban (Adresse : Square Georges Brassens, 31140 SAINT-ALBAN)"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Lots 2 et 3 : 50% se décomposant en deux sous critères : - Les capitaux : 20% - Les garanties : 30% La note maximale est attribuée au candidat qui aura repris le C.C.T.P. dans son intégralité. Si le candidat a émis des réserves, ce critère sera apprécié en fonction du nombre de réserves émises par le candidat et de l'importance des réserves par rapport aux besoins du pouvoir adjudicateur. Les offres les plus éloignées des dispositions du C.C.T.P. auront les notes les plus basses. Ce critère noté sur 100 points est pondéré à 50%. Soit un nombre de points égal à : (note sur 100) x 50 / 100."
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Ce critère sera apprécié au regard des informations transmises par le candidat sur le questionnaire Critère environnemental en annexe du règlement de consultation Ce critère est évalué selon la pertinence de la réponse eu égard aux questions posées. La note maximale est sur 100 points répartie à proportion égale entre les différents membres du groupement, le cas échéant. Ce critère noté sur 100 points est pondéré à 5% Soit un nombre de points égal à : (note sur 100) x 5 / 100"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Risques de dommages aux biens"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Risques de Responsabilités"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Condition d'exécution"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Protection Juridique et Protection Fonctionnelle"
+  }
+ ],
+ "type_marche": [
+  "SERVICES"
+ ],
+ "url_avis": "https://www.boamp.fr/pages/avis/?q=idweb:26-87290"
+}

@@ -1,0 +1,58 @@
+{
+ "code_departement": [
+  "29",
+  "56"
+ ],
+ "datelimitereponse": "2026-10-08T10:00:00+00:00",
+ "dateparution": "2026-09-06",
+ "descripteur_libelle": [
+  "Assurance"
+ ],
+ "idweb": "26-85930",
+ "nomacheteur": "GCSMS COMETE BRETAGNE",
+ "objet": "Marché d'assurances pour les membres du GCSMS COMETE BRETAGNE",
+ "procedure_libelle": "Procédure Ouverte",
+ "secteur": "Assurance",
+ "sections": [
+  {
+   "section": "Objet du marché",
+   "texte": "Marché d'assurances pour les membres du GCSMS COMETE BRETAGNE"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Le présent marché a pour objet le renouvellement des contrats d'assurance de 12 Etablissements membres du GCSMS COMETE BRETAGNE"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Lot 1. Assurances Responsabilité Civile"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Services d'assurance"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Lot 2. Défense Pénale des agents et Protection Juridique de l'Etablissement"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Lot 3. Assurance Dommages Aux Biens"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Lot 4. Assurance Automobile et auto-mission Collaborateurs"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Lot 5. Risques statutaires du Personnel CNRACL"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Lot 6. Cyber Risques"
+  }
+ ],
+ "type_marche": [
+  "SERVICES"
+ ],
+ "url_avis": "https://www.boamp.fr/pages/avis/?q=idweb:26-85930"
+}

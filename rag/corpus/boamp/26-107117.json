@@ -1,0 +1,76 @@
+{
+ "code_departement": [
+  "87"
+ ],
+ "datelimitereponse": null,
+ "dateparution": "2026-11-05",
+ "descripteur_libelle": [
+  "Voirie",
+  "Transport",
+  "Assainissement",
+  "Signalisation"
+ ],
+ "idweb": "26-107117",
+ "nomacheteur": "LIMOGES METROPOLE - Communauté urbaine",
+ "objet": "Réalisation de l’opération Moovéo sur le territoire de Limoges Métropole",
+ "procedure_libelle": "Procédure Négociée",
+ "secteur": "Voirie",
+ "sections": [
+  {
+   "section": "Objet du marché",
+   "texte": "Réalisation de l’opération Moovéo sur le territoire de Limoges Métropole"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Réalisation de l’opération Moovéo sur le territoire de Limoges Métropole Les travaux comprennent notamment la réalisation d’aménagements de voirie, de réseaux humides et secs, de gestion intégrée des eaux pluviales, de signalisation lumineuse de trafic, d’éclairage public, d’espaces verts, d’équipements liés au BHNS ainsi que, selon les lots concernés, des travaux de confortement de cavités."
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Limoges Métropole agit en tant qu’opérateur de réseau destiné à fournir un service public dans le domaine du transport au sens de l’article L.1212-3 4° du Code de la Commande Publique (CCP). Il s’agit donc d’une entité adjudicatrice au sens de l’article L.1212-1 1°du CCP."
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "voir documents de la consultation"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "VOIRIE ET RESEAUX SECS – SECTEUR 1"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Conformément à l’article R.2122-7 du code de la commande publique, l’acheteur public se réserve la possibilité de confier au titulaire du marché la réalisation de prestations similaires à celles décrites au CCTP, dans le cadre d’une (ou plusieurs) procédure(s) négociée(s) sans publicité ni mise en concurrence"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "VOIRIE ET RESEAUX SECS – SECTEUR 2"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "ASSAINISSEMENT / AEP – SECTEUR 1"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "ASSAINISSEMENT / AEP – SECTEUR 2"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "ESPACES VERTS – SECTEUR 1"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "ESPACES VERTS – SECTEUR 2"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "SIGNALISATION LUMINEUSE TRICOLORE (SLT) – TOUS SECTEURS"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "CONFORTEMENT DE CAVITES – TOUS SECTEURS"
+  }
+ ],
+ "type_marche": [
+  "TRAVAUX"
+ ],
+ "url_avis": "https://www.boamp.fr/pages/avis/?q=idweb:26-107117"
+}

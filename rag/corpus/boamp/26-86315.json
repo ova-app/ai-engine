@@ -1,0 +1,45 @@
+{
+ "code_departement": [
+  "13"
+ ],
+ "datelimitereponse": "2026-10-06T14:00:00+00:00",
+ "dateparution": "2026-09-06",
+ "descripteur_libelle": [
+  "Assurance"
+ ],
+ "idweb": "26-86315",
+ "nomacheteur": "Ville de Marseille",
+ "objet": "Contrats d'assurance de la Ville de Marseille - 3 lots",
+ "procedure_libelle": "Procédure Ouverte",
+ "secteur": "Assurance",
+ "sections": [
+  {
+   "section": "Objet du marché",
+   "texte": "Contrats d'assurance de la Ville de Marseille - 3 lots"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "L'ensemble des prestations est réparti en 3 lots traités par marchés séparés et définis comme suit : - lot n°1 : Assurances « Responsabilité Civile Générale » Première ligne, - lot n°2 : Assurances « Responsabilité Civile Générale » Deuxième ligne, - lot n°3 : Assurances « Protection Juridique / Protection Fonctionnelle des élus »."
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "voir documents de la consultation"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Assurances « Responsabilité Civile Générale » Première ligne"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "- Lot n°2 : Assurances « Responsabilité Civile Générale » Deuxième ligne :"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Lot n°3 : Assurances «Protection Fonctionnelle / Protection Juridique des élus »"
+  }
+ ],
+ "type_marche": [
+  "SERVICES"
+ ],
+ "url_avis": "https://www.boamp.fr/pages/avis/?q=idweb:26-86315"
+}

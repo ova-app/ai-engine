@@ -1,0 +1,34 @@
+{
+ "code_departement": [
+  "60"
+ ],
+ "datelimitereponse": "2026-10-21T10:00:00+00:00",
+ "dateparution": "2026-09-19",
+ "descripteur_libelle": [
+  "Ouvrage d'art",
+  "Voirie"
+ ],
+ "idweb": "26-90179",
+ "nomacheteur": "Société du Canal Seine-Nord Europe",
+ "objet": "Travaux de construction du pont-route de la RD930",
+ "procedure_libelle": "Procédure Ouverte",
+ "secteur": "Voirie",
+ "sections": [
+  {
+   "section": "Objet du marché",
+   "texte": "Travaux de construction du pont-route de la RD930"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "La présente consultation a pour objet les travaux de construction du pont route de la RD930 dans le cadre du projet de construction du canal Seine Nord Europe (CSNE). Ces travaux comprennent aussi la réalisation d'une déviation provisoire routière et d'un ouvrage d'art provisoire de franchissement de la voie ferrée Amiens-Laon, et la démolition du pont route existant. Ce pont route de la RD930 de franchissement de la voie ferrée Amiens Laon est situé sur la commune de Nesle aux environs du PK48+095 de la ligne ferroviaire Amiens-Laon N° 261 000"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "- Référé précontractuel avant la signature du contrat (articles L.551-1 à 12 du Code de Justice Administrative) ; - Référé contractuel après la signature du contrat, dans les 31 jours qui suivent la publication de l'avis d'attribution du contrat, ou, à défaut d'un avis, dans les 6 mois qui suivent la date de conclusion de celui-ci (articles L.551-13 à 23 du même code) ; - Recours en contestation de la validité du contrat, conformément à la décision du Conseil d'Etat du 4 avril 2014 n°358994 &quot;Tarn et Garonne&quot;, dans un délai de 2 mois à compter de la publication de l'avis d'attribution ou à défaut de toute autre mesure de publicité concernant la conclusion du contrat. Les recours peuvent être adressés par courrier ou déposés sur https://www.telerecours.fr"
+  }
+ ],
+ "type_marche": [
+  "TRAVAUX"
+ ],
+ "url_avis": "https://www.boamp.fr/pages/avis/?q=idweb:26-90179"
+}

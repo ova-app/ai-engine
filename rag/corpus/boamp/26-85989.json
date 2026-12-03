@@ -1,0 +1,65 @@
+{
+ "code_departement": [
+  "88"
+ ],
+ "datelimitereponse": "2026-10-14T11:00:00+00:00",
+ "dateparution": "2026-09-06",
+ "descripteur_libelle": [
+  "Assurance"
+ ],
+ "idweb": "26-85989",
+ "nomacheteur": "Commune de THAON LES VOSGES",
+ "objet": "Marché d'assurance de la Commune de Thaon les Vosges-.",
+ "procedure_libelle": "Procédure Ouverte",
+ "secteur": "Assurance",
+ "sections": [
+  {
+   "section": "Objet du marché",
+   "texte": "Marché d'assurance de la Commune de Thaon les Vosges-."
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Marché d'assurance de la Commune de Thaon les Vosges"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "- Critères du lot 5: Valeur technique 30 Prix 40 Assistance technique 25 Responsabilité Sociétale des Entreprises 5"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Attestation ORIAS Lien ACPR"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Responsabilité Sociétale des Entreprises"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Dommages aux biens 2026 THAON LES VOSGES"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "- lot 3 : PSE 1 : Bris de machine"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Responsabilité Civile 2026 THAON LES VOSGES"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Véhicules à moteur 2026 THAON LES VOSGES"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Protection Juridique Collectivité et Agents - élus 2026 THAON LES VOSGES"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Prestations Statutaires 2026 THAON LES VOSGES"
+  }
+ ],
+ "type_marche": [
+  "SERVICES"
+ ],
+ "url_avis": "https://www.boamp.fr/pages/avis/?q=idweb:26-85989"
+}

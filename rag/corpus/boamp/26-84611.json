@@ -1,0 +1,49 @@
+{
+ "code_departement": [
+  "64"
+ ],
+ "datelimitereponse": "2026-10-05T10:00:00+00:00",
+ "dateparution": "2026-09-02",
+ "descripteur_libelle": [
+  "Assurance"
+ ],
+ "idweb": "26-84611",
+ "nomacheteur": "Commune de JURANCON",
+ "objet": "Services d'assurances",
+ "procedure_libelle": "Procédure Ouverte",
+ "secteur": "Assurance",
+ "sections": [
+  {
+   "section": "Objet du marché",
+   "texte": "Services d'assurances"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Qualité de l'assistance technique analysée - Sous-critères: \"Pouvoir de règlement des sinistres\" valant pour 5% de la note finale - \"Équipe dédiée – expérience des intervenants\" valant pour 5% de la note finale - \"Modalités de gestion des prestations et assistance\" valant pour 10% de la note finale"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "voir documents de la consultation"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Responsabilité civile générale"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Flotte automobile et automobile-mission"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Protection juridique"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Protection fonctionnelle"
+  }
+ ],
+ "type_marche": [
+  "SERVICES"
+ ],
+ "url_avis": "https://www.boamp.fr/pages/avis/?q=idweb:26-84611"
+}

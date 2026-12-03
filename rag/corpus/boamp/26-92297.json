@@ -1,0 +1,42 @@
+{
+ "code_departement": [
+  "50"
+ ],
+ "datelimitereponse": "2026-10-26T11:00:00+00:00",
+ "dateparution": "2026-09-25",
+ "descripteur_libelle": [
+  "Déchets non ménagers (prestations)",
+  "Voirie"
+ ],
+ "idweb": "26-92297",
+ "nomacheteur": "Commune de Cherbourg-en-Cotentin",
+ "objet": "Concassage et criblage de matériaux issus de démolition de voirie",
+ "procedure_libelle": "Procédure Ouverte",
+ "secteur": "Voirie",
+ "sections": [
+  {
+   "section": "Objet du marché",
+   "texte": "Concassage et criblage de matériaux issus de démolition de voirie"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Accord-cadre à bons de commande. L'accord-cadre est conclu pour une durée d'un an à compter de sa notification. Reconductible 3 fois"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Financement sur les budgets de la Ville de Cherbourg-en-Cotentin. Une avance est accordée selon les modalités définies au Ccap. Délais de paiement fixés à 30 jours dans les conditions définies au Ccap"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Référé précontractuel : un référé précontractuel pourra être exercé contre la procédure de passation, devant le tribunal administratif, et ce jusqu'à la signature du contrat. Référé contractuel : un référé contractuel pourra être exercé contre la procédure de passation, devant le tribunal administratif, et ce dans un délai de 31 jours, à compter de la publication d'un avis d'attribution du contrat au JOUE ou de 6 mois, à compter du lendemain du jour de la conclusion du contrat si aucun avis d'attribution n'est publié ou si aucune notification de la conclusion du contrat n'est effectuée. Recours de plein contentieux - recours pour excès de pouvoir : ces recours pourront être exercés devant le tribunal administratif, dans un délai de deux mois à compter de l'accomplissement des mesures de publicité appropriées / de la notification de décision de rejet. La saisie du Tribunal Administratif de CAEN peut être effectuée par l'application informatique « Télérecours citoyens » accessible par le site Internet www.telerecours.fr"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Lieu de stockage régie voirie au centre industriel des fourches ou à la carrière située rue Jean Lebas à Cherbourg-en-Cotentin"
+  }
+ ],
+ "type_marche": [
+  "SERVICES"
+ ],
+ "url_avis": "https://www.boamp.fr/pages/avis/?q=idweb:26-92297"
+}

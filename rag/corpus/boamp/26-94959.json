@@ -1,0 +1,54 @@
+{
+ "code_departement": [
+  "53"
+ ],
+ "datelimitereponse": "2026-11-06T21:00:00+00:00",
+ "dateparution": "2026-10-03",
+ "descripteur_libelle": [
+  "Maîtrise d'oeuvre",
+  "Voirie"
+ ],
+ "idweb": "26-94959",
+ "nomacheteur": "LAVAL AGGLOMERATION",
+ "objet": "Missions de maîtrise d'oeuvre pour des travaux de réaménagement des voies ZA des Morandières à Laval, pour y intégrer des aménagements doux",
+ "procedure_libelle": "Procédure Ouverte",
+ "secteur": "Voirie",
+ "sections": [
+  {
+   "section": "Objet du marché",
+   "texte": "Missions de maîtrise d'oeuvre pour des travaux de réaménagement des voies ZA des Morandières à Laval, pour y intégrer des aménagements doux"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Appel d'offres ouvert en application des articles L 2124-1, L2124-2, R 2124-1 et R2124-2 du code de la commande publique"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Qualité technique de l'offre au regard du mémoire technique"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Qualité environnementale au regard du mémoire environnemental"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Montant global de rémunération correspondant à un chantier fictif avec une enveloppe financière affectée aux travaux de 1 000 000 € HT"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Montant du marché subséquent n°1"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "La consultation donnera lieu à un accord-cadre mono-attributaire à marchés subséquents en application des articles R 2162-1 à 14 du code de la commande publique, sans montant minimum et avec un montant maximum de 400 000,00 Euros HT sur toute la durée du marché. La durée de validité de l'accord-cadre est la période à l'intérieur de laquelle les marchés subséquents peuvent être notifiés. La durée d'exécution des marchés subséquents peut se prolonger au-delà de la limite de validité de l'accord-cadre. L'accord cadre est conclu pour une durée de 6 ans à compter de sa notification. Les variantes par rapport à l'objet de l'accord-cadre ne sont pas autorisées. Critères de jugement des offres : Les critères intervenant pour le jugement des offres sont pondérés de la manière suivante : 1. Qualité technique de l'offre au regard du mémoire technique (pondération 50) 2. Qualité environnementale au regard du mémoire environnemental (pondération 10) 3. Montant global de rémunération correspondant à un chantier fictif avec une enveloppe financière affectée aux travaux de 1 000 000 € HT (pondération 30) 4. Montant du marché subséquent n°1 (pondération 10) Voir modalités critères de jugement des offres à l'article 6 du RC"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Il n'est pas prévu de prestations supplémentaires éventuelles."
+  }
+ ],
+ "type_marche": [
+  "SERVICES"
+ ],
+ "url_avis": "https://www.boamp.fr/pages/avis/?q=idweb:26-94959"
+}

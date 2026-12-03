@@ -1,0 +1,57 @@
+{
+ "code_departement": [
+  "50"
+ ],
+ "datelimitereponse": "2026-11-02T11:00:00+00:00",
+ "dateparution": "2026-09-16",
+ "descripteur_libelle": [
+  "Assurance"
+ ],
+ "idweb": "26-89050",
+ "nomacheteur": "LE TEILLEUL",
+ "objet": "Souscription des contrats d'assurances pour La Commune de le TEILLEUL",
+ "procedure_libelle": "Procédure Ouverte",
+ "secteur": "Assurance",
+ "sections": [
+  {
+   "section": "Objet du marché",
+   "texte": "Souscription des contrats d'assurances pour La Commune de le TEILLEUL"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Les variantes á l'initiative du candidat ne sont pas autorisées"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Responsabilité Sociétale des Entreprises (RSE)"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Tribunal Administratif de Caen"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "assurance des dommages aux biens et des risques annexes"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "assurance des responsabilités et des risques annexes"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "assurance des véhicules á moteur et des risques annexes"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "assurance de la protection juridique de la collectivité et des agents et des élus"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "assurance des prestations statutaires"
+  }
+ ],
+ "type_marche": [
+  "SERVICES"
+ ],
+ "url_avis": "https://www.boamp.fr/pages/avis/?q=idweb:26-89050"
+}

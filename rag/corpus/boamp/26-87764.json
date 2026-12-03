@@ -1,0 +1,65 @@
+{
+ "code_departement": [
+  "9"
+ ],
+ "datelimitereponse": "2026-10-19T10:00:00+00:00",
+ "dateparution": "2026-09-11",
+ "descripteur_libelle": [
+  "Assurance"
+ ],
+ "idweb": "26-87764",
+ "nomacheteur": "Centre hospitalier des vallées de l'Ariège",
+ "objet": "Prestation d'assurance dommage ouvrage et de tous risques chantier pour les travaux qui vont démarrer au CHIVA et au CHAC",
+ "procedure_libelle": "Procédure Ouverte",
+ "secteur": "Assurance",
+ "sections": [
+  {
+   "section": "Objet du marché",
+   "texte": "Prestation d'assurance dommage ouvrage et de tous risques chantier pour les travaux qui vont démarrer au CHIVA et au CHAC"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Consultation lancée par un groupement hospitalier de territoire. Chaque lot fera l'objet d'une attribution séparée. Les prestations sont réglées par des prix forfaitaires"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "La date de démarrage est indiquée à titre prévisionnel. Les plans de chaque opération sont à demander par mail à marion.locatelli@chi-val-ariege.fr"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Déclaration sur l'honneur pour justifier que le candidat n'entre dans aucun des cas d'interdiction de soumissionnercharte du prestataire"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Déclaration concernant le chiffre d'affaires global et le chiffre d'affaires concernant les prestations objet du contrat, réalisées au cours des trois derniers exercices disponibles"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Liste des principales prestations effectuées au cours des trois dernières années, indiquant le montant, la date et le destinataire. Elles sont prouvées par des attestations du destinataire ou, à défaut, par une déclaration du candidat"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "L'exécution des prestations débute à compter de la date de notification du contrat. Aucune clause de garantie financière prévue. Aucune avance prévue. Les prix sont fermes. Le paiement des prestations se fera dans le respect du délai global de paiement applicable à l'acheteur. La consultation comporte des conditions d'exécution à caractère social et environnemental détaillées au cahier des charges"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "voir le règlement de la consultation"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Chemin de Barrau 09000 Saint-jean-de-verges"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Le contrat prévoit la possibilité de confier ultérieurement au titulaire du marché un ou plusieurs marchés ayant pour objet la réalisation de prestations similaires"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Exécution sur la commune de Saint Girons"
+  }
+ ],
+ "type_marche": [
+  "SERVICES"
+ ],
+ "url_avis": "https://www.boamp.fr/pages/avis/?q=idweb:26-87764"
+}

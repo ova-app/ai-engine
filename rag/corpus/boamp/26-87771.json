@@ -1,0 +1,45 @@
+{
+ "code_departement": [
+  "12"
+ ],
+ "datelimitereponse": "2026-09-30T10:00:00+00:00",
+ "dateparution": "2026-09-11",
+ "descripteur_libelle": [
+  "Assurance"
+ ],
+ "idweb": "26-87771",
+ "nomacheteur": "Mairie de Millau",
+ "objet": "PRESTATIONS DE SERVICES D'ASSURANCE POUR LA COMMUNE DE MILLAU : ASSURANCE DOMMAGES AUX BIENS",
+ "procedure_libelle": "Procédure Ouverte",
+ "secteur": "Assurance",
+ "sections": [
+  {
+   "section": "Objet du marché",
+   "texte": "PRESTATIONS DE SERVICES D'ASSURANCE POUR LA COMMUNE DE MILLAU : ASSURANCE DOMMAGES AUX BIENS"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Le marché concerne la souscription et la gestion d'un contrat d'assurance couvrant les risques DOMMAGES AUX BIENS"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "L'intégralité des documents se trouve sur le profil d'acheteur et la liste des documents à fournir est notée dans le Règlement de Consultation (R.C.). Pour toute question liée à la procédure ou au contenu du Dce, les candidats sont invités à utiliser la plateforme de téléchargement via \"Correspondre avec l'acheteur"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Le marché est réservé aux entreprises d'assurances et personnes habilitées à présenter des opérations d'assurances en vertu des articles L 310-1 et suivants et L.511-1 et suivants du Code des Assurances"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Valeur sociale et environnementale"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Chaque contrat prévoit la possibilité de confier ultérieurement au titulaire du marché un ou plusieurs marchés ayant pour objet la réalisation de prestations similaires"
+  }
+ ],
+ "type_marche": [
+  "SERVICES"
+ ],
+ "url_avis": "https://www.boamp.fr/pages/avis/?q=idweb:26-87771"
+}

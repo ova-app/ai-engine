@@ -1,0 +1,61 @@
+{
+ "code_departement": [
+  "41"
+ ],
+ "datelimitereponse": "2026-12-01T11:00:00+00:00",
+ "dateparution": "2026-11-01",
+ "descripteur_libelle": [
+  "Voirie"
+ ],
+ "idweb": "26-105614",
+ "nomacheteur": "Agglopolys (41)",
+ "objet": "Travaux d’entretien et d’aménagement d’infrastructures de voirie",
+ "procedure_libelle": "Procédure Ouverte",
+ "secteur": "Voirie",
+ "sections": [
+  {
+   "section": "Objet du marché",
+   "texte": "Travaux d'entretien et d'aménagement d'infrastructures de voirie"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "L'accord-cadre s'exécute dans le cadre d'un groupement de commandes entre Agglopolys et la Ville de Blois. L'accord-cadre est passé avec un seuil annuel maximum de : * 5 400 000 € HT pour Agglopolys * 6 300 000 € HT pour la Ville de Blois L'accord-cadre mono-attributaire s’exécute à bons de commande."
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "2 - Valeur technique * 2.1 : Organisation, qualifications et expérience du personnel pour l’exécution des travaux - 10 % * 2.2 : Capacité de mobilisation et organisation du personnel pour l’exécution des travaux, mais aussi pour les travaux à exécuter en urgence - 5 % * 2.3 : Méthodologie de gestion technique et outil de suivi des chantiers : 10 % * 2.4 : descriptif du contrôle interne : 5 %"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "3 - Développement durable * 3.1 : Gestion l’ensemble des véhicules et engins utilisés : 5% * 3.2 : Mesures pour réduire les nuisances sonores et olfactives des prestations : 5% * 3.3 : Typologie des déchets triés sur le chantier, des filières de valorisation prévues en fonction de la nature des déchets : 5 % * 3.4 : Méthodologie d’optimisation des trajets pour approvisionnements de matériaux : 5%"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Se référer à l'article 9.2 du Règlement de Consultation"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Réparations et réaménagement divers de voirie"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "L'accord-cadre est reconduit tacitement jusqu'à son terme. Le nombre de période de reconduction est fixé à 3. La durée de chaque période de reconduction est de 12 mois compter de sa date de notification. La durée totale du marché ne pourra excéder 4 ans."
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Revêtements superficiels de chaussées"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Travaux divers et entretien d’éclairage public et de feux tricolores"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Réfection et renouvellement de la signalisation horizontale"
+  }
+ ],
+ "type_marche": [
+  "TRAVAUX"
+ ],
+ "url_avis": "https://www.boamp.fr/pages/avis/?q=idweb:26-105614"
+}

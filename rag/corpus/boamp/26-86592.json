@@ -1,0 +1,57 @@
+{
+ "code_departement": [
+  "76"
+ ],
+ "datelimitereponse": "2026-10-29T15:00:00+00:00",
+ "dateparution": "2026-09-08",
+ "descripteur_libelle": [
+  "Assurance"
+ ],
+ "idweb": "26-86592",
+ "nomacheteur": "Communauté de Communes Inter Caux Vexin",
+ "objet": "Prestations de services d'assurances",
+ "procedure_libelle": "Procédure Ouverte",
+ "secteur": "Assurance",
+ "sections": [
+  {
+   "section": "Objet du marché",
+   "texte": "Prestations de services d'assurances"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Le présent marché comporte 4 lots : -1er lot : Dommages aux biens et Risques annexes - CPV : 66515200 -2ème lot : Responsabilité civile et Risques annexes - CPV : 66516000 -3ème lot : Flotte automobile et Risques annexes - CPV : 66514110 -4ème lot : Protection juridique - CPV : 66513100 Durée : 4 ans Variantes imposées et variantes libres (sauf lot 4) Financement : Fonds propres"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "La valeur technique de l'offre est évaluée sur la base de 10,00 points (pondérée à 60% dans la note finale) se déclinant comme suit : - Adéquation technique et contractuelle (9 points) : Analyse de l'étendue des garanties, des limitations contractuelles et des franchises spécifiques. (Nota : La franchise générale est exclusivement prise en compte dans le calcul du coût de l'offre pour éviter toute double notation). - Engagement RSE (1 point) : Qualité de la démarche de responsabilité sociétale de l'assureur, notamment au travers de sa politique d'investissement durable et des mesures de prévention des risques proposées."
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Le coût de l'offre est évalué sur 10,00 points (pondérée à 40% dans la note globale) et sur la base d'un montant annuel TTC."
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Lot 1 : Dommages aux biens et Risques annexes"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Lot 2 : Responsabilité civile et Risques annexes"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Lot 3 : Flotte automobile et Risques annexes"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Le coût de l'offre est évalué sur 10,00 points (pondérée à 40% dans la note globale) et sur la base d'un montant annuel TTC"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Lot 4 : Protection juridique"
+  }
+ ],
+ "type_marche": [
+  "SERVICES"
+ ],
+ "url_avis": "https://www.boamp.fr/pages/avis/?q=idweb:26-86592"
+}

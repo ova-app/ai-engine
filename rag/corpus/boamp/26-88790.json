@@ -1,0 +1,41 @@
+{
+ "code_departement": [
+  "29"
+ ],
+ "datelimitereponse": "2026-10-16T10:00:00+00:00",
+ "dateparution": "2026-09-15",
+ "descripteur_libelle": [
+  "Voirie"
+ ],
+ "idweb": "26-88790",
+ "nomacheteur": "Département du Finistère",
+ "objet": "Accord-cadre de travaux d'enrobés bitumineux",
+ "procedure_libelle": "Procédure Ouverte",
+ "secteur": "Voirie",
+ "sections": [
+  {
+   "section": "Objet du marché",
+   "texte": "Accord-cadre de travaux d'enrobés bitumineux"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Cette consultation concerne les travaux d'entretien relevant du programme annuel de renouvellement ou de renforcement de chaussées des voiries départementales à l'exception de techniques innovantes ou matériels ne pouvant être exécutés dans le cadre de ce contrat."
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Performances en matière de protection de l'environnement"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "voir documents de la consultation"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "D'autre part le nombre maximal de participants a été saisi à titre informatif, car il n'y a pas de nombre limité dans notre accord-cadre."
+  }
+ ],
+ "type_marche": [
+  "TRAVAUX"
+ ],
+ "url_avis": "https://www.boamp.fr/pages/avis/?q=idweb:26-88790"
+}

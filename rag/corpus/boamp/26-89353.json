@@ -1,0 +1,109 @@
+{
+ "code_departement": [
+  "72"
+ ],
+ "datelimitereponse": "2026-10-01T10:00:00+00:00",
+ "dateparution": "2026-09-17",
+ "descripteur_libelle": [
+  "Assurance"
+ ],
+ "idweb": "26-89353",
+ "nomacheteur": "Société d'Économie mixte des Transports en commun de l'Agglomération Mancelle",
+ "objet": "Prestations de services d'assurance",
+ "procedure_libelle": "Procédure Négociée",
+ "secteur": "Assurance",
+ "sections": [
+  {
+   "section": "Objet du marché",
+   "texte": "Prestations de services d'assurance"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Montant estimé pour les 10 lots sur 5 ans : 8 800 000 euro(s)"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Le marché est réservé aux entreprises d'assurances et personnes habilitées à présenter des opérations d'assurances en application des articles L 310-1 et suivants et L 511-1 et suivants du Code des assurances. Sur demande de l'acheteur, le candidat devra pouvoir justifier : - de l'agrément de la compagnie pour présenter une offre relative au lot pour lequel il soumissionne ; - de l'attestation ORIAS dans le cas d'un courtier. Conformément à l'article R2142-4 du Code de la commande publique, une même personne ne peut représenter plus d'un candidat pour un même marché. Dans une telle hypothèse, le candidat ne sera pas admis à la suite de la consultation. La coassurance n'est pas concernée par ces dispositions (voir modalités de celle-ci ci-avant)"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Cf. : Ci-dessous le Greffe du Tribunal administratif à l'adresse ci-dessus"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Responsabilité civile"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Assurance Responsabilité civile"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Le périmètre concerné est celui des biens utilisés dans le cadre de la Délégation de Services Publics des Transports Urbains sur l'agglomération mancelle Le ,Mans Métropole"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Assurance Cyber-risques"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Atteintes à l'envirionnement"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Assurance Responsabilité Atteintes à l'environnement"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Responsabilité des dirigeants"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Assurance Responsabilité des dirigeants"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Responsabilité civile Tramway 1ère ligne"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Assurance Responsabilité civile tramway 1ère ligne"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Responsabilité civile Tramway 2ème ligne"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Assurance Responsabilité Tramway 2ème ligne"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Assurance Automobile"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Incendie parc roulant"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Assurance incendie parc roulant"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Assurance Dommages aux biens"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Bris de machines Tramway et bus à hydrogène"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Assurance Prestations de services d'assurance"
+  }
+ ],
+ "type_marche": [
+  "SERVICES"
+ ],
+ "url_avis": "https://www.boamp.fr/pages/avis/?q=idweb:26-89353"
+}

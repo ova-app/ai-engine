@@ -1,0 +1,54 @@
+{
+ "code_departement": [
+  "29",
+  "56"
+ ],
+ "datelimitereponse": "2026-09-30T10:00:00+00:00",
+ "dateparution": "2026-09-06",
+ "descripteur_libelle": [
+  "Assurance"
+ ],
+ "idweb": "26-85877",
+ "nomacheteur": "Ville de TREGUNC",
+ "objet": "SERVICES D'ASSURANCES POUR  LA COMMUNE DE TREGUNC : Dommages aux biens et risques annexes et Responsabilité Civile",
+ "procedure_libelle": "Procédure Ouverte",
+ "secteur": "Assurance",
+ "sections": [
+  {
+   "section": "Objet du marché",
+   "texte": "SERVICES D'ASSURANCES POUR LA COMMUNE DE TREGUNC : Dommages aux biens et risques annexes et Responsabilité Civile"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Les candidatures conformes et recevables seront examinées, à partir des seuls renseignements et documents exigés dans le cadre de cette consultation, pour évaluer leur situation juridique ainsi que leurs capacités professionnelles, techniques et financières. Les critères de jugement des offres ainsi que les modalités d'analyse sont détaillés à l'article 8 du Règlement de la consultation"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Valeur technique de l'offre notée sur 25 points, avant d'être pondérée à 50 points, dont les sous-critères sont les suivants : Biens assurés (5) Evénements garantis (5) Montant des garanties (5) Méthode d'indemnisation (5) Franchise (5)"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Critère prix sur 45 points"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Critère de performances environnementales noté sur 10 points, avant d'être pondéré sur 5 points et dont les sous critères sont les suivants : Gestion du contrat (5) Prévention et limitation environnementale (5)"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Assurances dommages aux biens et risques annexes"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Valeur technique de l'offre notée sur 25 points, avant pondération sur 50 points, dont les sous-critères sont les suivants : Structure du contrat (5) Etendue des garanties (10) Montant des garanties (5) Franchise (5)"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Assurance responsabilité civile et risques annexes"
+  }
+ ],
+ "type_marche": [
+  "SERVICES"
+ ],
+ "url_avis": "https://www.boamp.fr/pages/avis/?q=idweb:26-85877"
+}

@@ -1,0 +1,57 @@
+{
+ "code_departement": [
+  "6"
+ ],
+ "datelimitereponse": "2026-10-28T11:00:00+00:00",
+ "dateparution": "2026-09-18",
+ "descripteur_libelle": [
+  "Assurance"
+ ],
+ "idweb": "26-89725",
+ "nomacheteur": "Régie des Parkings Grassois (06)",
+ "objet": "SERVICES D'ASSURANCES POUR LES BESOINS DE LA REGIE DES PARKINGS GRASSOIS (4 LOTS)",
+ "procedure_libelle": "Procédure Ouverte",
+ "secteur": "Assurance",
+ "sections": [
+  {
+   "section": "Objet du marché",
+   "texte": "SERVICES D'ASSURANCES POUR LES BESOINS DE LA REGIE DES PARKINGS GRASSOIS (4 LOTS)"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "SERVICES D'ASSURANCES POUR LES BESOINS DE LA REGIE DES PARKINGS GRASSOIS (4 LOTS) : Lot 1 - Responsabilité civile exploitation et professionnelle - protection juridique ; Lot 2 - Dommages aux biens parkings, bureaux et pertes d'exploitation ; Lot 3 - Responsabilité civile mandataires sociaux ; Lot 4 - Assurance automobile et engins."
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Durée du marché : La durée du marché est 4 ans - du 1er janvier 2027 au 31 décembre 2030, avec faculté de résiliation annuelle pour l'une ou l'autre partie moyennant un préavis de 6 mois avant le 1er janvier de chaque année. Variantes libres : les variantes libres sont autorisées. Elles sont facultatives. Les variantes libres doivent répondre au minimal aux exigences relatives à l'objet du contrat et à la nature des garanties. Dématérialisation des échanges pendant l'exécution des prestations : Dans le cadre de l'exécution du contrat, les correspondances entre le pouvoir adjudicateur et le titulaire seront réalisés par voie dématérialisée au moyen de l'envoi d'un courriel avec accusé de réception. Toutefois, le pouvoir adjudicateur se réserve le droit lorsqu'il l'estime nécessaire de transmettre ses correspondances par l'envoi papier en recommandé avec accusé de réception."
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Valeur Technique de l’offre (Etendue des garanties : 25% ; Montant accordé des garanties :20 % ; Organisation du candidat et/ou du groupement : 5 % ; - Performance environnementale de l’exécution des prestations : 5%)"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Montant du taux ou de la prime proposée"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Responsabilité civile exploitation et professionnelle – protection juridique"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Dommages aux biens parkings, bureaux et pertes d’exploitation"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Responsabilité civile mandataires sociaux"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Assurance automobile et engins"
+  }
+ ],
+ "type_marche": [
+  "SERVICES"
+ ],
+ "url_avis": "https://www.boamp.fr/pages/avis/?q=idweb:26-89725"
+}

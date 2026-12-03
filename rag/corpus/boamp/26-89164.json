@@ -1,0 +1,50 @@
+{
+ "code_departement": [
+  "92"
+ ],
+ "datelimitereponse": "2026-10-19T07:00:00+00:00",
+ "dateparution": "2026-09-16",
+ "descripteur_libelle": [
+  "Voirie",
+  "Espaces verts"
+ ],
+ "idweb": "26-89164",
+ "nomacheteur": "Ville de Courbevoie",
+ "objet": "ENTRETIEN DES VOIES COMMUNALES ET DES ESPACES VERTS",
+ "procedure_libelle": "Procédure Ouverte",
+ "secteur": "Voirie",
+ "sections": [
+  {
+   "section": "Objet du marché",
+   "texte": "ENTRETIEN DES VOIES COMMUNALES ET DES ESPACES VERTS"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "L'accord-cadre a pour objet objet l'entretien, les réparations ordinaires et les travaux d'importance limitées de réfection et d'aménagement concernant les voiries communales et leurs dépendances, les espaces verts (parcs et jardins), les cours d'écoles et les bâtiments communaux"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Pour le lot 3, l'accord-cadre sera mono-attributaire. Pour les lots 1 à 2, les accords-cadres seront multi-attributaires (3 titulaires max). Pour les commandes en deçà de 50 000 euro(s) Ht, ces dernières seront attribuées selon la modalité dite \"en cascade\". Pour les commandes d'un montant supérieur à 50 000e Ht, elles seront attribuées en fonction du montant du devis le plus avantageux"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Le lot est multi-attributaire"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Le titulaire de l'accord-cadre ne peut refuser la reconduction tacite. En cas de non-reconduction, le titulaire en sera informé par lettre recommandée avec accusé de réception ou par mail deux mois avant la date anniversaire de l'accord-cadre"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Revêtements asphaltes"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Le lot 3 est mono-attributaire"
+  }
+ ],
+ "type_marche": [
+  "TRAVAUX"
+ ],
+ "url_avis": "https://www.boamp.fr/pages/avis/?q=idweb:26-89164"
+}

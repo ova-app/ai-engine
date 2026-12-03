@@ -1,0 +1,37 @@
+{
+ "code_departement": [
+  "66"
+ ],
+ "datelimitereponse": "2026-10-19T10:00:00+00:00",
+ "dateparution": "2026-09-19",
+ "descripteur_libelle": [
+  "Assurance"
+ ],
+ "idweb": "26-90293",
+ "nomacheteur": "REGIE AUTONOME DES SPORTS ET LOISIRS",
+ "objet": "SOUSCRIPTION DES CONTRATS D'ASSURANCE SKI\nDE LA REGIE AUTONOME DES SPORTS ET LOISIRS\nDES ANGLES",
+ "procedure_libelle": "Procédure Ouverte",
+ "secteur": "Assurance",
+ "sections": [
+  {
+   "section": "Objet du marché",
+   "texte": "SOUSCRIPTION DES CONTRATS D'ASSURANCE SKI DE LA REGIE AUTONOME DES SPORTS ET LOISIRS DES ANGLES"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "La RASL propose à sa clientèle des prestations d'assurances adaptées à ses produits ski afin de lui permettre d'être prise en charge dans le cadre des frais de secours et de recherches, des frais de transport sanitaire, d'avoir un remboursement du forfait en cas d'intempérie sur les pistes et/ou problème d'exploitation générant la fermeture de 75 % du domaine skiable, et enfin met à disposition une assurance annulation dans le cadre des préventes réalisées au travers d'internet"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "N° 1 ASSURANCE ACCIDENT (avec remboursement au prorata) PAYEE A L'ASSUREUR PAR LES CLIENTS POUR LES FORFAITS D'UNE DUREE DE 5 JOURS ET MOINS ACHETES SUR LA STATION N° 2 ASSURANCE ACCIDENT (avec remboursement au prorata) PAYEE A L'ASSUREUR PAR LA STATION DE SKI AU BENEFICE DES CLIENTS POUR LES FORFAITS D'UNE DUREE DE 6 JOURS ET PLUS ACHETES SUR LA STATION N° 3 ASSURANCE ANNULATION PAYEE A L'ASSUREUR PAR LES CLIENTS POUR LES FORFAITS ACHETES SUR INTERNET AVANT LEUR DATE D'UTILISATION"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Garantie optionnelle Garantie intempérie pour les forfaits 2 jours et plus - Indemnisation en cas de fermeture de plus de 75% du domaine skiable directement accessible par le forfait Remontées Mécaniques de l'assuré durant la journée complète d'exploitation. - Le prix de cette garantie optionnelle devra être inclus dans le bordereau de prix du contrat N°2, exclusivement à la charge de la Rasl et fonctionner pour les forfaits de 2 jours à 14 jours (voir bordereau de prix dans le Cctp)"
+  }
+ ],
+ "type_marche": [
+  "SERVICES"
+ ],
+ "url_avis": "https://www.boamp.fr/pages/avis/?q=idweb:26-90293"
+}

@@ -1,0 +1,50 @@
+{
+ "code_departement": [
+  "14"
+ ],
+ "datelimitereponse": "2026-10-02T10:00:00+00:00",
+ "dateparution": "2026-09-15",
+ "descripteur_libelle": [
+  "Assurance",
+  "Prestations de services"
+ ],
+ "idweb": "26-88712",
+ "nomacheteur": "Ville de Caen",
+ "objet": "Contrats d'assurances",
+ "procedure_libelle": "Procédure Ouverte",
+ "secteur": "Assurance",
+ "sections": [
+  {
+   "section": "Objet du marché",
+   "texte": "Contrats d'assurances"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Chaque lot fera l'objet d'une attribution séparée. Les prestations sont réglées par des prix forfaitaires"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "L'exécution des prestations débute à compter de la date fixée par le contrat. Aucune clause de garantie financière prévue. Aucune avance prévue. Le paiement des prestations se fera dans le respect du délai global de paiement applicable à l'acheteur"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Dommages aux biens et risques annexes"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Dommages aux biens et risques annexes - Contrat 2ème ligne"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Tous dommages aux matériels informatiques, électroniques et en exploitation"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Tous dommages aux instruments de musique"
+  }
+ ],
+ "type_marche": [
+  "SERVICES"
+ ],
+ "url_avis": "https://www.boamp.fr/pages/avis/?q=idweb:26-88712"
+}

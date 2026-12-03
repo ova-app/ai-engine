@@ -1,0 +1,34 @@
+{
+ "code_departement": [
+  "28",
+  "45"
+ ],
+ "datelimitereponse": "2026-10-02T11:00:00+00:00",
+ "dateparution": "2026-09-02",
+ "descripteur_libelle": [
+  "Assurance"
+ ],
+ "idweb": "26-84736",
+ "nomacheteur": "CRESCENDO HG",
+ "objet": "Marché de contrat d'assurance pour la construction du bâtiment TOPTEM à Chartres",
+ "procedure_libelle": "Procédure Ouverte",
+ "secteur": "Assurance",
+ "sections": [
+  {
+   "section": "Objet du marché",
+   "texte": "Marché de contrat d’assurance pour la construction du bâtiment TOTEM à Chartres"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Le présent marché a pour objet une prestation d’assurance DO et TRC relative à la construction du bâtiment TOTEM à Chartres."
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Référé précontractuel : avant la signature du marché (article L551-1 et suivants du code de justice administrative). Recours pour excès de pouvoir : dans un délai de 2 mois à compter de la notification de la décision de rejet (article R421-1 et suivants du code de justice administrative). Recours de plein contentieux : dans un délai de 2 mois à compter de l'accomplissement des mesures de publicités concernant l'attribution du marché."
+  }
+ ],
+ "type_marche": [
+  "SERVICES"
+ ],
+ "url_avis": "https://www.boamp.fr/pages/avis/?q=idweb:26-84736"
+}

@@ -1,0 +1,33 @@
+{
+ "code_departement": [
+  "80"
+ ],
+ "datelimitereponse": "2026-09-25T11:00:00+00:00",
+ "dateparution": "2026-09-13",
+ "descripteur_libelle": [
+  "Assurance"
+ ],
+ "idweb": "26-88160",
+ "nomacheteur": "CHU Amiens-PICARDIE",
+ "objet": "MARCHE PUBLIC DE SERVICES D’ASSURANCE DES RISQUES CYBER",
+ "procedure_libelle": "Procédure Ouverte",
+ "secteur": "Assurance",
+ "sections": [
+  {
+   "section": "Objet du marché",
+   "texte": "MARCHE PUBLIC DE SERVICES D’ASSURANCE DES RISQUES CYBER"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "La consultation comporte des PSE obligatoires."
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Les candidats disposent des voies de recours suivantes : •Le Référé pré-contractuel (articles L.551-1 à L.551-12 du Code de justice administrative) avant la signature du contrat. •Le Référé contractuel (articles L.551-13 à L.551-23 du Code de justice administrative) après la signature du contrat, dans les conditions prévues à l’article R.551-7 du CJA. •Le Recours de pleine juridiction en contestation de la validité du contrat, ouvert aux tiers justifiant d’un intérêt lésé, et pouvant être exercé dans les 2 mois suivant la date à laquelle l’acheteur a effectué les mesures de publicité du contrat. •Le Recours pour excès de pouvoir, contre des clauses réglementaires du contrat ou contre une décision de l’acheteur, dans les 2 mois à compter de la notification ou de la publication de la décision attaquée. Le tribunal administratif peut être saisi par l'application \"Télérecours citoyen\" accessible par le site https://www.telerecours.fr/"
+  }
+ ],
+ "type_marche": [
+  "SERVICES"
+ ],
+ "url_avis": "https://www.boamp.fr/pages/avis/?q=idweb:26-88160"
+}

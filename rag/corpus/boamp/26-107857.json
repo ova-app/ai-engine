@@ -1,0 +1,58 @@
+{
+ "code_departement": [
+  "50"
+ ],
+ "datelimitereponse": "2026-11-17T11:00:00+00:00",
+ "dateparution": "2026-11-07",
+ "descripteur_libelle": [
+  "Matériaux routiers",
+  "Voirie"
+ ],
+ "idweb": "26-107857",
+ "nomacheteur": "Département de la Manche",
+ "objet": "Fourniture et mise en oeuvre de matériaux bitumineux coulé à chaud pour les besoins du département de la Manche",
+ "procedure_libelle": "Procédure Ouverte",
+ "secteur": "Voirie",
+ "sections": [
+  {
+   "section": "Objet du marché",
+   "texte": "Fourniture et mise en oeuvre de matériaux bitumineux coulé à chaud pour les besoins du département de la Manche"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Il est prévu une clause d'heures d'insertion (voir l'article 2.4 du Rc, l'article 12 du Ccap et l'annexe 1 de l'Ae). La durée initiale de l'accord-cadre est fixée à 1 an ferme à compter de la notification de l'accord-cadre. L'accord-cadre pourra être reconduit 3 fois pour une durée de 1 an par période"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Lot 1 : ATD du Cotentin"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "L'accord-cadre pourra être reconduit 3 fois pour une durée de 1 an par période. La reconduction est tacite"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Lot 2 : ATD des Marais"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Lot 3 : ATD du Centre Manche"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "ATD du Centre Manche"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Lot 4 : ATD Mer et Bocage"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Lot 5 : ATD Sud Manche"
+  }
+ ],
+ "type_marche": [
+  "TRAVAUX"
+ ],
+ "url_avis": "https://www.boamp.fr/pages/avis/?q=idweb:26-107857"
+}

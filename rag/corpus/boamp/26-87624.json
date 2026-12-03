@@ -1,0 +1,39 @@
+{
+ "code_departement": [
+  "62",
+  "59"
+ ],
+ "datelimitereponse": "2026-10-26T11:00:00+00:00",
+ "dateparution": "2026-09-11",
+ "descripteur_libelle": [
+  "Assurance",
+  "Prestations de services"
+ ],
+ "idweb": "26-87624",
+ "nomacheteur": "MAIRIE DE BOULOGNE SUR MER",
+ "objet": "Marché public d'assurance de la protection sociale complémentaire",
+ "procedure_libelle": "Procédure Ouverte",
+ "secteur": "Assurance",
+ "sections": [
+  {
+   "section": "Objet du marché",
+   "texte": "Marché public d'assurance de la protection sociale complémentaire"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "La consultation a pour objet la conclusion d'un marché public pour l'exécution de garanties collectives d'assurance complémentaires aux prestations versées par les organismes de base de la Sécurité sociale, et d'obligations de nature légale ou prévues par acte juridique du droit du travail de l'acheteur en qualité d'employeur"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "La consultation est lancée dans le cadre d'un groupement de commandes entre la ville de Boulogne-sur-Mer, le Centre Communal d'Action Sociale et la Caisse des Ecoles de Boulogne-sur-Mer. La ville de Boulogne-sur-Mer est coordonnateur du groupement. Chaque membre du groupement signe avec le cocontractant retenu à hauteur de ses besoins propres et s'assure de la bonne exécution du marché"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Le marché est conclu pour une durée initiale du 1er janvier 2027 au 31 décembre 2027. Reconduction tacite 5 fois pour une durée de 12 mois jusqu'au 31 décembre 2032"
+  }
+ ],
+ "type_marche": [
+  "SERVICES"
+ ],
+ "url_avis": "https://www.boamp.fr/pages/avis/?q=idweb:26-87624"
+}

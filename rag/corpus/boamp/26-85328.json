@@ -1,0 +1,45 @@
+{
+ "code_departement": [
+  "53"
+ ],
+ "datelimitereponse": "2026-11-02T10:00:00+00:00",
+ "dateparution": "2026-09-03",
+ "descripteur_libelle": [
+  "Assurance"
+ ],
+ "idweb": "26-85328",
+ "nomacheteur": "MAIRIE DE CHANGE",
+ "objet": "Service d'assurances pour les besoins de la commune de Changé",
+ "procedure_libelle": "Procédure Ouverte",
+ "secteur": "Assurance",
+ "sections": [
+  {
+   "section": "Objet du marché",
+   "texte": "Service d'assurances pour les besoins de la commune de Changé"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Le présent appel d'offres a pour objet la souscription des contrats d'assurance pour la commune de Changé (53)"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Lot 1 - Assurance des dommages aux biens et des risques annexes"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Lot 2 - Assurance des responsabilités civiles et des risques annexes"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Lot 3 - Assurance des véhicules à moteur et des risques annexes"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Lot 4 - Assurance de protection juridique de la collectivité et des agents et des élus"
+  }
+ ],
+ "type_marche": [
+  "SERVICES"
+ ],
+ "url_avis": "https://www.boamp.fr/pages/avis/?q=idweb:26-85328"
+}

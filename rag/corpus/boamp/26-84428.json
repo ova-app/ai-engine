@@ -1,0 +1,61 @@
+{
+ "code_departement": [
+  "46"
+ ],
+ "datelimitereponse": "2026-10-09T10:00:00+00:00",
+ "dateparution": "2026-09-01",
+ "descripteur_libelle": [
+  "Assurance"
+ ],
+ "idweb": "26-84428",
+ "nomacheteur": "COMMUNAUTE DE COMMUNES DU QUERCY BLANC",
+ "objet": "Souscription des contrats d'assurance pour la Communauté de Communes du QUERCY BLANC",
+ "procedure_libelle": "Procédure Ouverte",
+ "secteur": "Assurance",
+ "sections": [
+  {
+   "section": "Objet du marché",
+   "texte": "Souscription des contrats d'assurance pour la Communauté de Communes du QUERCY BLANC"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Le présent appel d'offres a pour objet la souscription des contrats d'assurance pour la Communauté de Communes du QUERCY BLANC. L'opération est composée de 4 lots distincts, à savoir : Lot 1 : assurance des dommages aux biens et des risques annexes ; Lot 2 : assurance des responsabilités et des risques annexes ; Lot 3 : assurance de la protection juridique de la collectivité et des agents et des élus ; Lot 4 : assurance des prestations statutaires"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "assurance des dommages aux biens et des risques annexes"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "DOMMAGES AUX BIENS ET RISQUES ANNEXES"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "assurance des responsabilités et des risques annexes"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "RESPONSABILITES ET RISQUES ANNEXES"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "assurance de la protection juridique de la collectivité"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "PROTECTION JURIDIQUE DE LA COLLECTIVITE ET PROTECTION JURIDIQUE DES AGENTS ET DES ELUS"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "assurance des prestations statutaires"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "PRESTATIONS STATUTAIRES"
+  }
+ ],
+ "type_marche": [
+  "SERVICES"
+ ],
+ "url_avis": "https://www.boamp.fr/pages/avis/?q=idweb:26-84428"
+}

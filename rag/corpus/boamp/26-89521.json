@@ -1,0 +1,41 @@
+{
+ "code_departement": [
+  "75"
+ ],
+ "datelimitereponse": null,
+ "dateparution": "2026-09-17",
+ "descripteur_libelle": [
+  "Assurance"
+ ],
+ "idweb": "26-89521",
+ "nomacheteur": "Centrale d'Achat du Transport Public",
+ "objet": "Prestations d'assurances destinées à RDT AIN",
+ "procedure_libelle": "Procédure NC",
+ "secteur": "Assurance",
+ "sections": [
+  {
+   "section": "Objet du marché",
+   "texte": "Prestations d'assurances destinées à RDT AIN"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Le présent marché a pour objet la fourniture de prestations d'assurances destinées à RDT Ain. La prestation d'assurance demandée dans le cadre du marché est une assurance Dommages aux biens"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Les prestations d'assurances sont payées par l'entité adjudicatrice destinataire des prestations selon leurs ressources extérieures publiques ou privées."
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Le marché est réservé aux entreprises d'assurances et personnes habilitées à présenter des opérations d'assurances en application des articles L 310-1 et suivants et L 511-1 et suivants du Code des assurances. Sur demande de l'acheteur, le candidat devra pouvoir justifier : de l'agrément ou des agréments de la compagnie pour présenter une offre relative au marché pour lequel il soumissionne ; de l'attestation ORIAS dans le cas d'un intermédiaire d'assurances. A noter que les justificatifs sont accessibles via internet, la demande ne s'effectue qu'en cas l'absence d'informations disponibles."
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Prestations d'assurances destinées à RDT Ain"
+  }
+ ],
+ "type_marche": [
+  "SERVICES"
+ ],
+ "url_avis": "https://www.boamp.fr/pages/avis/?q=idweb:26-89521"
+}

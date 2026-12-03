@@ -1,0 +1,58 @@
+{
+ "code_departement": [
+  "31"
+ ],
+ "datelimitereponse": "2026-10-15T10:00:00+00:00",
+ "dateparution": "2026-09-08",
+ "descripteur_libelle": [
+  "Voirie",
+  "Espaces verts"
+ ],
+ "idweb": "26-86573",
+ "nomacheteur": "LE GRAND OUEST TOULOUSAIN",
+ "objet": "21 011 Entretien des zones d'activités économiques (ZAE) et des abords des ouvrages d'art",
+ "procedure_libelle": "Procédure Ouverte",
+ "secteur": "Voirie",
+ "sections": [
+  {
+   "section": "Objet du marché",
+   "texte": "21 011 Entretien des zones d'activités économiques (ZAE) et des abords des ouvrages d'art"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Entretien des zones d'activités économiques (ZAE) et des abords des ouvrages d'art"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Prix des prestations"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Performance en matière de développement durable"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Le critère \" performance en matière de développement durable \" sera apprécié en fonction des éléments suivants : - Provenance des matériaux utilisés et économie circulaire ; - Mesures particulières prises pour la protection de l'environnement dans le cadre de ce chantier (bois, arbres isolés, etc.) ; - Mesures prises pour la diminution des nuisances sonores et olfactives ; - Mesures prises pour la gestion et valorisation des déchets ; - Pour les travaux de plantation : recours à des essences locales."
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "26 011 Entretien des zones d'activités économiques (ZAE) et des abords des ouvrages d'art"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Entretien des abords en espaces verts, surfaces planes, ronds-points, arbres, désherbage de voirie et démoussage de voirie des zones d'activités économiques"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Prestation d'entretien des bassins d'orage et des exutoires des Zones d'Activités Économiques"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Prestation de dévégétalisation à proximité des ouvrages d'arts intercommunaux"
+  }
+ ],
+ "type_marche": [
+  "SERVICES"
+ ],
+ "url_avis": "https://www.boamp.fr/pages/avis/?q=idweb:26-86573"
+}

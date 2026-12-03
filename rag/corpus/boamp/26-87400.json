@@ -1,0 +1,33 @@
+{
+ "code_departement": [
+  "24"
+ ],
+ "datelimitereponse": "2026-10-15T10:00:00+00:00",
+ "dateparution": "2026-09-10",
+ "descripteur_libelle": [
+  "Assurance"
+ ],
+ "idweb": "26-87400",
+ "nomacheteur": "CDC de la Vallée de l'Homme",
+ "objet": "Assurance des prestations statutaires du personnel de la communauté de communes Vallée de l'Homme",
+ "procedure_libelle": "Procédure Ouverte",
+ "secteur": "Assurance",
+ "sections": [
+  {
+   "section": "Objet du marché",
+   "texte": "Assurance des prestations statutaires du personnel de la communauté de communes Vallée de l'Homme"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Souscription d'un contrat d'assurance statutaire garantissant les risques financiers supportés par la CC Vallée de l'Homme au titre des obligations statutaires dues aux agents titulaires et stagiaires affiliés à la CNRACL"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Voies et délais de recours dont dispose le candidat : - Référé précontractuel prévu aux articles L.551-1 à L.551-12 du code de justice administrative (CJA), et pouvant être exercé avant la signature du contrat. - Référé contractuel prévu aux articles L.551-13 à L.551-23 du CJA, et pouvant être exercé dans les délais prévus à l'article R.551-7 du CJA. - Recours de pleine juridiction pouvant être exercé dans les deux mois suivant la date à laquelle la conclusion du contrat est rendue publique conformément à l'arrêt du Conseil d'État n°358994 du 04/11/2014, Département du Tarn et Garonne"
+  }
+ ],
+ "type_marche": [
+  "SERVICES"
+ ],
+ "url_avis": "https://www.boamp.fr/pages/avis/?q=idweb:26-87400"
+}

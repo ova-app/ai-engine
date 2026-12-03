@@ -1,0 +1,49 @@
+{
+ "code_departement": [
+  "14"
+ ],
+ "datelimitereponse": "2026-12-07T14:30:00+00:00",
+ "dateparution": "2026-11-01",
+ "descripteur_libelle": [
+  "Voirie"
+ ],
+ "idweb": "26-105733",
+ "nomacheteur": "Conseil départemental du Calvados",
+ "objet": "Aménagement des rues Maréchal de Tourville et Croiseur Montcalm RD514 à Port en Bessin Huppain",
+ "procedure_libelle": "Procédure Ouverte",
+ "secteur": "Voirie",
+ "sections": [
+  {
+   "section": "Objet du marché",
+   "texte": "Aménagement des rues Maréchal de Tourville et Croiseur Montcalm RD514 à Port en Bessin Huppain"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Groupement de commande passé avec la commune de Port en Bessin."
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Département : La durée des travaux est de 8 mois La durée de préparation est de 1 mois. Commune : La durée des travaux est de 35 semaines. La durée de préparation est de 1 mois Il y a 350 heures d'insertion pour les travaux de la commune."
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "15 points - Valeur technique"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "15 points - Valeur environnementale"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Les voies de recours ouvertes aux candidats sont les suivantes : a) Précisions concernant le(s) délai(s) d'introduction des recours : - Référé précontractuel prévu aux articles L.551-1 à L.551-12 et R.551-1 à R.551-6 du Code de justice administrative (CJA), et pouvant être exercé avant la signature du contrat, - Référé contractuel prévu aux articles L.551-13 à L.551-23 et R.551-7 à R.551-10 du CJA, et pouvant être exercé dans un délai de trente et un jours à compter de la publication de l'avis d'attribution du marché, - Recours de pleine juridiction en contestation de la validité du contrat : délai de 2 mois à compter de l'accomplissement des mesures de publicité appropriées."
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Les travaux consistent à : - effectuer les terrassements nécessaires à la réalisation des chaussées, parking, trottoirs, espaces verts et autres dépendances (y compris démolitions de tout type nécessaires) ; - réaliser trois plateaux surélevés ; - réaliser une porte d’entrée d’agglomération ; - fournir et poser des bordures de trottoir et caniveaux ; - réaliser l’assainissement pluvial ; - réaliser la réfection de chaussée sur la RD 514 ; - réaliser la signalisation horizontale et verticale ainsi que les marquages urbains ; - fournir et mettre en œuvre la terre végétale pour espaces verts ; - etc."
+  }
+ ],
+ "type_marche": [
+  "TRAVAUX"
+ ],
+ "url_avis": "https://www.boamp.fr/pages/avis/?q=idweb:26-105733"
+}

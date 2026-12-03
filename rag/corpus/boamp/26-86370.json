@@ -1,0 +1,38 @@
+{
+ "code_departement": [
+  "67"
+ ],
+ "datelimitereponse": "2026-10-06T10:00:00+00:00",
+ "dateparution": "2026-09-06",
+ "descripteur_libelle": [
+  "Espaces verts",
+  "Voirie"
+ ],
+ "idweb": "26-86370",
+ "nomacheteur": "Eurométropole de Strasbourg",
+ "objet": "Travaux d'aménagements des espaces publics du secteur Grünewald Watteau à Strasbourg - NPNRU Elsau",
+ "procedure_libelle": "Procédure Ouverte",
+ "secteur": "Voirie",
+ "sections": [
+  {
+   "section": "Objet du marché",
+   "texte": "Travaux d'aménagements des espaces publics du secteur Grünewald Watteau à Strasbourg - NPNRU Elsau"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Chaque lot fera l'objet d'une attribution séparée. Les prestations sont réglées par des prix unitaires"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Référé pré-contractuel prévu aux articles L.551-1 à L.551-12 du Code de justice administrative (CJA), et pouvant être exercé avant la signature du contrat. Référé contractuel prévu aux articles L.551-13 à L.551-23 du CJA, et pouvant être exercé dans les délais prévus à l'article R. 551-7 du CJA. Recours de pleine juridiction ouvert aux tiers justifiant d'un intérêt lésé, et pouvant être exercé dans les deux mois suivant la date à laquelle la conclusion du contrat est rendue publique"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Territoire de l'Eurométropole de Strasbourg 67076 strasbourg cedex"
+  }
+ ],
+ "type_marche": [
+  "TRAVAUX"
+ ],
+ "url_avis": "https://www.boamp.fr/pages/avis/?q=idweb:26-86370"
+}

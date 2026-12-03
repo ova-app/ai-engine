@@ -1,0 +1,66 @@
+{
+ "code_departement": [
+  "69",
+  "42",
+  "43"
+ ],
+ "datelimitereponse": "2026-12-04T10:00:00+00:00",
+ "dateparution": "2026-11-06",
+ "descripteur_libelle": [
+  "Voirie",
+  "Espaces verts",
+  "Terrassement",
+  "Maçonnerie"
+ ],
+ "idweb": "26-107445",
+ "nomacheteur": "Conseil Régional Auvergne-Rhône-Alpes",
+ "objet": "ViaDolaizon - Aménagement des Carmes au Puy-en-Velay - Lot 5 & 6 Travaux : Terrassement - Réseaux - Voiries - Maçonneries et Espaces Verts",
+ "procedure_libelle": "Procédure Ouverte",
+ "secteur": "Voirie",
+ "sections": [
+  {
+   "section": "Objet du marché",
+   "texte": "ViaDolaizon - Aménagement des Carmes au Puy-en-Velay - Lot 5 & 6 Travaux : Terrassement - Réseaux - Voiries - Maçonneries et Espaces Verts"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Réalisation des travaux pour l'aménagement du parvis de l'Eglise des Carmes au Puy-en-Velay"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Organisation du chantier"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Dimension environnementale des engagements du titulaire pour la réalisation des travaux"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Sur la base du détail estimatif quantitatif"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Cf Règlement de la Consultation"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Lot 5 : Terrassement - Réseaux - Voiries - Maçonneries - Secteur des Carmes au Puy-en-Velay"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Sur la base du Détail Estimatif Quantitatif"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "6 - Espaces Verts - Secteur Carmes au Puy-en-Velay"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "6 - Espaces Verts - Secteur Carmes"
+  }
+ ],
+ "type_marche": [
+  "TRAVAUX"
+ ],
+ "url_avis": "https://www.boamp.fr/pages/avis/?q=idweb:26-107445"
+}

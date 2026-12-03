@@ -1,0 +1,65 @@
+{
+ "code_departement": [
+  "74"
+ ],
+ "datelimitereponse": "2026-09-25T10:00:00+00:00",
+ "dateparution": "2026-09-20",
+ "descripteur_libelle": [
+  "Assurance"
+ ],
+ "idweb": "26-90522",
+ "nomacheteur": "Syndicat des énergies et de l'aménagement numérique de la Haute-Savoie (SYANE)",
+ "objet": "MARCHÉS DE SERVICES RELATIFS À DES PRESTATIONS D'ASSURANCE POUR LES BESOINS DU SYANE",
+ "procedure_libelle": "Procédure Ouverte",
+ "secteur": "Assurance",
+ "sections": [
+  {
+   "section": "Objet du marché",
+   "texte": "MARCHÉS DE SERVICES RELATIFS À DES PRESTATIONS D'ASSURANCE POUR LES BESOINS DU SYANE"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Souscription de différents contrats d'assurances au profit du SYANE (du 01/01/2027 au 31/12/2031) &amp;quot;Dommages aux biens et risques annexes&amp;quot; (Lot 1) &amp;quot;Responsabilité et risques annexes&amp;quot; (Lot 2) &amp;quot;Flotte automobile et risques annexes&amp;quot; (Lot 3) &amp;quot;Risques statutaires du personnel&amp;quot; (Lot 4) &amp;quot;Protection juridique des personnes physiques&amp;quot; (Lot 5)"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Le présent marché peut faire l'objet de : - Un référé précontractuel, en application de l'article L.551.1 du Code de justice administrative jusqu'à la signature du marché, - Un référé contractuel, en application de l'article L.551.13 et suivants du Code de justice administrative, à compter de la signature du marché et dans un délai de 31 jours, à compter de la publication de l'avis d'attribution ou 6 mois, à compter du lendemain du jour de la conclusion du contrat, si aucun avis d'attribution n'a été publié, - Un recours en contestation de validité, dans un délai de deux mois à compter de la publication de l'avis d'attribution"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Assurance « Dommages aux biens et risques annexes »"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "La variante imposée ayant le caractère de prestation alternative est définie au cahier des clauses particulières"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Assurance « Responsabilité et risques annexes »"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Pour la valeur estimée, il est pris comme référence l'offre de base + la prestation supplémentaire éventuelle (cf : cahier des clauses techniques particulières)"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Assurance « Flotte automobile et risques annexes »"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Pour la valeur estimée, il est pris comme référence l'offre de base + la prestation supplémentaires éventuelle (cf: cahier des clauses techniques particulières)"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Assurance « Risques statutaires du personnel »"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Assurance « Protection juridique des personnes physiques »"
+  }
+ ],
+ "type_marche": [
+  "SERVICES"
+ ],
+ "url_avis": "https://www.boamp.fr/pages/avis/?q=idweb:26-90522"
+}

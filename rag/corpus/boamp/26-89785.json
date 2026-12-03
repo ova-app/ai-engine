@@ -1,0 +1,45 @@
+{
+ "code_departement": [
+  "93"
+ ],
+ "datelimitereponse": "2026-10-30T10:00:00+00:00",
+ "dateparution": "2026-09-18",
+ "descripteur_libelle": [
+  "Assurance"
+ ],
+ "idweb": "26-89785",
+ "nomacheteur": "Ville d&#039;Aubervilliers",
+ "objet": "PRESTATIONS DE SERVICES D'ASSURANCE CONSTRUCTION POUR LA COMMUNE D’AUBERVILLIERS",
+ "procedure_libelle": "Procédure Ouverte",
+ "secteur": "Assurance",
+ "sections": [
+  {
+   "section": "Objet du marché",
+   "texte": "PRESTATIONS DE SERVICES D'ASSURANCE CONSTRUCTION POUR LA COMMUNE D’AUBERVILLIERS"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Le marché concerne la souscription et la gestion de contrats d’assurance construction."
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "critère technique : conditions techniques basées sur le respect optimal des conditions définies sur les cahiers des clauses techniques particulières (coefficient 0,5)"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "critère prix : conditions financières (coefficient 0,4)"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "critère social et environnemental : selon les réponses apportées à l’annexe 1 de l'acte d'engagement (coefficient 0,1)."
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "voir documents de la consultation"
+  }
+ ],
+ "type_marche": [
+  "SERVICES"
+ ],
+ "url_avis": "https://www.boamp.fr/pages/avis/?q=idweb:26-89785"
+}

@@ -1,0 +1,51 @@
+{
+ "code_departement": [
+  "67",
+  "68"
+ ],
+ "datelimitereponse": "2026-11-17T10:00:00+00:00",
+ "dateparution": "2026-10-18",
+ "descripteur_libelle": [
+  "Voirie",
+  "Contrôle technique"
+ ],
+ "idweb": "26-100504",
+ "nomacheteur": "Collectivité européenne d Alsace",
+ "objet": "Contrôle extérieur des chaussées",
+ "procedure_libelle": "Procédure Ouverte",
+ "secteur": "Voirie",
+ "sections": [
+  {
+   "section": "Objet du marché",
+   "texte": "Contrôle extérieur des chaussées"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Contrôle extérieur des chaussées - Services autoroutiers, territoire du Bas-Rhin et territoire du Haut-Rhin"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Performance en matière de protection de l'environnement"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "voir documents de la consultation"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Période initiale : 18 février 2027 ou sa date de notification si celle-ci est postérieure. Il prend fin le 31 décembre 2027. Puis reconductible trois fois avec chaque période durant 12 mois."
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Service routier d'Haguenau, de Saverne et de Sélestat"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Service routier de Colmar, de Mulhouse et de Saint-Louis"
+  }
+ ],
+ "type_marche": [
+  "SERVICES"
+ ],
+ "url_avis": "https://www.boamp.fr/pages/avis/?q=idweb:26-100504"
+}

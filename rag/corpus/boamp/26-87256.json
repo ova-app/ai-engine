@@ -1,0 +1,79 @@
+{
+ "code_departement": [
+  "974"
+ ],
+ "datelimitereponse": "2026-09-28T10:00:00+00:00",
+ "dateparution": "2026-09-10",
+ "descripteur_libelle": [
+  "Assurance",
+  "Etude",
+  "Prestations de services"
+ ],
+ "idweb": "26-87256",
+ "nomacheteur": "SMTD Sud et Ouest de la Réunion",
+ "objet": "AOO.MARCHE PUBLIC DE SERVICES D'ASSURANCE (lots 1 à 5)",
+ "procedure_libelle": "Procédure Ouverte",
+ "secteur": "Assurance",
+ "sections": [
+  {
+   "section": "Objet du marché",
+   "texte": "AOO.MARCHE PUBLIC DE SERVICES D'ASSURANCE (lots 1 à 5)"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Le Syndicat Mixte de Traitement des Déchets de La Réunion procède à une consultation en vue de souscrire les contrats d'assurances qui constituent l'ensemble du marché. Les prestations sont réparties en 5â¯lots techniques, traités par marchés séparés."
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Critère 1 - Valeur technique (60 points)"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "- Sous-critère 1 - Conditions de garanties (46 points) Le détail de la répartition des points sera précisé pour chaque lot au début du cahier des clauses particulières. - Sous-critère 2 - Modalités de gestion des dossiers et des sinistres (10 points) Ce sous-critère sera noté à partir des réponses apportées par le candidat à l'annexe n° 2 à l'acte d'engagement \" Convention de gestion \". Sous-critère 3 - Performances en matières environnementales (4 points) Ce sous-critère sera noté à partir des réponses apportées par le candidat à l'annexe n°5 du Règlement de Consultation."
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Critère 2 - Tarification (40 points)"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Ce critère sera jugé sur la base du montant de la prime annuelle TTC (article 2 de l'Acte d'engagement). Le calcul de la prime TTC sera effectué par application du prix unitaire sur la dernière assiette de prime connue et/ou sur une assiette de prime estimative, avec ajout des éventuels honoraires de courtage ou frais de gestion."
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Les dates et heures mentionnées sont données à titre indicatif."
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "L'ouverture se fait dans les locaux du Pouvoir Adjudicateur."
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Dommages aux biens et risques annexes"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Le détail des prestations figure dans l'Acte d'Engagement, le Cahier des Clauses Particulières et les Conditions Particulières."
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Responsabilité et risques annexes"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Flotte automobile et risques annexes"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Protection juridique des personnes physiques"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Risques statutaires du personnel titulaire"
+  }
+ ],
+ "type_marche": [
+  "SERVICES"
+ ],
+ "url_avis": "https://www.boamp.fr/pages/avis/?q=idweb:26-87256"
+}

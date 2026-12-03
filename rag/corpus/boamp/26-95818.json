@@ -1,0 +1,50 @@
+{
+ "code_departement": [
+  "59",
+  "62",
+  "80"
+ ],
+ "datelimitereponse": "2026-11-09T11:00:00+00:00",
+ "dateparution": "2026-10-06",
+ "descripteur_libelle": [
+  "Voirie",
+  "Espaces verts",
+  "Voirie et réseaux divers",
+  "Eclairage public"
+ ],
+ "idweb": "26-95818",
+ "nomacheteur": "SPL DE L'ARTOIS",
+ "objet": "100012_Travaux de requalification des voiries de la cité de la Justice à AUBY (59) dans le cadre du grand projet urbain Engagement pour le Renouveau du Bassin Minier (ERBM).",
+ "procedure_libelle": "Procédure Ouverte",
+ "secteur": "Voirie",
+ "sections": [
+  {
+   "section": "Objet du marché",
+   "texte": "100012_Travaux de requalification des voiries de la cité de la Justice à AUBY (59) dans le cadre du grand projet urbain Engagement pour le Renouveau du Bassin Minier (ERBM)."
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "La consultation a pour objet la conclusion de marché de travaux pour la requalification des voiries de la cité de la Justice à AUBY (59). Cette consultation est découpée en 4 lots (le lot 3 sera porté par la ville).Cette consultation est décomposée en phases et comporte une clause d'insertion sociale."
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Les marchés font l'objet de la mise en place d'une clause d'insertion sociale Une visite de site n'est pas obligatoire mais est recommandée par le maître d'ouvrage. Il sera demandé aux candidats de fournir une attestation sur l'honneur dans son offre précisant qu'il a bien connaissance des lieux."
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Voirie, Terrassement, Tranchée"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Réseaux secs, Eclairage public, Fourreaux"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Aménagements paysagers"
+  }
+ ],
+ "type_marche": [
+  "TRAVAUX"
+ ],
+ "url_avis": "https://www.boamp.fr/pages/avis/?q=idweb:26-95818"
+}

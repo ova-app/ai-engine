@@ -1,0 +1,41 @@
+{
+ "code_departement": [
+  "42"
+ ],
+ "datelimitereponse": "2026-10-16T15:00:00+00:00",
+ "dateparution": "2026-09-17",
+ "descripteur_libelle": [
+  "Assurance"
+ ],
+ "idweb": "26-89414",
+ "nomacheteur": "SIEL Territoire d'énergie Loire",
+ "objet": "Services d'assurance pour le SIEL TE",
+ "procedure_libelle": "Procédure Ouverte",
+ "secteur": "Assurance",
+ "sections": [
+  {
+   "section": "Objet du marché",
+   "texte": "Services d'assurance pour le SIEL TE"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Le contrat porte sur les prestations suivantes : Services d'assurance pour le SIEL TE Le descriptif détaillé de chaque lot figure dans le cahier ces clauses particulières et le dossier technique propre à chaque lot"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Lot n°1 Assurance dommage aux biens et risques annexes des locaux du SIEL TE"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Lot n°2 Assurance dommage aux biens des panneaux photovoltaiques et des centrales photovoltaiques"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Lot n°3 Assurance dommages aux biens des installations d'énergie renouvelables"
+  }
+ ],
+ "type_marche": [
+  "SERVICES"
+ ],
+ "url_avis": "https://www.boamp.fr/pages/avis/?q=idweb:26-89414"
+}

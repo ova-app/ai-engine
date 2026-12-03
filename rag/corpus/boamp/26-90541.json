@@ -1,0 +1,45 @@
+{
+ "code_departement": [
+  "75"
+ ],
+ "datelimitereponse": "2026-10-05T12:00:00+00:00",
+ "dateparution": "2026-09-20",
+ "descripteur_libelle": [
+  "Assurance"
+ ],
+ "idweb": "26-90541",
+ "nomacheteur": "ASSEMBLEE NATIONALE",
+ "objet": "ASSURANCE DOMMAGES AUX BIENS ET BÂTIMENTS DE L'ASSEMBLÉE NATIONALE",
+ "procedure_libelle": "Procédure Ouverte",
+ "secteur": "Assurance",
+ "sections": [
+  {
+   "section": "Objet du marché",
+   "texte": "ASSURANCE DOMMAGES AUX BIENS ET BÂTIMENTS DE L'ASSEMBLÉE NATIONALE"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Le présent marché a pour objet l’assurance dommages aux biens et bâtiments de l'Assemblée nationale. Les caractéristiques techniques des prestations sont indiquées dans les cahiers des clauses particulières (CCP) de chaque lot."
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "La durée et les lieux d’exécution des prestations sont indiqués à l’article « Durée et lieux d’exécution » du CCP."
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Lot 1 : Première ligne d’assurance"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Le marché prend la forme d’un marché conclu à prix global et forfaitaire. Il est conclu pour une durée de 12 (douze) mois à compter du 1er janvier 2027 à 0h00 ou de sa date de notification si celle-ci est postérieure. Le marché est reconduit tacitement 3 (trois) fois par périodes consécutives de 12 (douze) mois. La date de fin de la première période est fixée dans tous les cas au 31 décembre 2027 à 23h59. En cas de non-reconduction, le titulaire du marché en est informé par lettre recommandée avec accusé réception au moins trois (3) mois avant la date de la reconduction. La non-reconduction du marché n’ouvre droit à aucune indemnisation au profit du titulaire. Une visite du site de l'Assemblée nationale peut être demandée dans les conditions mentionnées au règlement de la consultation (RC). Les dates et heures des visites facultatives sont mentionnées en page de garde du RC. Les lieux d’exécution des prestations sont indiqués à l’article « Durée et lieux d’exécution » du CCP. Le dossier de consultation des entreprises comporte un document confidentiel qui sera transmis uniquement sur demande, selon les modalités indiquées au RC."
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Lot 2 : Seconde ligne d’assurance"
+  }
+ ],
+ "type_marche": [
+  "SERVICES"
+ ],
+ "url_avis": "https://www.boamp.fr/pages/avis/?q=idweb:26-90541"
+}

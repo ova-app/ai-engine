@@ -1,0 +1,45 @@
+{
+ "code_departement": [
+  "63"
+ ],
+ "datelimitereponse": "2026-09-14T10:00:00+00:00",
+ "dateparution": "2026-09-13",
+ "descripteur_libelle": [
+  "Voirie"
+ ],
+ "idweb": "26-88204",
+ "nomacheteur": "CLERMONT AUVERGNE METROPOLE",
+ "objet": "FOURNITURE ET LIVRAISON DE PRODUITS DE TRAITEMENT ET DE NETTOIEMENT DE LA VOIRIE",
+ "procedure_libelle": "Procédure Ouverte",
+ "secteur": "Voirie",
+ "sections": [
+  {
+   "section": "Objet du marché",
+   "texte": "FOURNITURE ET LIVRAISON DE PRODUITS DE TRAITEMENT ET DE NETTOIEMENT DE LA VOIRIE"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Fourniture et livraison de produits de traitement et de nettoiement de la voirie."
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Le prix n'est pas le seul critère d'attribution et tous les critères sont énoncés uniquement dans les documents du marché. Il est recommandé au candidat de créer un compte sur la plateforme de dématérialisation où elle renseignera notamment le nom de l'organisme soumissionnaire, et une adresse électronique afin de se tenir informé des modifications éventuelles intervenant en cours d'une procédure (ajout d'une pièce au DCE, envoi d'une liste de réponses aux questions reçues...). Nota : Des questions/réponses peuvent avoir été posées et répondues en amont du retrait du dossier de consultation par l'opérateur économique. Il lui appartient donc de les consulter."
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Les modalités de financement et de règlement sont mentionnées dans le CCP."
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Montant minimum annuel 20 000,00 euros H.T. et Montant maximum annuel 200 000,00 euros H.T.. Les montants sont identiques pour les périodes de reconduction. Les bons de commande sont émis au fur et à mesure des besoins. Les conditions de participation sont précisées dans le Règlement de Consultation."
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "La durée initiale de l'accord-cadre est fixée à 12 mois à compter de la date de notification de l’accord-cadre. Il pourra être reconduit 3 fois par période de 12 mois."
+  }
+ ],
+ "type_marche": [
+  "FOURNITURES"
+ ],
+ "url_avis": "https://www.boamp.fr/pages/avis/?q=idweb:26-88204"
+}

@@ -1,0 +1,29 @@
+{
+ "code_departement": [
+  "84"
+ ],
+ "datelimitereponse": "2026-10-21T10:00:00+00:00",
+ "dateparution": "2026-09-19",
+ "descripteur_libelle": [
+  "Assurance"
+ ],
+ "idweb": "26-90306",
+ "nomacheteur": "VILLE DE LE PONTET",
+ "objet": "Prestations d'assurance du patrimoine et risques annexes\n-pour la commune du Pontet\n-pour le CCAS\n-pour la résidence autonomie des Floralies",
+ "procedure_libelle": "Procédure Ouverte",
+ "secteur": "Assurance",
+ "sections": [
+  {
+   "section": "Objet du marché",
+   "texte": "Prestations d'assurance du patrimoine et risques annexes -pour la commune du Pontet -pour le CCAS -pour la résidence autonomie des Floralies"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Groupement de commande Ville du Pontet/CCAS/Résidence autonomie Les Floralies Le nouveau contrat issu de la consultation a une durée de 5 ans : il prendra effet le 1er janvier 2027 à 0h00 et prendra fin le 31 décembre 2031 à 24h00. En tout état de cause, la couverture des risques est effective dès la date d'effet du contrat, le 1er janvier 2027 à 0h00"
+  }
+ ],
+ "type_marche": [
+  "SERVICES"
+ ],
+ "url_avis": "https://www.boamp.fr/pages/avis/?q=idweb:26-90306"
+}

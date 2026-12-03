@@ -1,0 +1,46 @@
+{
+ "code_departement": [
+  "20B",
+  "20A"
+ ],
+ "datelimitereponse": "2026-09-25T10:00:00+00:00",
+ "dateparution": "2026-09-20",
+ "descripteur_libelle": [
+  "Assurance"
+ ],
+ "idweb": "26-90391",
+ "nomacheteur": "EPIC U Caminu di Ferru di a Corsica",
+ "objet": "Assurance complémentaire santé pour l'EPIC CFC",
+ "procedure_libelle": "Procédure Ouverte",
+ "secteur": "Assurance",
+ "sections": [
+  {
+   "section": "Objet du marché",
+   "texte": "Assurance complémentaire santé pour l'EPIC CFC"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "La présente consultation porte sur le régime de complémentaire santé pour l'ensemble des salariés de l'EPIC U Caminu di Ferru di a Corsica prévue dans l'accord collectif du 15 octobre 2025 prévoyant un régime obligatoire de remboursement de frais médicaux. Le régime des frais de santé sera cofinancé par l'employeur et le salarié pour sa base obligatoire. Il devra également prévoir une option facultative à charge du salarié seul. Le régime devra prévoir le maintien de la garantie : - aux anciens salariés au chômage au-delà de la période de portabilité prévue par la réglementation - aux anciens salariés retraités en conformité avec la législation de la loi Evin - aux salariés dont le contrat de travail est suspendu et sans rémunération. Le financement de ces maintiens étant exclusivement à la charge des intéressés. Les comptes de résultats 2023, 2024, 2025 ainsi que le tableau des garanties souhaitées sont joints au présent avis"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Aucune clause de garantie financière prévue"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Prestations réglées par des prix unitaires. Prix révisables. Aucune avance prévue. Délai global de paiement des prestations de 30 jours sur présentation de l'appel à cotisation trimestrielle. La part de cotisations salariales sera précomptée par Cfc sur les salaires mensuels. L'option pourra être appelée directement sur le compte du salarié intéressé. Les cotisations relevant des structures d'accueil seront appelées directement auprès des intéressés modalités de financement des prestations : Ressources propres -paiement direct"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Référé pré-contractuel prévu aux articles L.551-1 à L.551-12 du Code de justice administrative (CJA), et pouvant être exercé avant la signature du contrat. Référé contractuel prévu aux articles L.551-13 à L.551-23 du CJA, et pouvant être exercé dans les délais prévus à l'article R. 551-7 du CJA. Recours de pleine juridiction ouvert aux tiers justifiant d'un intérêt lésé, et pouvant être exercé dans les deux mois suivant la date à laquelle la conclusion du contrat est rendue publique"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Le régime des frais de santé sera cofinancé par l'employeur et le salarié pour sa base obligatoire. Il devra également prévoir une option facultative à charge du salarié seul"
+  }
+ ],
+ "type_marche": [
+  "SERVICES"
+ ],
+ "url_avis": "https://www.boamp.fr/pages/avis/?q=idweb:26-90391"
+}

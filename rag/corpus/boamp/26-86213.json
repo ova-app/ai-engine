@@ -1,0 +1,37 @@
+{
+ "code_departement": [
+  "57"
+ ],
+ "datelimitereponse": "2026-10-20T10:00:00+00:00",
+ "dateparution": "2026-09-06",
+ "descripteur_libelle": [
+  "Assurance"
+ ],
+ "idweb": "26-86213",
+ "nomacheteur": "Cté d'Agglo. Forbach Porte de France",
+ "objet": "Convention de participation couvrant le risque \"santé\"",
+ "procedure_libelle": "Procédure Ouverte",
+ "secteur": "Assurance",
+ "sections": [
+  {
+   "section": "Objet du marché",
+   "texte": "Convention de participation couvrant le risque \"santé\""
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Contrat d'assurance groupe santé, à adhésion facultative des agents publics de la Communauté d'Agglomération de Forbach Porte de France"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Le marché est réservé aux entreprises d'assurance et personnes habilitées à présenter des opérations d'assurances avec ou non des intermédiaires en assurance en vertu des articles L310-1 et suivants et L511-1 et suivants du Code des assurances."
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Tribunal Administratif de Strasbourg"
+  }
+ ],
+ "type_marche": [
+  "SERVICES"
+ ],
+ "url_avis": "https://www.boamp.fr/pages/avis/?q=idweb:26-86213"
+}

@@ -1,0 +1,59 @@
+{
+ "code_departement": [
+  "84"
+ ],
+ "datelimitereponse": "2026-11-19T15:30:00+00:00",
+ "dateparution": "2026-10-20",
+ "descripteur_libelle": [
+  "Signalétique",
+  "Signalisation",
+  "Voirie"
+ ],
+ "idweb": "26-101419",
+ "nomacheteur": "Département de Vaucluse",
+ "objet": "Pose de signalisation verticale permanente et temporaire",
+ "procedure_libelle": "Procédure Ouverte",
+ "secteur": "Voirie",
+ "sections": [
+  {
+   "section": "Objet du marché",
+   "texte": "Pose de signalisation verticale permanente et temporaire"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Le présent marché a pour objet la pose de signalisation verticale permanente et temporaire, dans le département de Vaucluse, sur ses routes limitrophes et occasionnellement sur le domaine autoroutier."
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "- Référé précontractuel prévu aux articles L.551-1 à L.551-12 du Code de justice administrative et pouvant être exercé avant la signature du contrat ; - Référé contractuel prévu aux articles L.551-13 à L.551-23 du Code de justice administrative et pouvant être exercé dans les six mois à compter du lendemain du jour de la conclusion du marché ; - Recours pour excès de pouvoir prévu aux articles R.421-1 à R.421-7 du Code de justice administrative contre les clauses réglementaires du contrat et pouvant être exercé dans un délai de deux mois suivant la date à laquelle la conclusion du marché est rendue publique ; - Recours de pleine juridiction ouvert aux tiers justifiant d'un intérêt lésé et pouvant être exercé dans les deux mois suivant la date à laquelle la conclusion du contrat est rendue publique"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Pose de signalisation verticale permanente"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Pose de signalisation verticale permanente fournie par le département de Vaucluse pour tout type de travaux"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Montants contractuels annuels : Minimum : Sans montants minimum Maximum : 800 000 euros HT Nombre maximal de participants (BT-113-Lot) = Nombre maximal d'attributaire par lot"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Pose de signalisation verticale temporaire"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Pose de signalisation verticale temporaire pour tout type de travaux"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Montants contractuels annuels : Minimum : Sans montants minimum Maximum : 2 000 000 euros HT Nombre maximal de participants (BT-113-Lot) = Nombre maximal d'attributaire par lot"
+  }
+ ],
+ "type_marche": [
+  "TRAVAUX"
+ ],
+ "url_avis": "https://www.boamp.fr/pages/avis/?q=idweb:26-101419"
+}

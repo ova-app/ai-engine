@@ -1,0 +1,49 @@
+{
+ "code_departement": [
+  "45"
+ ],
+ "datelimitereponse": "2026-11-19T11:00:00+00:00",
+ "dateparution": "2026-10-20",
+ "descripteur_libelle": [
+  "Voirie"
+ ],
+ "idweb": "26-101331",
+ "nomacheteur": "Conseil départemental du Loiret",
+ "objet": "Balayage des routes du département du Loiret",
+ "procedure_libelle": "Procédure Ouverte",
+ "secteur": "Voirie",
+ "sections": [
+  {
+   "section": "Objet du marché",
+   "texte": "Balayage des routes du département du Loiret"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "La procédure de passation utilisée est : l'appel d'offres ouvert. Elle est soumise aux dispositions des articles L. 2124-2, R. 2124-2 1° et R. 2161-2 à R. 2161-5 du Code de la commande publique"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Balayage des routes du département du Loiret - Agences Territoriales d'Orléans et de Pithiviers"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Agences Territoriales d'Orléans et de Pithiviers"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "L'accord-cadre est reconduit tacitement jusqu'à son terme. Le nombre de périodes de reconduction est fixé à 3. La durée de chaque période de reconduction est de 1 an. La durée maximale du contrat, toutes périodes confondues, est de 4 ans. La reconduction est considérée comme acceptée si aucune décision écrite contraire n'est prise par le pouvoir adjudicateur au moins 1 mois avant la fin de la durée de validité de l'accord-cadre. Le titulaire ne peut pas refuser la reconduction"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Balayage des routes du département du Loiret - Agences Territoriales de Montargis et de Sully-sur-Loire"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Agences Territoriales de Montargis et de Sully-sur-Loire"
+  }
+ ],
+ "type_marche": [
+  "SERVICES"
+ ],
+ "url_avis": "https://www.boamp.fr/pages/avis/?q=idweb:26-101331"
+}

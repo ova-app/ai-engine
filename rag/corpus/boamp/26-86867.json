@@ -1,0 +1,29 @@
+{
+ "code_departement": [
+  "49"
+ ],
+ "datelimitereponse": "2026-09-28T10:00:00+00:00",
+ "dateparution": "2026-09-09",
+ "descripteur_libelle": [
+  "Assurance"
+ ],
+ "idweb": "26-86867",
+ "nomacheteur": "Ville de Saint Barthélemy d'Anjou (49)",
+ "objet": "« Le dossier de consultation a été remplacé. Les candidats sont invités à télécharger la dernière version du DCE et à établir leur offre exclusivement sur cette base. »",
+ "procedure_libelle": "Procédure Ouverte",
+ "secteur": "Assurance",
+ "sections": [
+  {
+   "section": "Objet du marché",
+   "texte": "Marché Assurances des Risques Statutaires des agents affiliés CNRACL pour la commune de Saint-Barthélemy-d'Anjou et son CCAS"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Référé précontractuel Jusqu’à la signature du contrat Article L551-1 du CJA Référé contractuel Dans les 31 jours suivant la notification de la conclusion du marché ou, à défaut, dans les 6 mois suivant la notification du marché Articles L551-13 et suivants, R551-7 du CJA Recours en contestation de la validité du contrat Dans un délai de 2 mois à compter de l'accomplissement des mesures de publicité appropriées Conseil d'État, 4 avril 2014, Département du Tarn et Garonne, n°359894)"
+  }
+ ],
+ "type_marche": [
+  "SERVICES"
+ ],
+ "url_avis": "https://www.boamp.fr/pages/avis/?q=idweb:26-86867"
+}

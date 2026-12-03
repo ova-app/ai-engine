@@ -1,0 +1,53 @@
+{
+ "code_departement": [
+  "12"
+ ],
+ "datelimitereponse": "2026-10-05T09:00:00+00:00",
+ "dateparution": "2026-09-03",
+ "descripteur_libelle": [
+  "Assurance"
+ ],
+ "idweb": "26-85084",
+ "nomacheteur": "Ouest Aveyron Communauté",
+ "objet": "Services d'assurances",
+ "procedure_libelle": "Procédure Ouverte",
+ "secteur": "Assurance",
+ "sections": [
+  {
+   "section": "Objet du marché",
+   "texte": "Services d'assurances"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "La présente consultation a pour objet la souscription et la gestion des contrats d'assurance d'Ouest Aveyron Communauté pour la période du 1er janvier 2027 au 31 décembre 2030. Les prestations comprennent la couverture des risques, la gestion administrative des contrats, la gestion et le règlement des sinistres ainsi que les prestations d'accompagnement prévues par les pièces du marché."
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "DOMMAGES AUX BIENS ET RISQUES ANNEXES"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Le contrat garantit les biens immobiliers et mobiliers appartenant à Ouest Aveyron Communauté, occupés par elle, mis à sa disposition ou dont elle a la garde, conformément à l'état du patrimoine annexé au présent CCTP. Les bâtiments sont garantis en valeur de reconstruction à neuf et les contenus en valeur de remplacement à neuf, sous réserve des stipulations particulières du contrat. Les sinistres sont indemnisés taxes comprises lorsque celles-ci restent à la charge de l'assuré."
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "RESPONSABILITÉ CIVILE ET RISQUES ANNEXES"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Le contrat garantit les conséquences pécuniaires de la responsabilité susceptible d'incomber à Ouest Aveyron Communauté en raison de ses compétences, de ses activités, de son patrimoine, de ses agents, de ses élus et, plus généralement, des personnes intervenant pour son compte. La garantie s'applique à l'ensemble des services et activités déclarés à la souscription et figurant dans les statuts ou l'état des compétences annexé au présent CCTP."
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "FLOTTE AUTOMOBILE ET RISQUES ANNEXES"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Le contrat a pour objet d'assurer, sous la forme d'un contrat flotte, l'ensemble des véhicules terrestres à moteur appartenant à Ouest Aveyron Communauté, pris en location, mis à sa disposition ou temporairement confiés, conformément à l'état de flotte annexé au présent CCTP."
+  }
+ ],
+ "type_marche": [
+  "SERVICES"
+ ],
+ "url_avis": "https://www.boamp.fr/pages/avis/?q=idweb:26-85084"
+}

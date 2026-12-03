@@ -1,0 +1,49 @@
+{
+ "code_departement": [
+  "25"
+ ],
+ "datelimitereponse": "2026-10-19T12:00:00+00:00",
+ "dateparution": "2026-09-20",
+ "descripteur_libelle": [
+  "Assurance"
+ ],
+ "idweb": "26-90659",
+ "nomacheteur": "Service Départemental d'Incendie et de Secours du Doubs",
+ "objet": "Prestation d'assurances « Dommages aux biens et risques annexes » au profit du SDIS du Doubs",
+ "procedure_libelle": "Procédure Ouverte",
+ "secteur": "Assurance",
+ "sections": [
+  {
+   "section": "Objet du marché",
+   "texte": "Prestation d'assurance « Dommages aux biens et risques annexes» pour les besoins du SDIS du DOUBS."
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Souscription du contrat d'assurance « Dommages aux biens et risques annexes» au profit du SDIS du DOUBS."
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Valeur technique sur 60 points. Ce critère sera jugé à partir des réponses apportées par le candidat au cahier des clauses particulières valant conditions particulières."
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Tarification sur 35 points. Ce critère sera jugé sur la base de la prime TTC"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Valeur environnementale 5 points. Ce critère sera jugé à partir des réponses apportées à l'annexe 3 à l'acte d'engagement."
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Assurance « Dommages aux biens et risques annexes » -"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Souscription du contrat d'assurance « Dommages aux biens et risques annexes» au profit du SDIS du DOUBS. La variante imposée ayant le caractère de prestation alternative est définie au cahier des clauses particulières."
+  }
+ ],
+ "type_marche": [
+  "SERVICES"
+ ],
+ "url_avis": "https://www.boamp.fr/pages/avis/?q=idweb:26-90659"
+}

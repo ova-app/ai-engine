@@ -1,0 +1,85 @@
+{
+ "code_departement": [
+  "44"
+ ],
+ "datelimitereponse": "2026-10-23T10:00:00+00:00",
+ "dateparution": "2026-10-17",
+ "descripteur_libelle": [
+  "Terrassement",
+  "Voirie",
+  "Fondations spéciales",
+  "Gros oeuvre",
+  "Bâtiment"
+ ],
+ "idweb": "26-100415",
+ "nomacheteur": "VILLE DE NANTES",
+ "objet": "Reconstruction de l'école Freinet Angue Guépin à Nantes",
+ "procedure_libelle": "Procédure Ouverte",
+ "secteur": "Voirie",
+ "sections": [
+  {
+   "section": "Objet du marché",
+   "texte": "Reconstruction de l'école Freinet Angue Guépin à Nantes"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "voir documents de la consultation"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Fondations spéciales"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Couverture - Etanchéité"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Couverture - Étanchéité"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Béton de chanvre - Ravalement"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Cloisons sèches - Plafonds plâques de plâtres"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Revêtements de sols durs - Faïence"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Revêtements de sols souples"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Peinture - Nettoyage"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Chauffage - Ventilation"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Aménagements extérieurs bois"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Aménagements extérieurs jardin"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Etanchéité sous dallage"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Étanchéité sous dallage"
+  }
+ ],
+ "type_marche": [
+  "TRAVAUX"
+ ],
+ "url_avis": "https://www.boamp.fr/pages/avis/?q=idweb:26-100415"
+}

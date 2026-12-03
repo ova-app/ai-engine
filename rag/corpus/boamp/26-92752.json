@@ -1,0 +1,33 @@
+{
+ "code_departement": [
+  "94"
+ ],
+ "datelimitereponse": "2026-10-28T10:00:00+00:00",
+ "dateparution": "2026-09-27",
+ "descripteur_libelle": [
+  "Voirie"
+ ],
+ "idweb": "26-92752",
+ "nomacheteur": "Mairie d&#039;ivry-sur-seine",
+ "objet": "Travaux de voiries et réseaux divers",
+ "procedure_libelle": "Procédure Ouverte",
+ "secteur": "Voirie",
+ "sections": [
+  {
+   "section": "Objet du marché",
+   "texte": "Travaux d’entretien, de réparation, d’amélioration et d’aménagement des voies, réseaux divers et d’assainissement sur les voiries, dans les propriétés communales et dépendances de la Ville d’Ivry-sur-Seine"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "voir documents de la consultation"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Le marché est conclu à compter de la date de notification au titulaire pour une période initiale d’un an. Il sera ensuite reconductible tacitement trois fois, pour une durée d’un an au plus tôt à compter de la date à laquelle le montant maximum est atteint, ou au plus tard au terme d'un délai d’un an à compter de sa date de notification ou de sa reconduction. La durée totale, reconductions comprises, n’excédera pas quatre ans."
+  }
+ ],
+ "type_marche": [
+  "TRAVAUX"
+ ],
+ "url_avis": "https://www.boamp.fr/pages/avis/?q=idweb:26-92752"
+}

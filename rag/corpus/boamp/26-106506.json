@@ -1,0 +1,45 @@
+{
+ "code_departement": [
+  "74"
+ ],
+ "datelimitereponse": "2026-12-15T11:00:00+00:00",
+ "dateparution": "2026-11-04",
+ "descripteur_libelle": [
+  "Voirie"
+ ],
+ "idweb": "26-106506",
+ "nomacheteur": "Mairie de Villards sur Thônes",
+ "objet": "Confortement route de Praz Cornet et route du Mont Lachat",
+ "procedure_libelle": "Procédure Ouverte",
+ "secteur": "Voirie",
+ "sections": [
+  {
+   "section": "Objet du marché",
+   "texte": "Confortement route de Praz Cornet et route du Mont Lachat"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Marché public de travaux visant au confortement des routes de Praz Cornet et du Mont Lachat sur la commune des Villards sur Thônes. La visite du site est obligatoire"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "méthodologie d'exécution, planning détaillé, prise en compte des contraintes du site (altitude, accès, aléas climatiques, phasage)"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "qualité des matériaux et fournitures proposés, justifiée par fiches techniques et Pv d'essais"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "moyens humains et matériels affectés au chantier, avec plan de charge sur la période septembre-novembre"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Critère environnemental tri des déchets sur le chantier, valorisation des déchets (réemploi, recyclage, filières agréées)"
+  }
+ ],
+ "type_marche": [
+  "TRAVAUX"
+ ],
+ "url_avis": "https://www.boamp.fr/pages/avis/?q=idweb:26-106506"
+}

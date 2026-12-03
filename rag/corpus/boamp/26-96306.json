@@ -1,0 +1,53 @@
+{
+ "code_departement": [
+  "45"
+ ],
+ "datelimitereponse": "2026-11-06T11:00:00+00:00",
+ "dateparution": "2026-10-07",
+ "descripteur_libelle": [
+  "Voirie"
+ ],
+ "idweb": "26-96306",
+ "nomacheteur": "Conseil départemental du Loiret",
+ "objet": "Signalisation horizontale du réseau principal des routes départementales du Loiret",
+ "procedure_libelle": "Procédure Ouverte",
+ "secteur": "Voirie",
+ "sections": [
+  {
+   "section": "Objet du marché",
+   "texte": "Signalisation horizontale du réseau principal des routes départementales du Loiret"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "La procédure de passation est : l'appel d'offres ouvert. Elle est soumise aux dispositions des articles L. 2124-2, R. 2124-2 1° et R. 2161-2 à R. 2161-5 du Code de la commande publique"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Signalisation horizontale du réseau principal des routes départementales du Loiret- Agences territoriales d'Orléans et Pithiviers"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Agences territoriales d'Orléans et Pithiviers"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Département du Loiret"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "L'accord-cadre est reconduit tacitement jusqu'à son terme. Le nombre de périodes de reconduction est fixé à 3. La durée de chaque période de reconduction est de 12 mois. La durée maximale du contrat, toutes périodes confondues, est de 48 mois. La reconduction est considérée comme acceptée si aucune décision écrite contraire n'est prise par le pouvoir adjudicateur au moins 3 mois avant la fin de la durée de validité de l'accord-cadre. Le titulaire ne peut pas refuser la reconduction"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Signalisation horizontale du réseau principal - Agences territoriales de Montargis et de Sully-sur-Loire -"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Agences territoriales de Montargis et de Sully-sur-Loire"
+  }
+ ],
+ "type_marche": [
+  "TRAVAUX"
+ ],
+ "url_avis": "https://www.boamp.fr/pages/avis/?q=idweb:26-96306"
+}

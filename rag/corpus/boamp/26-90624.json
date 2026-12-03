@@ -1,0 +1,45 @@
+{
+ "code_departement": [
+  "31"
+ ],
+ "datelimitereponse": "2026-10-30T11:00:00+00:00",
+ "dateparution": "2026-09-20",
+ "descripteur_libelle": [
+  "Assurance"
+ ],
+ "idweb": "26-90624",
+ "nomacheteur": "Ville de Pibrac",
+ "objet": "Marché public de services relatifs aux contrats d'assurances de la Ville de PIBRAC",
+ "procedure_libelle": "Procédure Ouverte",
+ "secteur": "Assurance",
+ "sections": [
+  {
+   "section": "Objet du marché",
+   "texte": "Marché public de services relatifs aux contrats d'assurances de la Ville de PIBRAC"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Le présent appel d'offres a pour objet la souscription des contrats d'assurance pour la Ville de PIBRAC, couvrant les dommages aux biens, les responsabilités, les véhicules à moteur et la protection juridique"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Assurance des dommages aux biens et des risques annexes"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Assurance des responsabilités et des risques annexes"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Assurance des véhicules à moteur et des risques annexes"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Assurance de la protection juridique de la collectivité et des agents et des élus"
+  }
+ ],
+ "type_marche": [
+  "SERVICES"
+ ],
+ "url_avis": "https://www.boamp.fr/pages/avis/?q=idweb:26-90624"
+}

@@ -1,0 +1,53 @@
+{
+ "code_departement": [
+  "13"
+ ],
+ "datelimitereponse": "2026-10-26T11:00:00+00:00",
+ "dateparution": "2026-09-24",
+ "descripteur_libelle": [
+  "Voirie"
+ ],
+ "idweb": "26-91601",
+ "nomacheteur": "Mairie de BERRE L'ETANG",
+ "objet": "Travaux et réparations de voirie",
+ "procedure_libelle": "Procédure Ouverte",
+ "secteur": "Voirie",
+ "sections": [
+  {
+   "section": "Objet du marché",
+   "texte": "Travaux et réparations de voirie"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Les stipulations du présent Cahier des clauses administratives particulières (CCAP) concernent un accord-cadre de travaux de voirie multi-attibutaires à bon de commande. Lieu d’exécution : BERRE L'ETANG"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Performances environnementales"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Organisation fournissant les informations sur les recours et les délais : TRIBUNAL ADMINISTRATIF DE MARSEILLE"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Bâtiments communaux cités en annexe 1 du CCTP, 13138 BERRE L’ETANG Cedex"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "MONTANT MAXIMUM HT DE COMMANDE : € 8 000.000,00 HT sur la durée totale de l'accord cadre"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Le marché prévoit la réalisation de prestations similaires."
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Le marché comporte trois reconductions."
+  }
+ ],
+ "type_marche": [
+  "TRAVAUX"
+ ],
+ "url_avis": "https://www.boamp.fr/pages/avis/?q=idweb:26-91601"
+}

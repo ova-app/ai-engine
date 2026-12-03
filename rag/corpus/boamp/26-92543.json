@@ -1,0 +1,49 @@
+{
+ "code_departement": [
+  "40"
+ ],
+ "datelimitereponse": "2026-11-02T10:00:00+00:00",
+ "dateparution": "2026-09-26",
+ "descripteur_libelle": [
+  "Bâtiments modulaires",
+  "Câblage",
+  "Electricité (travaux)",
+  "Gros oeuvre",
+  "Voirie"
+ ],
+ "idweb": "26-92543",
+ "nomacheteur": "SDIS DES LANDES",
+ "objet": "FOURNITURE ET INSTALLATION D’UN BÂTIMENT MODULAIRE INFORMATIQUE POUR LE COMPTE DU SERVICE DÉPARTEMENTAL D’INCENDIE ET DE SECOURS (SDIS) DES LANDES",
+ "procedure_libelle": "Procédure Ouverte",
+ "secteur": "Voirie",
+ "sections": [
+  {
+   "section": "Objet du marché",
+   "texte": "FOURNITURE ET INSTALLATION D’UN BÂTIMENT MODULAIRE INFORMATIQUE POUR LE COMPTE DU SERVICE DÉPARTEMENTAL D’INCENDIE ET DE SECOURS (SDIS) DES LANDES"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "voir documents de la consultation"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Data center préfabriqué"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Le lot n°1 a pour objet la fourniture et l'installation d'un data center préfabriqué sur le site de la Direction départementale."
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Electricité CFA CFO - VRD - Gros Oeuvre"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Le lot n°2 a pour objet les travaux d'installation d'un data center préfabriqué sur le site de la Direction départementale."
+  }
+ ],
+ "type_marche": [
+  "FOURNITURES"
+ ],
+ "url_avis": "https://www.boamp.fr/pages/avis/?q=idweb:26-92543"
+}

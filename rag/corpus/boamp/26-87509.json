@@ -1,0 +1,57 @@
+{
+ "code_departement": [
+  "26"
+ ],
+ "datelimitereponse": "2026-10-16T10:00:00+00:00",
+ "dateparution": "2026-09-11",
+ "descripteur_libelle": [
+  "Assurance"
+ ],
+ "idweb": "26-87509",
+ "nomacheteur": "Commune de Saint Jean en Royans",
+ "objet": "Le présent appel d'offres a pour objet la souscription des contrats d'assurance pour la\nCommune de SAINT JEAN EN ROYANS",
+ "procedure_libelle": "Procédure Ouverte",
+ "secteur": "Assurance",
+ "sections": [
+  {
+   "section": "Objet du marché",
+   "texte": "Le présent appel d'offres a pour objet la souscription des contrats d'assurance pour la Commune de SAINT JEAN EN ROYANS"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "L'opération est composée de 4 lots distincts, à savoir : Lot 1 : assurance des dommages aux biens et des risques annexes Lot 2 : assurance des responsabilités et des risques annexes Lot 3 : assurance des véhicules à moteur et des risques annexes Lot 4 : assurance de la protection juridique de la collectivité"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Commune De Saint Jean En Royans"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Assurance des dommages aux biens et des risques annexes"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Inventaires et sinistralité en annexes"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Assurance des responsabilités et des risques annexes"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Assurance des véhicules à moteur et des risques annexes"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Assurance de la protection juridique de la collectivité"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Sinistralité en annexe"
+  }
+ ],
+ "type_marche": [
+  "SERVICES"
+ ],
+ "url_avis": "https://www.boamp.fr/pages/avis/?q=idweb:26-87509"
+}

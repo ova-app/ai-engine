@@ -1,0 +1,93 @@
+{
+ "code_departement": [
+  "85"
+ ],
+ "datelimitereponse": "2026-11-02T11:00:00+00:00",
+ "dateparution": "2026-09-10",
+ "descripteur_libelle": [
+  "Assurance"
+ ],
+ "idweb": "26-87171",
+ "nomacheteur": "SYCODEM Sud Vendée (85)",
+ "objet": "Services d'assurances pour le Sycodem",
+ "procedure_libelle": "Procédure Ouverte",
+ "secteur": "Assurance",
+ "sections": [
+  {
+   "section": "Objet du marché",
+   "texte": "Services d'assurances pour le Sycodem Sud Vendée"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "La consultation a pour objet la souscription des contrats d'assurance pour le SYCODEM Sud Vendée : les assurances dommages aux biens et risques annexes, responsabilités et risques annexes, les véhicules à moteur et les risques annexes, la protection juridique de l'entité, des agents et des élus, les prestations statutaires pour la période du 01er janvier 2027 au 31 décembre 2030"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Articles L2124-1, L 2124-2 et R2124-1, R2124-2, R2161-2 à R2161-5 du code de la commande publique"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Valeur technique de l'offre - pondération 50/100"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Prix de l'offre - pondération 45"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Responsabilité Sociétale des Entreprises (RSE) - pondération 5"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Voies et délais de recours réglementaires en fonction du type de recours introduit (CJA)"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Assurance des dommages aux biens et des risques annexes"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Prix de l'offre - pondération 45/100"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Responsabilité Sociétale des Entreprises (RSE) - pondération 5/100"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Assurance des responsabilités et des risques annexes"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Assurance des véhicules à moteur et des risques annexes"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Appel d'offres ouvert alloti"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Assurance de la protection juridique de l'entité et des agents et des élus"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Valeur technique de l'offre - pondération 30/100"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Prix de l'offre - pondération 40/100"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Assistance technique - pondération 25/100"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Assurance des prestations statutaires"
+  }
+ ],
+ "type_marche": [
+  "SERVICES"
+ ],
+ "url_avis": "https://www.boamp.fr/pages/avis/?q=idweb:26-87171"
+}

@@ -1,0 +1,87 @@
+{
+ "code_departement": [
+  "63",
+  "7",
+  "12",
+  "15",
+  "34",
+  "43",
+  "48"
+ ],
+ "datelimitereponse": "2026-12-01T10:00:00+00:00",
+ "dateparution": "2026-10-24",
+ "descripteur_libelle": [
+  "Matériaux routiers",
+  "Voirie",
+  "Signalisation",
+  "Matériel de travaux publics",
+  "Ouvrage d'infrastructure"
+ ],
+ "idweb": "26-102967",
+ "nomacheteur": "DIR MC",
+ "objet": "Opérations programmables d’entretien préventif des chaussées « ETAT » de la DIR Massif Central",
+ "procedure_libelle": "Procédure Ouverte",
+ "secteur": "Voirie",
+ "sections": [
+  {
+   "section": "Objet du marché",
+   "texte": "Opérations programmables d’entretien préventif des chaussées « ETAT » de la DIR Massif Central"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Opérations programmables d'entretien préventif des chaussées du réseau \"ETAT\" de la DIR Massif-Central"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Réseau routier ETAT de la DIR MC"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Prix des prestations"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Valeur technique des prestations"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Valeur environnementale des prestation"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Valeur environnementale des prestations"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "• avant la signature du contrat, un référé pré contractuel dans les conditions prévues par l’article L. 551-1 du Code de justice administrative ; • après la conclusion du contrat, un référé contractuel (article L. 551-13 à L. 551-23 et R. 551-7 à R. 551-10 du Code de justice administrative) peut être exercé dans un délai de : • trente-et-un (31) jours à compter de la publication de l’avis d’attribution du contrat, • six (6) mois à compter du lendemain du jour de la conclusion du contrat, si aucun avis d’attribution n’a été publié ou si aucune notification du contrat n’a été effectuée ; • à partir de la signature du contrat et dans un délai de deux (2) mois à compter de l’accomplissement des mesures de publicité appropriées, un recours de pleine juridiction contestant la validité du contrat ou de certaines de ses clauses qui sont divisibles, assorti, le cas échéant, de demandes indemnitaires."
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "District Nord : - A711 (63) PR 1+000 à 6+410, - A712 (63) PR 0+000 à 0+1336, - RN 89 (63) PR 55+000 à 56+030, - A75 de Le Crest (63) PR 10+475 jusqu’au PR 55+000 (vers l’échangeur n°21 – département 43)."
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "District Nord : - A75 du PR 55+000 (43) jusqu’à la limite avec le département de l’Aveyron PR 180+000, - RN 88 dans la Lozère de l’A75 au giratoire de Romardiés,"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "District Centre - RN88 de la limite Ardèche Lozère PR 0+000 à l’A75 vers les Ajustons (48), PR 80+260 giratoire de Romardiés, - RN106 de Balsièges (48) PR 78+020 au col de Jalcreste (48) au PR 23+000, - RN1106 du giratoire de la RD 42 (48) PR 0+000 au giratoire de la RD806 (48), PR 0+433"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "District Sud : - A75 PR 180+000 (12) jusqu’à l’échangeur n° 51 PR 267+000 (34),"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Réseau routier de la DIR MC"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "District Sud : - A75 de l’échangeur n°51 au PR 267+000 jusqu’à Béziers (34) PR 331+000, - A750 (34) PR 10+000 à 37+1078, - RN 109 (34) PR 4+000 à 10+700, - RN 2009 (34) PR 66+000 à 81+957."
+  }
+ ],
+ "type_marche": [
+  "TRAVAUX"
+ ],
+ "url_avis": "https://www.boamp.fr/pages/avis/?q=idweb:26-102967"
+}

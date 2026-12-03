@@ -1,0 +1,45 @@
+{
+ "code_departement": [
+  "53"
+ ],
+ "datelimitereponse": "2026-10-08T10:00:00+00:00",
+ "dateparution": "2026-09-03",
+ "descripteur_libelle": [
+  "Assurance"
+ ],
+ "idweb": "26-85092",
+ "nomacheteur": "GHT MAYENNE ET HAUT-ANJOU",
+ "objet": "Marché d'assurances construction dans le cadre de l'extention du bâtiment Baudrairie pour le compte du Centre Hospitalier du Nord Mayenne",
+ "procedure_libelle": "Procédure Ouverte",
+ "secteur": "Assurance",
+ "sections": [
+  {
+   "section": "Objet du marché",
+   "texte": "Marché d'assurances construction dans le cadre de l'extention du bâtiment Baudrairie pour le compte du Centre Hospitalier du Nord Mayenne"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Chaque lot fera l'objet d'une attribution séparée"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "La consultation est disponible sur la plateforme acheteur : https://www.marches-securises.fr"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Déclaration sur l'honneur pour justifier que le candidat n'entre dans aucun des cas d'interdiction de soumissionneragrément ou habilitation à exercer (Orias ou équivalent)Attestation Oriasattestation Rc professionnellegarantie financière Mandat de l'assureur"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "L'exécution des prestations débute à compter de la date fixée par le contrat.<br/>Aucune clause de garantie financière prévue.<br/>Aucune avance prévue.<br/>Les prix sont fermes.<br/>Le paiement des prestations se fera dans le respect du délai global de paiement applicable à l'acheteur.<br/>La consultation comporte des conditions d'exécution à caractère environnemental détaillées au cahier des charges.<br/>"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Centre Hospitalier Du Nord Mayenne 53100 Mayenne"
+  }
+ ],
+ "type_marche": [
+  "SERVICES"
+ ],
+ "url_avis": "https://www.boamp.fr/pages/avis/?q=idweb:26-85092"
+}

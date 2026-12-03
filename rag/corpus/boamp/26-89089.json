@@ -1,0 +1,85 @@
+{
+ "code_departement": [
+  "54"
+ ],
+ "datelimitereponse": "2026-10-26T11:00:00+00:00",
+ "dateparution": "2026-09-16",
+ "descripteur_libelle": [
+  "Assurance"
+ ],
+ "idweb": "26-89089",
+ "nomacheteur": "EHPAD Saint François d'Assise",
+ "objet": "Prestation des services d'assurances",
+ "procedure_libelle": "Procédure Ouverte",
+ "secteur": "Assurance",
+ "sections": [
+  {
+   "section": "Objet du marché",
+   "texte": "Prestation des services d'assurances"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "prestation des services d'assurance de l'ehpad Saint François d'Assise"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Le prix n'est pas le seul critère d'attribution et tous les critères sont énoncés uniquement dans les documents du marché."
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Pour contester la décision de rejet, les délais et voies de recours sont les suivants : Règlement général de consultation - Procédure d'appel d'offres ouvert - Le référé pré-contractuel (article L551-1 du Code de Justice Administrative) Ce recours peut être exercé auprès du Président du Tribunal Administratif depuis le début de la procédure de passation jusqu'à la signature du marché. - Le référé contractuel (article L551-13 à 23 du Code de Justice Administrative) Ce recours peut être introduit auprès du Président du Tribunal Administratif dans un délai de 31 jours à compter de la publication d'un avis d'attribution. Dans le cas où aucun avis d'attribution n'est publié, la juridiction peut être saisie jusqu'à l'expiration d'un délai de six mois à compter du lendemain du jour de la conclusion du contrat. - Le recours gracieux (article R421-2 du Code de Justice Administrative) Préalablement au recours pour excès de pouvoir, un recours administratif peut-être formé auprès du pouvoir adjudicateur dans les mêmes délais. Dans ce cas, le candidat disposera, pour se pourvoir ultérieurement devant le Tribunal Administratif compétent, d'un délai de deux mois commençant à courir : - en cas de rejet explicite du recours, à la date de notification de celui-ci - en cas de non réponse pendant deux mois, à l'expiration du deuxième mois. Le recours de pleine juridiction Après signature du marché, les candidats évincés peuvent conformément à l'arrêt du 16 juillet 2007 rendu par le Conseil d'Etat \"Société Tropic, Travaux Signalisation\", exercer un recours de pleine juridiction pour contester devant le juge administratif la validité du contrat. Ce recours doit être exercé dans un délai de deux mois à compter de la date à laquelle la conclusion du contrat est rendue publique par la publication de l'avis d'attribution."
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "établissement Saint François d'Assise"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Assurance Responsabilité Civile"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "assurance de la responsabilité civile"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Assurance Protection Fonctionnelle"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "assurance de la protection fonctionnelle des agents de l'établissement"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Assurance automobile"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "assurance de la flotte automobile de l'établissement"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Assurance Assurance des Dommages aux biens"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Assurance des Dommages aux biens de l'établissement"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Assurance des Cyber risques"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Assurance des Cyber risques de l'établissement"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Assurance des Risques statutaires du personnel affilié CNRACL"
+  }
+ ],
+ "type_marche": [
+  "SERVICES"
+ ],
+ "url_avis": "https://www.boamp.fr/pages/avis/?q=idweb:26-89089"
+}

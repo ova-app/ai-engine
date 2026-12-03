@@ -1,0 +1,77 @@
+{
+ "code_departement": [
+  "50"
+ ],
+ "datelimitereponse": "2026-10-27T11:00:00+00:00",
+ "dateparution": "2026-09-25",
+ "descripteur_libelle": [
+  "Voirie"
+ ],
+ "idweb": "26-92321",
+ "nomacheteur": "Département de la Manche",
+ "objet": "Travaux d'entretien et d'aménagement courant du réseau routier départemental (TEAC RD)",
+ "procedure_libelle": "Procédure Ouverte",
+ "secteur": "Voirie",
+ "sections": [
+  {
+   "section": "Objet du marché",
+   "texte": "Travaux d'entretien et d'aménagement courant du réseau routier départemental (TEAC RD)"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Prestations réparties en 10 lots qui seront traités par marchés séparés. Les prestations des différents lots font l'objet d'un fractionnement en bons de commande. Accord-cadre à bons de commande avec un minimum et un maximum fixés en valeur. Clause obligatoire d'insertion par l'activité économique pour tous les lots"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "ATD Cotentin Secteur Ouest"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Montant minimum/an : 75000 euro(s) Ht Montant maximum/an : 500000 euro(s) Ht"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Territoire des agences techniques départementales de la Manche"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "ATD Cotentin Secteur Est"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "ATD des Marais Secteur Ouest"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "ATD des Marais Secteur Est"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "ATD Centre Manche Secteur Ouest"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "ATD Centre Manche Secteur Est"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "ATD Mer et Bocage Secteur Ouest"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "ATD Mer et Bocage Secteur Est"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "ATD Sud Manche Secteur Ouest"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "ATD Sud Manche Secteur Est"
+  }
+ ],
+ "type_marche": [
+  "TRAVAUX"
+ ],
+ "url_avis": "https://www.boamp.fr/pages/avis/?q=idweb:26-92321"
+}

@@ -1,0 +1,42 @@
+{
+ "code_departement": [
+  "69"
+ ],
+ "datelimitereponse": "2026-12-07T16:00:00+00:00",
+ "dateparution": "2026-11-06",
+ "descripteur_libelle": [
+  "Voirie et réseaux divers",
+  "Voirie"
+ ],
+ "idweb": "26-107530",
+ "nomacheteur": "Métropole de Lyon DGEEP",
+ "objet": "Travaux d'entretien et interventions d'urgence sur les voies rapides, ouvrages d'art et dans les tunnels de la Métropole de Lyon",
+ "procedure_libelle": "Procédure Ouverte",
+ "secteur": "Voirie",
+ "sections": [
+  {
+   "section": "Objet du marché",
+   "texte": "Travaux d'entretien et interventions d'urgence sur les voies rapides, ouvrages d'art et dans les tunnels de la Métropole de Lyon"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Le présent accord-cadre à bons de commande a pour objet les travaux d'entretien et de réparation ainsi que l'exécution d'interventions d'urgence pour garantir la sécurité des usagers et la bonne exploitation des voies rapides, ouvrages d'art et des tunnels de la Métropole de Lyon suite à des dégâts pouvant être liés à des évènements routiers ou des intempéries. Les travaux à réaliser par le titulaire comprennent notamment : - Les travaux d'entretien et de réparation qu'il est nécessaire d'effectuer sur les chaussées, îlots, accotements … - La remise en état des lieux et le nettoyage des chantiers après la fin des travaux. Pour garantir l'exploitation et la sécurité des voies rapides sur le territoire de la Métropole de Lyon, ces travaux pourront être effectués de façon urgente (astreinte) ou de façon programmée, et réalisés de jour, de nuit ou en weekend"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Le marché comporte des conditions d'exécution : - relatives aux domaines du social et de l'emploi détaillés à l'article 20.1 du CCAP, - à caractère environnemental détaillées aux CCTP et à l'article 20.2 du CCAP"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Le ou les représentant(s) de l'acheteur"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Dgeep / Dr / Saf / Unité Marchés Dgeep / 83 cours de la liberté 69003 Lyon"
+  }
+ ],
+ "type_marche": [
+  "TRAVAUX"
+ ],
+ "url_avis": "https://www.boamp.fr/pages/avis/?q=idweb:26-107530"
+}

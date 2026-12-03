@@ -1,0 +1,69 @@
+{
+ "code_departement": [
+  "3"
+ ],
+ "datelimitereponse": "2026-10-30T16:00:00+00:00",
+ "dateparution": "2026-09-13",
+ "descripteur_libelle": [
+  "Assurance"
+ ],
+ "idweb": "26-88220",
+ "nomacheteur": "SYNDICAT EAU ET ASSAINISSEMENT DE SIOULE et BOUBLE",
+ "objet": "MARCHES D'ASSURANCES",
+ "procedure_libelle": "Procédure Ouverte",
+ "secteur": "Assurance",
+ "sections": [
+  {
+   "section": "Objet du marché",
+   "texte": "MARCHES D'ASSURANCES"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "MARCHE POUR LA SOUSCRIPTION DE CONTRATS D 'ASSURANCES POUR LE SYNDICAT SIOULE ET BOUBLE"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "ASSURANCE DES DOMMAGES AUX BIENS ET RISQUES ANNEXES"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "SOUSCRIPTION D'UN CONTRAT D'ASSURANCE DOMMAGES AUX BIENS ET RISQUES ANNEXES"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "ASSURANCES DES RESPONSABILITES ET RISQUES ANNEXES"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "SOUSCRIPTION D'UN CONTRAT D'ASSURANCES DES RESPONSABILITES ET RISQUES ANNEXES"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "ASSURANCES DES VEHICULES ET RISQUES ANNEXES"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "SOUSCRIPTION D'UN CONTRAT D'ASSURANCES DES VEHICULES ET RISQUES ANNEXES"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "ASSURANCES DE LA PROTECTION JURIDIQUE DE L'ENTITE, DES AGENTS ET DES ELUS"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "SOUSCRIPTION D'UN MARCHE D'ASSURANCES DE LA PROTECTION JURIDIQUE DE L'ENTITE, DES AGENTS ET DES ELUS"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "ASSURANCES DES PRESTATIONS STATUTAIRES"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "SOUSCRIPTION D'UN MARCHE D'ASSURANCES DES PRESTATIONS STATUTAIRES"
+  }
+ ],
+ "type_marche": [
+  "SERVICES"
+ ],
+ "url_avis": "https://www.boamp.fr/pages/avis/?q=idweb:26-88220"
+}

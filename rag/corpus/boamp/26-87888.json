@@ -1,0 +1,97 @@
+{
+ "code_departement": [
+  "21"
+ ],
+ "datelimitereponse": "2026-10-05T10:00:00+00:00",
+ "dateparution": "2026-09-12",
+ "descripteur_libelle": [
+  "Assurance"
+ ],
+ "idweb": "26-87888",
+ "nomacheteur": "Chambre Régionale d'Agriculture de Bourgogne-Franche-Comté",
+ "objet": "Assurances 2027 - 2030",
+ "procedure_libelle": "Procédure Ouverte",
+ "secteur": "Assurance",
+ "sections": [
+  {
+   "section": "Objet du marché",
+   "texte": "Assurances 2027 - 2030"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Valeur technique de l'offre"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Modalités et procédure de gestion des dossiers et notamment des sinistres"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Organisation fournissant les informations sur les recours et les délais : Tribunal Administratif de Dijon"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "ASSURANCES FLOTTES VEHICULES, ENGINS ET MATERIELS AGRICOLES"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Chambre Régionale d'Agriculture de Bourgogne-Franche-Comté"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Chambre d'agriculture de Côte d'Or"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Chambre d'agriculture de Haute-Saône"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Chambre d'Agriculture de la Nièvre"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Chambre d'Agriculture de l'Yonne"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Chambre d'Agriculture de Saône et Loire"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Chambre d'agriculture du Jura"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Chambre Interdépartementale Doubs Territoire de Belfort"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Etablissement de l'Elevage de Franche-Comté"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Le lot 1 comporte trois reconductions."
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "ASSURANCES DOMMAGES AUX BIENS ET RISQUES ANNEXES"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Le lot 2 comporte trois reconductions."
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "ASSURANCES RESPONSABILITES CIVILES"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Le lot 3 comporte trois reconductions."
+  }
+ ],
+ "type_marche": [
+  "SERVICES"
+ ],
+ "url_avis": "https://www.boamp.fr/pages/avis/?q=idweb:26-87888"
+}

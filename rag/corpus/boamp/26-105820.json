@@ -1,0 +1,31 @@
+{
+ "code_departement": [
+  "83"
+ ],
+ "datelimitereponse": "2026-12-01T10:00:00+00:00",
+ "dateparution": "2026-11-01",
+ "descripteur_libelle": [
+  "Prestations de services",
+  "Espaces verts",
+  "Voirie"
+ ],
+ "idweb": "26-105820",
+ "nomacheteur": "Commune de la Londe Les Maures",
+ "objet": "Nettoyage manuel des voiries et propreté des espaces verts sur le territoire communal",
+ "procedure_libelle": "Procédure Ouverte",
+ "secteur": "Voirie",
+ "sections": [
+  {
+   "section": "Objet du marché",
+   "texte": "Nettoyage manuel des voiries et propreté des espaces verts sur le territoire communal"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "En vertu de l'article L. 2113-12 du Code de la commande publique, ce contrat est réservé aux entreprises adaptées, à des établissements et services d'aide par le travail ou à des structures équivalentes, lorsque plus de 50% des travailleurs concernés sont des personnes handicapées qui, en raison de la nature ou de la gravité de leurs déficiences, ne peuvent exercer une activité professionnelle dans des conditions normales"
+  }
+ ],
+ "type_marche": [
+  "SERVICES"
+ ],
+ "url_avis": "https://www.boamp.fr/pages/avis/?q=idweb:26-105820"
+}

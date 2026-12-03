@@ -1,0 +1,61 @@
+{
+ "code_departement": [
+  "59"
+ ],
+ "datelimitereponse": "2026-11-05T15:00:00+00:00",
+ "dateparution": "2026-09-06",
+ "descripteur_libelle": [
+  "Assurance"
+ ],
+ "idweb": "26-86353",
+ "nomacheteur": "Commune de Marcq-en-Baroeul",
+ "objet": "Contrats d'assurances à compter du 01/01/2027 Lot n° 1 - DOMMAGES AUX BIENS Lot n° 2 - RESPONSABILITE CIVILE Lot n° 3 - PARC AUTOMOBILE Lot n° 4 - RISQUES STATUTAIRES Lot n° 5 - CYBER RISQUES",
+ "procedure_libelle": "Procédure Ouverte",
+ "secteur": "Assurance",
+ "sections": [
+  {
+   "section": "Objet du marché",
+   "texte": "26AO22 Souscription et gestion de contrats d'assurances à compter du 01/01/2027 couvrant les risques Lot n° 1 - DOMMAGES AUX BIENS Lot n° 2 - RESPONSABILITE CIVILE Lot n° 3 - PARC AUTOMOBILE Lot n° 4 - RISQUES STATUTAIRES Lot n° 5 - CYBER RISQUES"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Le marché concerne la souscription et la gestion de contrats d'assurances à compter du 01/01/2027 couvrant les risques Lot n° 1 - DOMMAGES AUX BIENS Lot n° 2 - RESPONSABILITE CIVILE Lot n° 3 - PARC AUTOMOBILE Lot n° 4 - RISQUES STATUTAIRES Lot n° 5 - CYBER RISQUES"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Le marché est réservé aux entreprises d'assurances et personnes habilitées à présenter des opérations d'assurances en vertu des articles L 310-1 et suivants et L.511-1 et suivants du Code des Assurances."
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Voir règlement de consultation"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Assurance dommages aux biens"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Responsabilité civile"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Assurance responsabilité civile"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Assurance flotte automobile"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Assurance risques statutaires (maladie et accident)"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Assurance risques cyber - pertes pécuniaires"
+  }
+ ],
+ "type_marche": [
+  "SERVICES"
+ ],
+ "url_avis": "https://www.boamp.fr/pages/avis/?q=idweb:26-86353"
+}

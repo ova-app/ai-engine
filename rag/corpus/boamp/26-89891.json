@@ -1,0 +1,61 @@
+{
+ "code_departement": [
+  "63"
+ ],
+ "datelimitereponse": "2026-10-30T12:00:00+00:00",
+ "dateparution": "2026-09-18",
+ "descripteur_libelle": [
+  "Assurance"
+ ],
+ "idweb": "26-89891",
+ "nomacheteur": "63 CHU",
+ "objet": "Prestations d'Assurances Construction: opération de construction dite GM3 (construction et réhabilitation)",
+ "procedure_libelle": "Procédure Ouverte",
+ "secteur": "Assurance",
+ "sections": [
+  {
+   "section": "Objet du marché",
+   "texte": "Prestations d’Assurances Construction Applicables à l’Opération de marché de travaux pour, d’une part, la création d’un bâtiment dit « GM3 » sur l'espace libéré par la démolition de l’aile HO et la restructuration des urgences, et pour d’autre part, le désamiantage, l’écrêtage et la restructuration de l’aile HC du CHU de Clermont Ferrand"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Montant total marchés de travaux: 92 447 634,18 €HT. 10 lots. Opération comprenant construction neuve et réhabilitation/restructuration en site occupé."
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Prix de la prime à payer"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "valeur technique avec sous-critères dans le RC"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Assurance Dommage ouvrage et Assurance Contrat Collectif de Responsabilité Décennale"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Garantie de bon fonctionnement (PSE1.1.) Dommages aux existants (PSE1.2) Dommages immatériels (PSE1.3.)"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Montant de la prime à payer"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Valeur technique avec sous critères détaillés dans le RC"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Assurance Tous risques Chantier et Responsabilité Civile Maître d'ouvrage"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Maintenance visite (PSE2.1), Dommages aux existants (PSE2.2)."
+  }
+ ],
+ "type_marche": [
+  "SERVICES"
+ ],
+ "url_avis": "https://www.boamp.fr/pages/avis/?q=idweb:26-89891"
+}

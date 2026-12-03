@@ -1,0 +1,54 @@
+{
+ "code_departement": [
+  "13"
+ ],
+ "datelimitereponse": "2026-10-19T10:00:00+00:00",
+ "dateparution": "2026-09-13",
+ "descripteur_libelle": [
+  "Voirie",
+  "Voirie et réseaux divers"
+ ],
+ "idweb": "26-88130",
+ "nomacheteur": "MAIRIE D'AUBAGNE",
+ "objet": "TRAVAUX D'ENTRETIEN DE VOIRIE DE LA VILLE DAUBAGNE",
+ "procedure_libelle": "Procédure Ouverte",
+ "secteur": "Voirie",
+ "sections": [
+  {
+   "section": "Objet du marché",
+   "texte": "TRAVAUX D'ENTRETIEN DE VOIRIE DE LA VILLE DAUBAGNE"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "L'accord-cadre sera exécuté par l'émission de bons de commande. Chaque lot fera l'objet d'une attribution séparée. Les prestations sont réglées par des prix unitaires"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "L'exécution des prestations débute à compter de la date de notification du contrat. Aucune clause de garantie financière prévue. Le contrat prévoit le versement d'une avance, avec obligation de constituer une garantie à première demande en contrepartie. Les prix sont révisables. Le paiement des prestations se fera dans le respect du délai global de paiement applicable à l'acheteur. La consultation comporte des conditions d'exécution à caractère environnemental détaillées au cahier des charges"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "TRAVAUX DE REFECTION DE VOIRIE"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "L'ensemble de la Commune"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "Le contrat est susceptible d'être reconduit dans les conditions du cahier des charges"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "TRAVAUX DE REPARATION DE VOIRIE ET RESEAUX DIVERS"
+  },
+  {
+   "section": "Objet du marché",
+   "texte": "TRAVAUX DE FOURNITURE ET POSE D'ENROBES PROJETES"
+  }
+ ],
+ "type_marche": [
+  "TRAVAUX"
+ ],
+ "url_avis": "https://www.boamp.fr/pages/avis/?q=idweb:26-88130"
+}
