@@ -115,3 +115,51 @@ def test_mesure_unique_exige_plafond_jeu_prevu_et_integrite(tmp_path):
     with pytest.raises(AssertionError):
         split.mesure_unique("coach", None, 1.0, sets_dir=tmp_path, results_dir=tmp_path)
     assert not (tmp_path / "coach" / "mesure_unique.json").exists()
+
+
+def _toy_boamp(tmp_path):
+    items = [
+        {"id": f"t{i:02d}", "type": "fait", "question": f"Question {i} ?", "refus": i % 5 == 0,
+         "sources": [] if i % 5 == 0 else [f"26-{i}"], "reponse_contient": [["x"]]}
+        for i in range(10)
+    ]  # fmt: skip
+    split.split_and_write("boamp", items, seed=5, sets_dir=tmp_path)
+
+
+class _AgentFactice:
+    seuil = 0.8
+
+    def ask(self, question, today):
+        from rag.agent import RagAnswer
+
+        return RagAnswer(texte="Je ne trouve pas.", refus=True, turns=1, finished=True)
+
+
+def test_mesure_unique_boamp_temoin_et_second_lancement(tmp_path):
+    _toy_boamp(tmp_path)
+    out = split.mesure_unique_boamp(
+        _AgentFactice(),
+        {"passages": 0},
+        1.0,
+        sets_dir=tmp_path,
+        results_dir=tmp_path,
+        day="2026-01-01",
+    )
+    result = json.loads(out.read_text(encoding="utf-8"))
+    assert result["jeu"].startswith("fermé") and result["questions_traitees"] == 3
+    assert (tmp_path / "boamp" / "mesure_unique.json").exists()
+    with pytest.raises(RuntimeError, match="déjà mesuré"):
+        split.mesure_unique_boamp(
+            _AgentFactice(), {}, 1.0, sets_dir=tmp_path, results_dir=tmp_path, day="2026-01-02"
+        )
+
+
+def test_mesure_unique_boamp_plafond_et_integrite(tmp_path):
+    _toy_boamp(tmp_path)
+    with pytest.raises(ValueError):
+        split.mesure_unique_boamp(_AgentFactice(), {}, 0, sets_dir=tmp_path)
+    with (tmp_path / "boamp" / "dev.jsonl").open("a", encoding="utf-8") as f:
+        f.write("\n")
+    with pytest.raises(AssertionError):
+        split.mesure_unique_boamp(_AgentFactice(), {}, 1.0, sets_dir=tmp_path, results_dir=tmp_path)
+    assert not (tmp_path / "boamp" / "mesure_unique.json").exists()
