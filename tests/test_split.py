@@ -113,5 +113,5 @@ def test_mesure_unique_exige_plafond_jeu_prevu_et_integrite(tmp_path):
     with (tmp_path / "coach" / "dev.jsonl").open("a", encoding="utf-8") as f:
         f.write("\n")
     with pytest.raises(AssertionError):
-        split.mesure_unique("coach", None, 1.0, sets_dir=tmp_path)
+        split.mesure_unique("coach", None, 1.0, sets_dir=tmp_path, results_dir=tmp_path)
     assert not (tmp_path / "coach" / "mesure_unique.json").exists()
